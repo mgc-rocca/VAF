@@ -1,5 +1,22 @@
 [
  {
+  "id": "3c68b75c732017d1",
+  "url": "https://www.fonction-publique.gouv.fr/toutes-les-publications/informations-trimestrielles-relatives-aux-politiques-rh-dans-les-territoires-3eme-trimestre-2026",
+  "title": "Informations trimestrielles relatives aux politiques RH dans les territoires (3ème trimestre 2026)",
+  "summary": "Informations trimestrielles relatives aux politiques RH dans les territoires (3ème trimestre 2026) brice.gonzales… lun 07/12/2026 - 14:11 Chaque trimestre, les plates-formes régionales d'appui interministériel à la gestion des ressources humaines (PFRH) transmettent à la DGAFP des informations relatives aux enjeux, aux politiques et aux initiatives RH déployés dans les territoires. Ce document permet de mieux appréhender les pratiques mises en œuvre sur le terrain et aborde de manière concrète …",
+  "published_at": "2026-12-07T13:11:09+00:00",
+  "collected_at": "2026-12-07T13:28:58+00:00",
+  "source_id": "dgafp",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "fonction-publique"
+  ],
+  "feed_ids": [
+   "dgafp-publications"
+  ]
+ },
+ {
   "id": "b8fc48185e7dad9e",
   "url": "https://www.vie-publique.fr/rapport/305651-arcom-rapport-annuel-2025?egn-publisher=dila_vp&egn-name=informer_rss_rapports",
   "title": "ARCOM - Rapport annuel 2025",
@@ -1403,6 +1420,92 @@
   ],
   "feed_ids": [
    "cour-des-comptes-publications"
+  ]
+ },
+ {
+  "id": "fa9b6f8d818d512c",
+  "url": "http://www.maire-info.com/article.php?param=31368",
+  "title": "Le plaidoyer des Maisons des jeunes et de la culture (MJC) pour le prochain quinquennat",
+  "summary": "Les candidats à l’élection* ont reçu les 58 propositions des MJC de France réunies dans un plaidoyer « Agir avec les MJC pour une démocratie vivante » diffusé depuis mardi 24 novembre. Pour ce réseau national, « penser l’éducation populaire de demain » oblige à penser cinq défis qui pèsent ... ...",
+  "published_at": "2026-12-07T00:00:00+00:00",
+  "collected_at": "2026-12-07T13:28:58+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "b2ececac69ee571b",
+  "url": "http://www.maire-info.com/article.php?param=31367",
+  "title": "Accessibilité universelle 2026-2029 : ce que la stratégie de l'État change pour les communes",
+  "summary": "Feux sonores, propagande électorale en FALC, comités départementaux de suivi : le gouvernement a présenté la semaine dernière sa Stratégie nationale et territoriale de l'accessibilité universelle 2026-2029. Son objectif : « rendre la société réellement accessible, dans tous les domaines et sur tous les territoires. ... ...",
+  "published_at": "2026-12-07T00:00:00+00:00",
+  "collected_at": "2026-12-07T13:28:58+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "7b537809cdac2887",
+  "url": "http://www.maire-info.com/article.php?param=31366",
+  "title": "Taxe de séjour : le Sénat provoque le « profond mécontentement » des professionnels du tourisme et des élus locaux",
+  "summary": "« La taxe de séjour ne peut devenir une variable d’ajustement des finances publiques au détriment de sa vocation première : financer la politique locale du tourisme. » Dans une déclaration commune publiée vendredi, plusieurs associations d’élus (AMF, Anel, Anett et ANMSM), la Confédération des acteurs du tourisme (CAT) ... ...",
+  "published_at": "2026-12-07T00:00:00+00:00",
+  "collected_at": "2026-12-07T13:28:58+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques",
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "39cd822e85dd07dc",
+  "url": "http://www.maire-info.com/article.php?param=31365",
+  "title": "Un plan canicule de 50 milliards d'euros sur cinq ans annoncé par le gouvernement",
+  "summary": "C’est dans un entretien accordé au Parisien et publié hier que la ministre de la Transition écologique, Monique Barbut, a annoncé un plan d’accélération de l’adaptation de la France au changement climatique doté de 50 milliards d’euros sur cinq ans. Après cet été caniculaire, le Premier ministre Sébastien ... ...",
+  "published_at": "2026-12-07T00:00:00+00:00",
+  "collected_at": "2026-12-07T13:28:58+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "2da97b95920969c4",
+  "url": "http://www.maire-info.com/article.php?param=31364",
+  "title": "Anru 3 : les associations d'élus appellent les parlementaires à « la responsabilité », après l'échec du projet de loi sur le logement",
+  "summary": "« Les élus locaux en appellent à la responsabilité des parlementaires et du gouvernement. » Après l’échec des sénateurs et des députés, la semaine passée, à trouver un compromis en commission mixte paritaire (CMP) sur le projet de loi de « relance du logement », les principales associations d'élus ... ...",
+  "published_at": "2026-12-07T00:00:00+00:00",
+  "collected_at": "2026-12-07T13:28:58+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
   ]
  },
  {
