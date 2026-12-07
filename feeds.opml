@@ -15,7 +15,6 @@
       <outline type="rss" text="Cour des comptes · Publications" title="Cour des comptes · Publications" xmlUrl="https://www.ccomptes.fr/fr/rss/publications" htmlUrl="https://www.ccomptes.fr" />
       <outline type="rss" text="Sénat · Budget" title="Sénat · Budget" xmlUrl="https://www.senat.fr/themes/rss/therss10.rss" htmlUrl="https://www.senat.fr" />
       <outline type="rss" text="Sénat · Économie et finances, fiscalité" title="Sénat · Économie et finances, fiscalité" xmlUrl="https://www.senat.fr/themes/rss/therss17.rss" htmlUrl="https://www.senat.fr" />
-      <outline type="rss" text="economie.gouv.fr · Actualités" title="economie.gouv.fr · Actualités" xmlUrl="https://www.economie.gouv.fr/rss.xml" htmlUrl="https://www.economie.gouv.fr" />
     </outline>
     <outline text="Décentralisation et collectivités" title="Décentralisation et collectivités">
       <outline type="rss" text="Sénat · Collectivités territoriales" title="Sénat · Collectivités territoriales" xmlUrl="https://www.senat.fr/themes/rss/therss1.rss" htmlUrl="https://www.senat.fr" />

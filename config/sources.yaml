@@ -198,6 +198,10 @@ sources:
         url: https://www.economie.gouv.fr/rss.xml
         themes: [finances-publiques]
         kind: actualite
+        enabled: false
+        note: >-
+          Adresse du flux introuvable depuis GitHub (/rss renvoie du HTML, /rss.xml une 404,
+          vérifié le 7/12/2026). À compléter à partir de la page « Les flux RSS » du site.
 
   - id: dgcl
     name: DGCL (collectivites-locales.gouv.fr)
