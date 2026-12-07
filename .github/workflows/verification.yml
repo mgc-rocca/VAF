@@ -28,6 +28,9 @@ jobs:
       - name: Vérifier que les flux répondent
         run: python -m vaf.check_feeds --all
 
+      - name: Recherche de flux (temporaire)
+        run: python -m vaf.discover https://www.economie.gouv.fr https://www.economie.gouv.fr/actualites https://www.collectivites-locales.gouv.fr https://www.maire-info.com https://www.info.gouv.fr https://www.lagazettedescommunes.com
+
       - name: Collecte d'essai et aperçu du site
         run: |
           python -m vaf.collect

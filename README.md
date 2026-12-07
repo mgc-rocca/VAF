@@ -39,7 +39,7 @@ En V1, la collecte pourra écrire dans Supabase sans toucher au site, et inverse
   à `data/manual.yaml`, ferme l'issue et republie le site. Seules les issues du propriétaire du
   dépôt sont prises en compte. On peut aussi éditer `data/manual.yaml` directement.
 - **Ajouter ou retirer un flux** : éditer `config/sources.yaml` (ou `enabled: false`).
-  La page *Sources* du site signale les flux en échec ou muets depuis 45 jours.
+  La page *Sources* du site signale les flux en échec ou muets depuis longtemps (90 jours, 400 pour les rapports).
 - **Forcer une mise à jour** : onglet *Actions > Mise à jour de la veille > Run workflow*.
 
 ## Limites connues de la V0

@@ -220,7 +220,10 @@ sources:
         url: https://www.lagazettedescommunes.com/feed/
         themes: [territoires, fonction-publique]
         kind: actualite
-        note: Articles en partie payants ; seuls titre, résumé et lien sont repris.
+        enabled: false
+        note: >-
+          Le site refuse les requêtes venant de GitHub (HTTP 403, vérifié le 7/12/2026).
+          À suivre dans un lecteur RSS ou par la newsletter gratuite.
 
   - id: acteurs-publics
     name: Acteurs publics

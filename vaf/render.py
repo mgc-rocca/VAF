@@ -25,7 +25,9 @@ from .store import Store
 
 PARIS = ZoneInfo("Europe/Paris")
 RECENT_DAYS = 60
-STALE_DAYS = 45  # une source sans nouvel article depuis ce délai est signalée
+# Un flux sans nouvel article depuis ce délai est signalé (les rapports sont plus rares).
+STALE_DAYS = 90
+STALE_DAYS_REPORTS = 400
 REPORT_KINDS = {"rapport", "etude"}
 
 JOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
@@ -57,6 +59,7 @@ def feed_health(conf: cfg.Config, status: dict, now: datetime) -> list[dict]:
     for source in conf.sources:
         for feed in source.feeds:
             st = status.get(feed.id, {})
+            stale = STALE_DAYS_REPORTS if feed.kind in REPORT_KINDS else STALE_DAYS
             problem = None
             if not feed.enabled:
                 problem = "désactivé"
@@ -64,8 +67,8 @@ def feed_health(conf: cfg.Config, status: dict, now: datetime) -> list[dict]:
                 problem = "pas encore collecté"
             elif st.get("consecutive_failures"):
                 problem = f"en échec ({st.get('error')}) depuis {st['consecutive_failures']} collecte(s)"
-            elif st.get("last_entry_at") and now - datetime.fromisoformat(st["last_entry_at"]) > timedelta(days=STALE_DAYS):
-                problem = f"aucun nouvel article depuis plus de {STALE_DAYS} jours"
+            elif st.get("last_entry_at") and now - datetime.fromisoformat(st["last_entry_at"]) > timedelta(days=stale):
+                problem = f"aucun nouvel article depuis plus de {stale} jours"
             elif not st.get("last_entry_at"):
                 problem = "aucun article reçu"
             rows.append({"source": source, "feed": feed, "status": st, "problem": problem})
