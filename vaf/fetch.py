@@ -17,6 +17,7 @@ from .model import (
     article_id,
     assign_themes,
     clean_text,
+    fold,
     to_iso,
 )
 
@@ -54,15 +55,18 @@ def parse_feed(content: bytes, feed: Feed, themes: tuple[Theme, ...], collected_
 
     articles = []
     now = datetime.now(timezone.utc)
-    keep = re.compile(feed.url_pattern) if feed.url_pattern else None
+    keep_url = re.compile(feed.url_pattern) if feed.url_pattern else None
+    keep_text = re.compile(feed.text_pattern) if feed.text_pattern else None
     for entry in parsed.entries:
         url = entry.get("link") or entry.get("id")
         title = clean_text(entry.get("title"))
         if not url or not url.startswith(("http://", "https://")) or not title:
             continue
-        if keep and not keep.search(url):
+        if keep_url and not keep_url.search(url):
             continue
         summary = clean_text(entry.get("summary") or entry.get("description"), SUMMARY_MAX_CHARS)
+        if keep_text and not keep_text.search(fold(f"{title} {summary or ''}")):
+            continue
         if summary and summary.rstrip(" …") == title:
             summary = None
         published = _entry_date(entry)

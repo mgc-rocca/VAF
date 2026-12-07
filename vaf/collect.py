@@ -24,12 +24,12 @@ from .model import Article, utcnow_iso
 from .store import Store
 
 
-def merge_into(articles: dict[str, Article], new: list[Article]) -> int:
+def merge_into(articles: dict[str, Article], new: list[Article], take_source: bool = False) -> int:
     added = 0
     for art in new:
         existing = articles.get(art.id)
         if existing:
-            existing.merge(art)
+            existing.merge(art, take_source)
         else:
             articles[art.id] = art
             added += 1
@@ -79,7 +79,7 @@ def run(feed_ids: list[str] | None = None, dry_run: bool = False) -> int:
     failures = 0
     with ThreadPoolExecutor(max_workers=6) as pool:
         for feed, result in pool.map(job, feeds):
-            added = merge_into(articles, result.articles)
+            added = merge_into(articles, result.articles, take_source=feed.filtered)
             update_status(status, result, feed, added, articles, now)
             if result.ok:
                 state = "inchangé (304)" if result.not_modified else f"{len(result.articles)} entrées, {added} nouvelles"
