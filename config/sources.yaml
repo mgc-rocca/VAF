@@ -1,0 +1,236 @@
+# Sources de la veille (V0).
+#
+# Une source = un organisme. Chaque source a un ou plusieurs flux.
+# Champs d'un flux :
+#   id       identifiant stable du flux (clé en base : ne pas le renommer)
+#   url      adresse du flux RSS ou Atom
+#   themes   thèmes (ids de config/themes.yaml) donnés à tous ses articles
+#   kind     nature des contenus : actualite | rapport | etude | discours | loi
+#            | jurisprudence | concours | communique
+#   enabled  false pour garder le flux dans la liste sans le collecter
+#   note     remarque libre (pourquoi il est désactivé, etc.)
+#
+# Priorités reprises de la note de cadrage (partie 5), à confirmer.
+# Vérification des flux : `python -m vaf.check_feeds` (aussi lancé sur chaque PR).
+
+sources:
+  - id: vie-publique
+    name: Vie publique
+    site: https://www.vie-publique.fr
+    priority: haute
+    feeds:
+      - id: vie-publique-actualites
+        title: Vie publique · Actualités
+        url: https://www.vie-publique.fr/actualites-feeds.xml
+        themes: [general]
+        kind: actualite
+      - id: vie-publique-rapports
+        title: Vie publique · Rapports publics
+        url: https://www.vie-publique.fr/rapports-feeds.xml
+        themes: [general]
+        kind: rapport
+      - id: vie-publique-lois
+        title: Vie publique · Lois
+        url: https://www.vie-publique.fr/lois-feeds.xml
+        themes: [institutions]
+        kind: loi
+      - id: vie-publique-discours
+        title: Vie publique · Discours
+        url: https://www.vie-publique.fr/discours-feeds.xml
+        themes: [general]
+        kind: discours
+
+  - id: dgafp
+    name: fonction-publique.gouv.fr (DGAFP)
+    site: https://www.fonction-publique.gouv.fr
+    priority: haute
+    feeds:
+      - id: dgafp-actualites
+        title: DGAFP · Actualités
+        url: https://www.fonction-publique.gouv.fr/flux-rss-actualites
+        themes: [fonction-publique]
+        kind: actualite
+      - id: dgafp-concours
+        title: DGAFP · Actualités concours et recrutements
+        url: https://www.fonction-publique.gouv.fr/flux-rss-actualites-sur-les-concours-et-les-recrutements
+        themes: [fonction-publique]
+        kind: concours
+      - id: dgafp-publications
+        title: DGAFP · Publications
+        url: https://www.fonction-publique.gouv.fr/flux-rss-rubrique-publication-dgafp
+        themes: [fonction-publique]
+        kind: rapport
+      - id: dgafp-rapport-annuel
+        title: DGAFP · Rapport annuel sur l'état de la fonction publique
+        url: https://www.fonction-publique.gouv.fr/flux-rss-collection-etudes-et-statistiques-rapport-annuel
+        themes: [fonction-publique]
+        kind: rapport
+
+  - id: conseil-etat
+    name: Conseil d'État
+    site: https://www.conseil-etat.fr
+    priority: haute
+    feeds:
+      - id: conseil-etat-actualites
+        title: Conseil d'État · Actualités
+        url: https://www.conseil-etat.fr/rss/actualites-rss
+        themes: [institutions]
+        kind: actualite
+      - id: conseil-etat-etudes
+        title: Conseil d'État · Études
+        url: https://www.conseil-etat.fr/rss/etudes-rss
+        themes: [institutions, action-publique]
+        kind: etude
+      - id: conseil-etat-rapports
+        title: Conseil d'État · Rapports d'activité
+        url: https://www.conseil-etat.fr/rss/rapports-d-activite-rss
+        themes: [institutions]
+        kind: rapport
+      - id: conseil-etat-avis
+        title: Conseil d'État · Avis au Gouvernement et au Parlement
+        url: https://www.conseil-etat.fr/rss/avis-rss
+        themes: [institutions]
+        kind: jurisprudence
+      - id: conseil-etat-jurisprudence
+        title: Conseil d'État · Analyses de jurisprudence
+        url: https://www.conseil-etat.fr/rss/analyses-de-jurisprudence-rss
+        themes: [institutions]
+        kind: jurisprudence
+      - id: conseil-etat-discours
+        title: Conseil d'État · Discours et interventions
+        url: https://www.conseil-etat.fr/rss/discours-et-interventions-rss
+        themes: [institutions]
+        kind: discours
+
+  - id: cour-des-comptes
+    name: Cour des comptes
+    site: https://www.ccomptes.fr
+    priority: haute
+    feeds:
+      - id: cour-des-comptes-publications
+        title: Cour des comptes · Publications
+        url: https://www.ccomptes.fr/fr/rss/publications
+        themes: [finances-publiques]
+        kind: rapport
+        note: Inclut beaucoup de rapports des chambres régionales sur des communes.
+
+  - id: hcsp
+    name: Haut-commissariat à la Stratégie et au Plan (ex-France Stratégie)
+    site: https://www.strategie-plan.gouv.fr
+    priority: haute
+    feeds:
+      - id: hcsp-publications
+        title: Haut-commissariat à la Stratégie et au Plan
+        url: https://www.strategie-plan.gouv.fr/rss.xml
+        themes: [action-publique]
+        kind: etude
+
+  - id: ditp
+    name: DITP (transformation publique)
+    site: https://www.modernisation.gouv.fr
+    priority: haute
+    feeds:
+      - id: ditp-actualites
+        title: DITP · Actualités
+        url: https://www.modernisation.gouv.fr/rss.xml
+        themes: [action-publique]
+        kind: actualite
+
+  - id: defenseur-des-droits
+    name: Défenseur des droits
+    site: https://www.defenseurdesdroits.fr
+    priority: haute
+    feeds:
+      - id: defenseur-des-droits-actualites
+        title: Défenseur des droits · Actualités
+        url: https://www.defenseurdesdroits.fr/rss.xml
+        themes: [institutions, action-publique]
+        kind: actualite
+
+  - id: senat
+    name: Sénat
+    site: https://www.senat.fr
+    priority: moyenne
+    feeds:
+      - id: senat-rapports
+        title: Sénat · Derniers rapports
+        url: https://www.senat.fr/rss/rapports.rss
+        themes: [general]
+        kind: rapport
+      - id: senat-fonction-publique
+        title: Sénat · Fonction publique
+        url: https://www.senat.fr/themes/rss/therss19.rss
+        themes: [fonction-publique]
+        kind: actualite
+      - id: senat-budget
+        title: Sénat · Budget
+        url: https://www.senat.fr/themes/rss/therss10.rss
+        themes: [finances-publiques]
+        kind: actualite
+      - id: senat-economie-finances
+        title: Sénat · Économie et finances, fiscalité
+        url: https://www.senat.fr/themes/rss/therss17.rss
+        themes: [finances-publiques]
+        kind: actualite
+      - id: senat-collectivites
+        title: Sénat · Collectivités territoriales
+        url: https://www.senat.fr/themes/rss/therss1.rss
+        themes: [territoires]
+        kind: actualite
+      - id: senat-pouvoirs-publics
+        title: Sénat · Pouvoirs publics et Constitution
+        url: https://www.senat.fr/themes/rss/therss9.rss
+        themes: [institutions]
+        kind: actualite
+      - id: senat-securite-sociale
+        title: Sénat · Sécurité sociale
+        url: https://www.senat.fr/themes/rss/therss25.rss
+        themes: [politiques-sociales, finances-publiques]
+        kind: actualite
+
+  - id: economie-gouv
+    name: Ministères économiques et financiers
+    site: https://www.economie.gouv.fr
+    priority: moyenne
+    feeds:
+      - id: economie-gouv-actualites
+        title: economie.gouv.fr · Actualités
+        url: https://www.economie.gouv.fr/rss
+        themes: [finances-publiques]
+        kind: actualite
+
+  - id: dgcl
+    name: DGCL (collectivites-locales.gouv.fr)
+    site: https://www.collectivites-locales.gouv.fr
+    priority: moyenne
+    feeds:
+      - id: dgcl-actualites
+        title: DGCL · Actualités
+        url: https://www.collectivites-locales.gouv.fr/rss.xml
+        themes: [territoires]
+        kind: actualite
+
+  - id: gazette-communes
+    name: La Gazette des communes
+    site: https://www.lagazettedescommunes.com
+    priority: moyenne
+    feeds:
+      - id: gazette-communes-actualites
+        title: La Gazette des communes · Actualités
+        url: https://www.lagazettedescommunes.com/feed/
+        themes: [territoires, fonction-publique]
+        kind: actualite
+        note: Articles en partie payants ; seuls titre, résumé et lien sont repris.
+
+  - id: acteurs-publics
+    name: Acteurs publics
+    site: https://acteurspublics.fr
+    priority: moyenne
+    feeds:
+      - id: acteurs-publics-newsletter
+        title: Acteurs publics · Newsletter
+        url: https://acteurspublics.fr/
+        themes: [fonction-publique, action-publique]
+        kind: actualite
+        enabled: false
+        note: Pas de flux RSS public. S'abonner à la newsletter gratuite.

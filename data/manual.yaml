@@ -1,0 +1,17 @@
+# Liens ajoutés à la main (article, rapport, PDF…).
+#
+# Ajouter un lien : éditer ce fichier sur GitHub (crayon « Edit », marche aussi
+# sur téléphone) ou ouvrir une issue « Ajouter un lien ». Le site est régénéré
+# automatiquement après chaque modification.
+#
+# Champs : url (obligatoire), title, themes (ids de config/themes.yaml),
+# kind (rapport, etude, actualite…), note (résumé ou remarque perso), added_at.
+#
+# Exemple :
+#   - url: https://www.ccomptes.fr/fr/publications/rapport-public-annuel-2026
+#     title: Rapport public annuel 2026 de la Cour des comptes
+#     themes: [finances-publiques]
+#     kind: rapport
+#     note: À ficher avant l'oral.
+
+links: []

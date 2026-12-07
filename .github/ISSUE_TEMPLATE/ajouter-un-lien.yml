@@ -1,0 +1,47 @@
+name: Ajouter un lien
+description: Ajouter un article, un rapport ou un PDF à la veille.
+title: "Lien : "
+labels: ["lien"]
+body:
+  - type: input
+    id: lien
+    attributes:
+      label: Lien
+      description: Adresse complète (https://…)
+    validations:
+      required: true
+  - type: input
+    id: titre
+    attributes:
+      label: Titre
+      description: Facultatif. Sinon, l'adresse sert de titre.
+  - type: dropdown
+    id: themes
+    attributes:
+      label: Thèmes
+      multiple: true
+      options:
+        - Fonction publique
+        - Finances publiques
+        - Décentralisation et collectivités
+        - Institutions et droit public
+        - Transformation et évaluation de l'action publique
+        - Politiques sociales et santé
+        - Actualité générale
+  - type: dropdown
+    id: nature
+    attributes:
+      label: Nature
+      options:
+        - Rapport
+        - Étude
+        - Actualité
+        - Discours
+        - Loi
+        - Jurisprudence
+        - Lien ajouté
+  - type: textarea
+    id: note
+    attributes:
+      label: Note
+      description: Résumé ou remarque perso (facultatif).

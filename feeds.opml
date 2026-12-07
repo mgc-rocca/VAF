@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>VAF · Veille administrative française</title>
+  </head>
+  <body>
+    <outline text="Fonction publique" title="Fonction publique">
+      <outline type="rss" text="DGAFP · Actualités" title="DGAFP · Actualités" xmlUrl="https://www.fonction-publique.gouv.fr/flux-rss-actualites" htmlUrl="https://www.fonction-publique.gouv.fr" />
+      <outline type="rss" text="DGAFP · Actualités concours et recrutements" title="DGAFP · Actualités concours et recrutements" xmlUrl="https://www.fonction-publique.gouv.fr/flux-rss-actualites-sur-les-concours-et-les-recrutements" htmlUrl="https://www.fonction-publique.gouv.fr" />
+      <outline type="rss" text="DGAFP · Publications" title="DGAFP · Publications" xmlUrl="https://www.fonction-publique.gouv.fr/flux-rss-rubrique-publication-dgafp" htmlUrl="https://www.fonction-publique.gouv.fr" />
+      <outline type="rss" text="DGAFP · Rapport annuel sur l'état de la fonction publique" title="DGAFP · Rapport annuel sur l'état de la fonction publique" xmlUrl="https://www.fonction-publique.gouv.fr/flux-rss-collection-etudes-et-statistiques-rapport-annuel" htmlUrl="https://www.fonction-publique.gouv.fr" />
+      <outline type="rss" text="Sénat · Fonction publique" title="Sénat · Fonction publique" xmlUrl="https://www.senat.fr/themes/rss/therss19.rss" htmlUrl="https://www.senat.fr" />
+    </outline>
+    <outline text="Finances publiques" title="Finances publiques">
+      <outline type="rss" text="Cour des comptes · Publications" title="Cour des comptes · Publications" xmlUrl="https://www.ccomptes.fr/fr/rss/publications" htmlUrl="https://www.ccomptes.fr" />
+      <outline type="rss" text="Sénat · Budget" title="Sénat · Budget" xmlUrl="https://www.senat.fr/themes/rss/therss10.rss" htmlUrl="https://www.senat.fr" />
+      <outline type="rss" text="Sénat · Économie et finances, fiscalité" title="Sénat · Économie et finances, fiscalité" xmlUrl="https://www.senat.fr/themes/rss/therss17.rss" htmlUrl="https://www.senat.fr" />
+      <outline type="rss" text="economie.gouv.fr · Actualités" title="economie.gouv.fr · Actualités" xmlUrl="https://www.economie.gouv.fr/rss" htmlUrl="https://www.economie.gouv.fr" />
+    </outline>
+    <outline text="Décentralisation et collectivités" title="Décentralisation et collectivités">
+      <outline type="rss" text="Sénat · Collectivités territoriales" title="Sénat · Collectivités territoriales" xmlUrl="https://www.senat.fr/themes/rss/therss1.rss" htmlUrl="https://www.senat.fr" />
+      <outline type="rss" text="DGCL · Actualités" title="DGCL · Actualités" xmlUrl="https://www.collectivites-locales.gouv.fr/rss.xml" htmlUrl="https://www.collectivites-locales.gouv.fr" />
+      <outline type="rss" text="La Gazette des communes · Actualités" title="La Gazette des communes · Actualités" xmlUrl="https://www.lagazettedescommunes.com/feed/" htmlUrl="https://www.lagazettedescommunes.com" />
+    </outline>
+    <outline text="Institutions et droit public" title="Institutions et droit public">
+      <outline type="rss" text="Vie publique · Lois" title="Vie publique · Lois" xmlUrl="https://www.vie-publique.fr/lois-feeds.xml" htmlUrl="https://www.vie-publique.fr" />
+      <outline type="rss" text="Conseil d'État · Actualités" title="Conseil d'État · Actualités" xmlUrl="https://www.conseil-etat.fr/rss/actualites-rss" htmlUrl="https://www.conseil-etat.fr" />
+      <outline type="rss" text="Conseil d'État · Études" title="Conseil d'État · Études" xmlUrl="https://www.conseil-etat.fr/rss/etudes-rss" htmlUrl="https://www.conseil-etat.fr" />
+      <outline type="rss" text="Conseil d'État · Rapports d'activité" title="Conseil d'État · Rapports d'activité" xmlUrl="https://www.conseil-etat.fr/rss/rapports-d-activite-rss" htmlUrl="https://www.conseil-etat.fr" />
+      <outline type="rss" text="Conseil d'État · Avis au Gouvernement et au Parlement" title="Conseil d'État · Avis au Gouvernement et au Parlement" xmlUrl="https://www.conseil-etat.fr/rss/avis-rss" htmlUrl="https://www.conseil-etat.fr" />
+      <outline type="rss" text="Conseil d'État · Analyses de jurisprudence" title="Conseil d'État · Analyses de jurisprudence" xmlUrl="https://www.conseil-etat.fr/rss/analyses-de-jurisprudence-rss" htmlUrl="https://www.conseil-etat.fr" />
+      <outline type="rss" text="Conseil d'État · Discours et interventions" title="Conseil d'État · Discours et interventions" xmlUrl="https://www.conseil-etat.fr/rss/discours-et-interventions-rss" htmlUrl="https://www.conseil-etat.fr" />
+      <outline type="rss" text="Défenseur des droits · Actualités" title="Défenseur des droits · Actualités" xmlUrl="https://www.defenseurdesdroits.fr/rss.xml" htmlUrl="https://www.defenseurdesdroits.fr" />
+      <outline type="rss" text="Sénat · Pouvoirs publics et Constitution" title="Sénat · Pouvoirs publics et Constitution" xmlUrl="https://www.senat.fr/themes/rss/therss9.rss" htmlUrl="https://www.senat.fr" />
+    </outline>
+    <outline text="Transformation et évaluation de l'action publique" title="Transformation et évaluation de l'action publique">
+      <outline type="rss" text="Haut-commissariat à la Stratégie et au Plan" title="Haut-commissariat à la Stratégie et au Plan" xmlUrl="https://www.strategie-plan.gouv.fr/rss.xml" htmlUrl="https://www.strategie-plan.gouv.fr" />
+      <outline type="rss" text="DITP · Actualités" title="DITP · Actualités" xmlUrl="https://www.modernisation.gouv.fr/rss.xml" htmlUrl="https://www.modernisation.gouv.fr" />
+    </outline>
+    <outline text="Politiques sociales et santé" title="Politiques sociales et santé">
+      <outline type="rss" text="Sénat · Sécurité sociale" title="Sénat · Sécurité sociale" xmlUrl="https://www.senat.fr/themes/rss/therss25.rss" htmlUrl="https://www.senat.fr" />
+    </outline>
+    <outline text="Actualité générale" title="Actualité générale">
+      <outline type="rss" text="Vie publique · Actualités" title="Vie publique · Actualités" xmlUrl="https://www.vie-publique.fr/actualites-feeds.xml" htmlUrl="https://www.vie-publique.fr" />
+      <outline type="rss" text="Vie publique · Rapports publics" title="Vie publique · Rapports publics" xmlUrl="https://www.vie-publique.fr/rapports-feeds.xml" htmlUrl="https://www.vie-publique.fr" />
+      <outline type="rss" text="Vie publique · Discours" title="Vie publique · Discours" xmlUrl="https://www.vie-publique.fr/discours-feeds.xml" htmlUrl="https://www.vie-publique.fr" />
+      <outline type="rss" text="Sénat · Derniers rapports" title="Sénat · Derniers rapports" xmlUrl="https://www.senat.fr/rss/rapports.rss" htmlUrl="https://www.senat.fr" />
+    </outline>
+  </body>
+</opml>

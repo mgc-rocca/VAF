@@ -1,0 +1,92 @@
+{% extends "base.html.j2" %}
+{% block content %}
+<h1>{{ title }}</h1>
+<p class="intro">{{ intro }}</p>
+
+{% if problems %}
+<details class="warn">
+  <summary>{{ problems|length }} flux à surveiller</summary>
+  <ul>{% for h in problems[:8] %}<li>{{ h.feed.title }} : {{ h.problem }}</li>{% endfor %}
+  {% if problems|length > 8 %}<li>…</li>{% endif %}</ul>
+  <a href="{{ root }}sources.html">Voir toutes les sources</a>
+</details>
+{% endif %}
+
+<div class="filters scroll" role="group" aria-label="Filtrer par thème">
+  <button class="chip" type="button" data-theme="" aria-pressed="true">Tous</button>
+  {% for t in themes %}<button class="chip" type="button" data-theme="{{ t.id }}" aria-pressed="false">{{ t.label }}</button>
+  {% endfor %}
+</div>
+<div class="filters">
+  <button class="chip" type="button" id="reports-only" aria-pressed="false">Rapports et études seulement</button>
+</div>
+<input type="search" id="q" placeholder="Rechercher dans les titres et résumés" aria-label="Rechercher">
+
+<p id="empty" class="intro" hidden>Aucun article ne correspond.</p>
+{% if not days %}<p class="intro">Aucun article pour l'instant : la première collecte n'a pas encore eu lieu.</p>{% endif %}
+
+{% for day, items in days %}
+<section class="day">
+  <h2 class="day">{{ day }}</h2>
+  {% for a in items %}
+  <article data-themes="{{ a.themes|join(' ') }}" data-kind="{{ a.kind }}">
+    <h3><a href="{{ a.url }}" rel="noopener" target="_blank">{{ a.title }}</a></h3>
+    <div class="meta">
+      <span>{{ source_names.get(a.source_id, a.source_id) }}</span>
+      <span>· {{ a.published_at|heure }}</span>
+      <span class="tag kind-{{ a.kind }}">{{ kinds.get(a.kind, a.kind) }}</span>
+      {% for t in a.themes %}<span class="tag">{{ conf.theme_label(t) }}</span>{% endfor %}
+    </div>
+    {% if a.summary %}<p>{{ a.summary }}</p>{% endif %}
+  </article>
+  {% endfor %}
+</section>
+{% endfor %}
+
+{% if page == "index" and months %}
+<p class="intro">Plus ancien : <a href="{{ root }}archives/index.html">archives par mois</a>.</p>
+{% endif %}
+
+<script>
+(() => {
+  const params = new URLSearchParams(location.hash.slice(1));
+  let theme = params.get("theme") || "";
+  let reportsOnly = params.get("rapports") === "1";
+  const q = document.getElementById("q");
+  q.value = params.get("q") || "";
+  const reportKinds = new Set({{ report_kinds|list|tojson }});
+  const chips = document.querySelectorAll("[data-theme]");
+  const reportsBtn = document.getElementById("reports-only");
+  const fold = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+
+  function apply() {
+    const terms = fold(q.value).split(/\s+/).filter(Boolean);
+    let shown = 0;
+    document.querySelectorAll("section.day").forEach(sec => {
+      let inSec = 0;
+      sec.querySelectorAll("article").forEach(a => {
+        const ok = (!theme || a.dataset.themes.split(" ").includes(theme))
+          && (!reportsOnly || reportKinds.has(a.dataset.kind))
+          && (!terms.length || terms.every(t => fold(a.textContent).includes(t)));
+        a.hidden = !ok;
+        if (ok) inSec++;
+      });
+      sec.hidden = inSec === 0;
+      shown += inSec;
+    });
+    document.getElementById("empty").hidden = shown > 0 || !document.querySelector("section.day");
+    chips.forEach(c => c.setAttribute("aria-pressed", String(c.dataset.theme === theme)));
+    reportsBtn.setAttribute("aria-pressed", String(reportsOnly));
+    const h = new URLSearchParams();
+    if (theme) h.set("theme", theme);
+    if (reportsOnly) h.set("rapports", "1");
+    if (q.value) h.set("q", q.value);
+    history.replaceState(null, "", h.toString() ? "#" + h : location.pathname);
+  }
+  chips.forEach(c => c.addEventListener("click", () => { theme = c.dataset.theme; apply(); }));
+  reportsBtn.addEventListener("click", () => { reportsOnly = !reportsOnly; apply(); });
+  q.addEventListener("input", apply);
+  apply();
+})();
+</script>
+{% endblock %}

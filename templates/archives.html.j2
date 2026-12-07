@@ -1,0 +1,12 @@
+{% extends "base.html.j2" %}
+{% block content %}
+<h1>Archives</h1>
+{% if months %}
+<ul>
+  {% for m, n in months %}<li><a href="{{ m }}.html">{{ month_label(m) }}</a> ({{ n }} articles)</li>
+  {% endfor %}
+</ul>
+{% else %}
+<p class="intro">Pas encore d'archives.</p>
+{% endif %}
+{% endblock %}
