@@ -54,6 +54,14 @@ def group_by_day(articles: list[Article]) -> list[tuple[str, list[Article]]]:
             for day, items in groupby(ordered, key=lambda a: _local(a.published_at).date())]
 
 
+def sources_in(articles: list[Article], names: dict[str, str]) -> list[tuple[str, str, int]]:
+    """Sources présentes dans la liste, pour le filtre : (id, nom, nombre d'articles)."""
+    counts: dict[str, int] = {}
+    for a in articles:
+        counts[a.source_id] = counts.get(a.source_id, 0) + 1
+    return sorted(((sid, names.get(sid, sid), n) for sid, n in counts.items()), key=lambda x: x[1].lower())
+
+
 def feed_health(conf: cfg.Config, status: dict, now: datetime) -> list[dict]:
     rows = []
     for source in conf.sources:
@@ -115,11 +123,13 @@ def build(output: Path, store: Store | None = None) -> None:
 
     write("index.html", "list.html.j2", title="Actualités", page="index",
           days=group_by_day(recent), months=months, problems=problems,
+          sources=sources_in(recent, source_names),
           intro=f"Les {RECENT_DAYS} derniers jours, {len(recent)} articles.")
     for m in months:
         items = [a for a in articles if a.published_at.startswith(m)]
         write(f"archives/{m}.html", "list.html.j2", title=month_label(m), page="archives",
               days=group_by_day(items), months=months, problems=[],
+              sources=sources_in(items, source_names),
               intro=f"{len(items)} articles.")
     write("archives/index.html", "archives.html.j2", title="Archives", page="archives",
           months=[(m, sum(a.published_at.startswith(m) for a in articles)) for m in months])

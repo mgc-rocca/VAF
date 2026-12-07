@@ -108,6 +108,9 @@ def test_render_builds_site(tmp_path):
     out = tmp_path / "_site"
     build(out, s)
     assert (out / "index.html").exists()
-    assert "Rapport annuel" in (out / "archives" / "2026-12.html").read_text(encoding="utf-8")
+    archive = (out / "archives" / "2026-12.html").read_text(encoding="utf-8")
+    assert "Rapport annuel" in archive
+    assert '<option value="test">test (2)</option>' in archive  # filtre par source
+    assert 'data-source="test"' in archive
     assert "HTTP 403" in (out / "sources.html").read_text(encoding="utf-8")
     assert (out / "vaf.opml").exists() and (out / "data" / "articles.json").exists()

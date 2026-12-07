@@ -33,7 +33,7 @@ En V1, la collecte pourra écrire dans Supabase sans toucher au site, et inverse
 ## Utilisation au quotidien
 
 - **Lire** : ouvrir le site sur téléphone (l'ajouter à l'écran d'accueil). Filtres par thème,
-  « Rapports et études seulement », recherche. Le filtre est gardé dans l'adresse : on peut
+  par source, « Rapports et études seulement », recherche. Le filtre est gardé dans l'adresse : on peut
   mettre en favori `…/VAF/#theme=fonction-publique`.
 - **Ajouter un lien** : sur GitHub, *Issues > New issue > Ajouter un lien*. L'Action ajoute le lien
   à `data/manual.yaml`, ferme l'issue et republie le site. Seules les issues du propriétaire du
