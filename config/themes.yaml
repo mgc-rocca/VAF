@@ -1,0 +1,91 @@
+# Thèmes de concours utilisés pour classer les articles.
+#
+# Liste provisoire, à arrêter (note de cadrage, point 4 « À trancher »).
+# - id       : identifiant stable (sert de clé en base, ne pas renommer à la légère)
+# - label    : nom affiché
+# - keywords : mots ou expressions qui, trouvés dans le titre ou le résumé,
+#              ajoutent ce thème à un article (en plus des thèmes de son flux).
+#              Insensible à la casse et aux accents.
+
+themes:
+  - id: fonction-publique
+    label: Fonction publique
+    keywords:
+      - fonction publique
+      - fonctionnaire
+      - agents publics
+      - agent public
+      - dgafp
+      - concours administratif
+      - haute fonction publique
+      - dialogue social
+      - remuneration des agents
+      - point d'indice
+
+  - id: finances-publiques
+    label: Finances publiques
+    keywords:
+      - finances publiques
+      - loi de finances
+      - projet de loi de finances
+      - plf
+      - plfss
+      - budget de l'etat
+      - deficit public
+      - dette publique
+      - depenses publiques
+      - fiscalite
+      - prelevements obligatoires
+      - lolf
+
+  - id: territoires
+    label: Décentralisation et collectivités
+    keywords:
+      - decentralisation
+      - collectivites territoriales
+      - collectivites locales
+      - intercommunalite
+      - maires
+      - elus locaux
+      - deconcentration
+      - prefet
+
+  - id: institutions
+    label: Institutions et droit public
+    keywords:
+      - constitution
+      - conseil constitutionnel
+      - conseil d'etat
+      - parlement
+      - juge administratif
+      - droit administratif
+      - etat de droit
+      - referendum
+
+  - id: action-publique
+    label: Transformation et évaluation de l'action publique
+    keywords:
+      - transformation publique
+      - evaluation des politiques publiques
+      - simplification administrative
+      - service public
+      - services publics
+      - numerique public
+      - intelligence artificielle
+      - usagers
+
+  - id: politiques-sociales
+    label: Politiques sociales et santé
+    keywords:
+      - securite sociale
+      - protection sociale
+      - retraites
+      - assurance chomage
+      - sante publique
+      - hopital
+      - dependance
+      - pauvrete
+
+  - id: general
+    label: Actualité générale
+    keywords: []

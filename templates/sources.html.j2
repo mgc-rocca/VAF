@@ -1,0 +1,22 @@
+{% extends "base.html.j2" %}
+{% block content %}
+<h1>Sources</h1>
+<p class="intro">
+  Flux suivis et état de la dernière collecte. Pour les lire dans une application RSS,
+  importer le fichier <a href="{{ root }}vaf.opml">vaf.opml</a> (flux rangés par thème).
+</p>
+<table>
+  <thead><tr><th>Flux</th><th>Thèmes</th><th>Dernier article</th><th>État</th></tr></thead>
+  <tbody>
+  {% for h in health %}
+    <tr>
+      <td><a href="{{ h.feed.url }}" rel="noopener">{{ h.feed.title }}</a>
+        {% if h.feed.note %}<br><small>{{ h.feed.note }}</small>{% endif %}</td>
+      <td>{% for t in h.feed.themes %}{{ conf.theme_label(t) }}{% if not loop.last %}, {% endif %}{% endfor %}</td>
+      <td>{{ h.status.get("last_entry_at")|date_courte }}</td>
+      <td>{% if h.problem %}<span class="ko">{{ h.problem }}</span>{% else %}<span class="ok">OK</span>{% endif %}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

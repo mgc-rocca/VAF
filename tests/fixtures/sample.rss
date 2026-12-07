@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>Flux de test</title>
+  <link>https://exemple.gouv.fr</link>
+  <item>
+    <title>Rapport annuel sur l'état de la fonction publique</title>
+    <link>https://exemple.gouv.fr/rapport-annuel?utm_source=rss&amp;id=3#haut</link>
+    <description>&lt;p&gt;Le rapport de la &lt;strong&gt;DGAFP&lt;/strong&gt; dresse un bilan des effectifs.&lt;/p&gt;</description>
+    <pubDate>Fri, 04 Dec 2026 09:30:00 +0100</pubDate>
+  </item>
+  <item>
+    <title>Projet de loi de finances : les dépenses publiques en hausse</title>
+    <link>https://exemple.gouv.fr/plf</link>
+    <pubDate>Thu, 03 Dec 2026 18:00:00 +0100</pubDate>
+  </item>
+  <item>
+    <title>Entrée sans lien</title>
+  </item>
+</channel>
+</rss>

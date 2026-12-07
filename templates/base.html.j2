@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1f3a5f">
+<title>{{ title }} · VAF</title>
+<link rel="alternate" type="text/x-opml" title="Flux VAF (OPML)" href="{{ root }}vaf.opml">
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #fff; --text: #1b1f24; --muted: #5d6673; --line: #e3e6ea;
+    --accent: #1f3a5f; --accent-soft: #e7eef7; --warn: #8a4b00; --warn-bg: #fff4e0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111418; --card: #1a1f25; --text: #e6e9ed; --muted: #9aa4b1; --line: #2a313a;
+      --accent: #8fb6e8; --accent-soft: #233244; --warn: #ffcf8a; --warn-bg: #3a2c14;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 16px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--accent); }
+  header { background: var(--accent); color: #fff; padding: .75rem 1rem; position: sticky; top: 0; z-index: 2; }
+  @media (prefers-color-scheme: dark) { header { background: #1a2738; } }
+  header .bar { display: flex; align-items: baseline; gap: 1rem; max-width: 46rem; margin: 0 auto; flex-wrap: wrap; }
+  header strong { font-size: 1.1rem; }
+  header nav { display: flex; gap: .9rem; font-size: .95rem; }
+  header nav a { color: #fff; opacity: .8; text-decoration: none; }
+  header nav a[aria-current] { opacity: 1; text-decoration: underline; }
+  main { max-width: 46rem; margin: 0 auto; padding: 1rem; }
+  h1 { font-size: 1.3rem; margin: .25rem 0; }
+  .intro { color: var(--muted); margin: 0 0 1rem; font-size: .9rem; }
+  .filters { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: .75rem; }
+  .filters.scroll { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: -1rem; padding-inline: 1rem; }
+  .filters.scroll::-webkit-scrollbar { display: none; }
+  .chip { flex: none; white-space: nowrap;  border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 999px;
+          padding: .3rem .75rem; font-size: .85rem; cursor: pointer; }
+  .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+  @media (prefers-color-scheme: dark) { .chip[aria-pressed="true"] { color: #111418; } }
+  input[type=search] { width: 100%; padding: .55rem .75rem; border: 1px solid var(--line); border-radius: .5rem;
+                       background: var(--card); color: var(--text); font-size: 1rem; margin-bottom: .75rem; }
+  h2.day { font-size: .85rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 1.25rem 0 .5rem; }
+  article { background: var(--card); border: 1px solid var(--line); border-radius: .6rem; padding: .7rem .85rem; margin-bottom: .55rem; }
+  article h3 { font-size: 1rem; margin: 0 0 .25rem; font-weight: 600; }
+  article h3 a { color: var(--text); text-decoration: none; }
+  article h3 a:visited { color: var(--muted); }
+  article p { margin: .25rem 0 0; font-size: .9rem; color: var(--muted); }
+  .meta { font-size: .78rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: .35rem; align-items: center; }
+  .tag { background: var(--accent-soft); color: var(--accent); border-radius: .3rem; padding: 0 .35rem; }
+  .tag.kind-rapport, .tag.kind-etude { font-weight: 600; }
+  .warn { background: var(--warn-bg); color: var(--warn); border-radius: .5rem; padding: .6rem .8rem; font-size: .88rem; margin-bottom: 1rem; }
+  .warn summary { cursor: pointer; }
+  .warn ul { margin: .3rem 0 0; padding-left: 1.1rem; }
+  table { width: 100%; border-collapse: collapse; font-size: .88rem; background: var(--card); }
+  th, td { text-align: left; padding: .45rem .5rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .ok { color: #2e7d32; } .ko { color: var(--warn); }
+  footer { max-width: 46rem; margin: 2rem auto; padding: 0 1rem; color: var(--muted); font-size: .8rem; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <strong>VAF</strong>
+    <nav>
+      <a href="{{ root }}index.html"{% if page == "index" %} aria-current="page"{% endif %}>Actualités</a>
+      <a href="{{ root }}archives/index.html"{% if page == "archives" %} aria-current="page"{% endif %}>Archives</a>
+      <a href="{{ root }}sources.html"{% if page == "sources" %} aria-current="page"{% endif %}>Sources</a>
+    </nav>
+  </div>
+</header>
+<main>
+{% block content %}{% endblock %}
+</main>
+<footer>
+  Mis à jour le {{ generated_at }} (heure de Paris). Titres, résumés et liens repris des flux publics des sources ;
+  les contenus restent la propriété de leurs auteurs.
+  · <a href="{{ root }}vaf.opml">Flux pour un lecteur RSS (OPML)</a>
+  · <a href="{{ root }}data/articles.json">Données (JSON)</a>
+</footer>
+</body>
+</html>

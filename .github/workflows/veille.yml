@@ -1,0 +1,107 @@
+# Collecte les flux, met à jour data/ et publie le site sur GitHub Pages.
+#
+# Déclencheurs :
+# - planifié 3 fois par jour (horaires approximatifs : GitHub peut décaler
+#   ou sauter un passage ; tâche désactivée après 60 jours sans activité
+#   sur le dépôt, à réactiver depuis l'onglet Actions) ;
+# - à la main (onglet Actions > « Mise à jour de la veille » > Run workflow) ;
+# - quand config/, data/manual.yaml, vaf/ ou templates/ changent sur main ;
+# - quand Martin ouvre une issue « Ajouter un lien » (label `lien`).
+name: Mise à jour de la veille
+
+on:
+  schedule:
+    - cron: "17 5,11,17 * * *" # vers 6 h, 12 h et 18 h, heure de Paris (hiver)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "config/**"
+      - "data/manual.yaml"
+      - "vaf/**"
+      - "templates/**"
+      - "requirements.txt"
+      - ".github/workflows/veille.yml"
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: veille
+  cancel-in-progress: false
+
+jobs:
+  update:
+    # Les issues ne sont prises en compte que si elles viennent du propriétaire
+    # du dépôt et portent le label `lien` (le dépôt est public).
+    if: >-
+      github.event_name != 'issues' ||
+      (github.event.issue.user.login == github.repository_owner &&
+       contains(github.event.issue.labels.*.name, 'lien'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Ajouter le lien de l'issue
+        if: github.event_name == 'issues'
+        run: python -m vaf.manual from-issue
+
+      - name: Collecter les flux
+        if: github.event_name != 'issues'
+        run: python -m vaf.collect
+
+      - name: Exporter l'OPML
+        run: python -m vaf.opml
+
+      - name: Enregistrer les données dans le dépôt
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data feeds.opml
+          if git diff --cached --quiet; then
+            echo "Aucun changement."
+            exit 0
+          fi
+          git commit -m "Veille : mise à jour du $(date -u +'%Y-%m-%d %H:%M') UTC"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((i * 5))
+          done
+          exit 1
+
+      - name: Fermer l'issue
+        if: github.event_name == 'issues'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ github.event.issue.number }}
+        run: gh issue close "$ISSUE" --repo "$GITHUB_REPOSITORY" --comment "Lien ajouté à data/manual.yaml, le site sera à jour dans quelques minutes."
+
+      - name: Générer le site
+        run: python -m vaf.render
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
