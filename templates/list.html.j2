@@ -18,6 +18,11 @@
   {% endfor %}
 </div>
 <div class="filters">
+  <select id="source" aria-label="Filtrer par source">
+    <option value="">Toutes les sources</option>
+    {% for sid, name, n in sources %}<option value="{{ sid }}">{{ name }} ({{ n }})</option>
+    {% endfor %}
+  </select>
   <button class="chip" type="button" id="reports-only" aria-pressed="false">Rapports et études seulement</button>
 </div>
 <input type="search" id="q" placeholder="Rechercher dans les titres et résumés" aria-label="Rechercher">
@@ -29,7 +34,7 @@
 <section class="day">
   <h2 class="day">{{ day }}</h2>
   {% for a in items %}
-  <article data-themes="{{ a.themes|join(' ') }}" data-kind="{{ a.kind }}">
+  <article data-themes="{{ a.themes|join(' ') }}" data-kind="{{ a.kind }}" data-source="{{ a.source_id }}">
     <h3><a href="{{ a.url }}" rel="noopener" target="_blank">{{ a.title }}</a></h3>
     <div class="meta">
       <span>{{ source_names.get(a.source_id, a.source_id) }}</span>
@@ -52,6 +57,9 @@
   const params = new URLSearchParams(location.hash.slice(1));
   let theme = params.get("theme") || "";
   let reportsOnly = params.get("rapports") === "1";
+  const sourceSel = document.getElementById("source");
+  sourceSel.value = params.get("source") || "";
+  if (sourceSel.selectedIndex < 0) sourceSel.value = "";
   const q = document.getElementById("q");
   q.value = params.get("q") || "";
   const reportKinds = new Set({{ report_kinds|list|tojson }});
@@ -66,6 +74,7 @@
       let inSec = 0;
       sec.querySelectorAll("article").forEach(a => {
         const ok = (!theme || a.dataset.themes.split(" ").includes(theme))
+          && (!sourceSel.value || a.dataset.source === sourceSel.value)
           && (!reportsOnly || reportKinds.has(a.dataset.kind))
           && (!terms.length || terms.every(t => fold(a.textContent).includes(t)));
         a.hidden = !ok;
@@ -79,6 +88,7 @@
     reportsBtn.setAttribute("aria-pressed", String(reportsOnly));
     const h = new URLSearchParams();
     if (theme) h.set("theme", theme);
+    if (sourceSel.value) h.set("source", sourceSel.value);
     if (reportsOnly) h.set("rapports", "1");
     if (q.value) h.set("q", q.value);
     history.replaceState(null, "", h.toString() ? "#" + h : location.pathname);
@@ -86,6 +96,7 @@
   chips.forEach(c => c.addEventListener("click", () => { theme = c.dataset.theme; apply(); }));
   reportsBtn.addEventListener("click", () => { reportsOnly = !reportsOnly; apply(); });
   q.addEventListener("input", apply);
+  sourceSel.addEventListener("change", apply);
   apply();
 })();
 </script>
