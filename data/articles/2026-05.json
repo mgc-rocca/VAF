@@ -1,5 +1,56 @@
 [
  {
+  "id": "df6f60891f619912",
+  "url": "https://institut-rousseau.fr/publications/projet-de-loi-constitutionnelle-pour-l-autonomie-corse-quand-la-diff-renciation-des-droits-ouvre-la-porte-leur-r-gression",
+  "title": "Projet de loi constitutionnelle pour l’autonomie corse : quand la différenciation des droits ouvre la porte à leur régression",
+  "summary": null,
+  "published_at": "2026-05-31T22:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-rousseau",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-rousseau"
+  ]
+ },
+ {
+  "id": "9fb16599195089f6",
+  "url": "https://institut-rousseau.fr/publications/marins-bloqu-s-ormuz-la-n-cessit-d-une-op-ration-d-assistance-humanitaire-internationale",
+  "title": "Marins bloqués à Ormuz : la nécessité d’une opération d’assistance humanitaire internationale",
+  "summary": null,
+  "published_at": "2026-05-31T22:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-rousseau",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-rousseau"
+  ]
+ },
+ {
+  "id": "1354131bb3aef9b8",
+  "url": "https://institut-rousseau.fr/publications/conomie-circulaire-un-n-cessaire-recadrage-critique",
+  "title": "Économie circulaire : un nécessaire recadrage critique",
+  "summary": "Limites et promesses de l'économie circulaire comme outil de transition écologique.",
+  "published_at": "2026-05-31T22:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-rousseau",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-rousseau"
+  ]
+ },
+ {
   "id": "7eec052e7da5e7c2",
   "url": "https://www.vie-publique.fr/loi/303239-nouvelle-caledonie-natifs-elections-provinciales-loi-28-mai-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
   "title": "Loi organique du 28 mai 2026 portant régularisation des natifs dans le corps électoral pour les élections au congrès et aux assemblées de province de la Nouvelle-Calédonie",
@@ -66,6 +117,40 @@
   ],
   "feed_ids": [
    "conseil-etat-discours"
+  ]
+ },
+ {
+  "id": "53805c631a9434c3",
+  "url": "https://www.generationlibre.eu/fuites-de-donnees-en-france-lechec-du-modele-reglementaire-europeen/",
+  "title": "Fuites de données en France : l’échec du modèle réglementaire européen",
+  "summary": "Face à l'explosion des fuites de données, Génération Libre dénonce l'échec du RGPD et propose un changement de paradigme : le droit de propriété pour reprendre le contrôle de vos données. L’article Fuites de données en France : l’échec du modèle réglementaire européen est apparu en premier sur GenerationLibre .",
+  "published_at": "2026-05-20T06:12:31+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "generation-libre",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "generation-libre"
+  ]
+ },
+ {
+  "id": "b304e6f9991dd182",
+  "url": "https://www.fondationconcorde.com/quand-les-populistes-trahissent-le-peuple-le-3-juin-2026-des-8h/",
+  "title": "“Quand les populistes trahissent le peuple”, le 3 juin 2026 dès 8h",
+  "summary": "Venez assister à la rencontre avec Jean-François Copé, autour de son livre, le 3 juin prochain à la Terrasse des Champs-Elysées (75008) dès 8h ! Inscriptions par mail uniquement : info@fondationconcorde.com",
+  "published_at": "2026-05-19T10:19:23+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "fondation-concorde",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "fondation-concorde"
   ]
  },
  {

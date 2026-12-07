@@ -1,5 +1,22 @@
 [
  {
+  "id": "d751cf5bfefebf19",
+  "url": "https://institut-rousseau.fr/publications/entre-responsabilit-et-transformation-analyse-de-l-thique-des-affaires-de-matthieu-caron",
+  "title": "Entre responsabilité et transformation : analyse de L’éthique des affaires de Matthieu Caron",
+  "summary": "Dans son ouvrage, L’éthique des affaires, Matthieu Caron met en lumière la nécessité de repenser le rôle des entreprises au-delà de la seule recherche du profit, en conciliant performance économique, responsabilité sociale et intérêt général. L’auteur distingue trois niveaux d’engagement éthique - compliance, RSE et refondation de la gouvernance des entreprises (RGE) - et plaide pour une gouvernance plus démocratique intégrant pleinement les parties prenantes. Il souligne également les limites …",
+  "published_at": "2026-06-30T22:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-rousseau",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-rousseau"
+  ]
+ },
+ {
   "id": "96ccca403eb0b5f1",
   "url": "https://www.vie-publique.fr/loi/302666-habilitation-de-la-martinique-energie-eau-assainissement-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
   "title": "Loi du 30 juin 2026 portant habilitation de l'assemblée de Martinique à fixer des règles applicables sur son territoire en application de l'article 73 de la Constitution en matière d'énergie, d'eau et d'assainissement",
@@ -14,6 +31,92 @@
   ],
   "feed_ids": [
    "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "7b827c31f98bd3b3",
+  "url": "https://institut-rousseau.fr/publications/les-affaires-sarkozy-et-le-pen-l-aune-du-contrat-social-de-rousseau",
+  "title": "Les affaires Sarkozy et Le Pen à l’aune du Contrat Social de Rousseau",
+  "summary": null,
+  "published_at": "2026-06-30T22:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-rousseau",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-rousseau"
+  ]
+ },
+ {
+  "id": "753489499540b84d",
+  "url": "https://institut-rousseau.fr/publications/le-r-f-rendum-d-initiative-partag-e-lever-le-triple-verrou-qui-bloque-cet-outil-d-mocratique",
+  "title": "Le référendum d'initiative partagée, lever le triple verrou qui bloque cet outil démocratique",
+  "summary": null,
+  "published_at": "2026-06-30T22:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-rousseau",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "institutions"
+  ],
+  "feed_ids": [
+   "institut-rousseau"
+  ]
+ },
+ {
+  "id": "2840f397b53830f3",
+  "url": "https://institut-rousseau.fr/publications/qui-fa-onne-les-id-es-qui-dessinent-notre-avenir",
+  "title": "Qui façonne les idées qui dessinent notre avenir ?",
+  "summary": "Et si la vitalité d'une démocratie se mesurait aussi à la place qu'elle accorde aux citoyens dans la fabrique des idées et des décisions ? C'est la question qu'a soulevée la table ronde consacrée aux think tanks, à laquelle l'Institut Rousseau a participé le 3 juin, au Salon des Affaires Publiques et de l'Influence. Derrière un sujet en apparence réservé aux spécialistes se dessinait une interrogation bien plus structurante : qui façonne notre avenir commun ?",
+  "published_at": "2026-06-30T22:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-rousseau",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-rousseau"
+  ]
+ },
+ {
+  "id": "12b984d2662d171c",
+  "url": "https://institut-rousseau.fr/publications/lyhanna-prendre-la-responsabilit-au-s-rieux",
+  "title": "Lyhanna : prendre la responsabilité au sérieux",
+  "summary": null,
+  "published_at": "2026-06-30T22:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-rousseau",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-rousseau"
+  ]
+ },
+ {
+  "id": "06b12ce8b37e2cfd",
+  "url": "https://institut-rousseau.fr/publications/l-espagne-r-f-rence-europ-enne-des-politiques-f-ministes-des-enseignements-pour-la-france",
+  "title": "L’Espagne, référence européenne des politiques féministes : des enseignements pour la France",
+  "summary": "L’Espagne s’est imposée comme une référence européenne dans la lutte contre les violences faites aux femmes grâce à une politique globale, des moyens pérennes et une forte volonté politique. Malgré certaines limites, ses résultats sont nettement supérieurs à ceux de la France, notamment en matière de féminicides. La France gagnerait à s’inspirer de ce modèle en adoptant une loi-cadre, en renforçant les dispositifs de protection et en investissant davantage dans la prévention et l’accompagnement …",
+  "published_at": "2026-06-30T22:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-rousseau",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-rousseau"
   ]
  },
  {
@@ -67,6 +170,23 @@
   ],
   "feed_ids": [
    "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "173245c3b883a292",
+  "url": "https://www.fondationconcorde.com/le-reve-numerique-francais-a-lepreuve-du-reel-reprendre-la-main-est-devenu-un-devoir/",
+  "title": "Le rêve numérique français à l’épreuve du réel : reprendre la main est devenu un devoir !",
+  "summary": "Pendant plus de vingt ans, le numérique a été associé à la promesse d’une société connectée grâce à des réseaux pour tous et partout. En France, cette promesse a été tenue. Mais toute révolution finit un jour par rencontrer le réel…",
+  "published_at": "2026-06-29T10:06:19+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "fondation-concorde",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "fondation-concorde"
   ]
  },
  {
@@ -312,6 +432,23 @@
   ]
  },
  {
+  "id": "f5eb44d281ecf45a",
+  "url": "https://www.assemblee-nationale.fr/17/rap-info/i2932.asp",
+  "title": "N° 2932 rapport d'information - Rapport d'information de M. Maxime Amblard et M. Vincent Rolland déposé en application de l'article 146-3 du règlement, par le comité d'évaluation et de contrôle des politiques publiques sur l'évaluation du chèque énergie",
+  "summary": null,
+  "published_at": "2026-06-19T13:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "assemblee-nationale",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "assemblee-nationale-cec"
+  ]
+ },
+ {
   "id": "2811bc7c3ea77234",
   "url": "https://www.vie-publique.fr/loi/303724-dispositions-dadaptation-droit-des-outre-mer-proposition-de-loi-ddadom?egn-publisher=dila_vp&egn-name=informer_rss_lois",
   "title": "Proposition de loi portant diverses dispositions d'adaptation du droit des outre-mer",
@@ -364,6 +501,23 @@
   ]
  },
  {
+  "id": "379603bdc48b3994",
+  "url": "https://www.ipp.eu/conference-budget-les-etudes-sont-en-ligne/",
+  "title": "Conférence budget : les études sont en ligne",
+  "summary": "Les travaux des chercheuses et chercheurs de l’IPP présentés cet après midi lors de la conférence budget sont en ligne. (...) L’article Conférence budget : les études sont en ligne est apparu en premier sur Institut des politiques publiques .",
+  "published_at": "2026-06-16T19:53:49+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "ipp",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "ipp"
+  ]
+ },
+ {
   "id": "3e52eb1950ad7b89",
   "url": "http://www.conseil-etat.fr/decisions-de-justice/jurisprudence/analyses-de-jurisprudence/fiches-mensuelles-d-analyse-de-jurisprudence/analyses-du-tribunal-des-conflits-de-mai-2026",
   "title": "Analyses du Tribunal des conflits de mai 2026",
@@ -378,6 +532,23 @@
   ],
   "feed_ids": [
    "conseil-etat-jurisprudence"
+  ]
+ },
+ {
+  "id": "b649da5140c75fa7",
+  "url": "https://www.generationlibre.eu/note-du-dpe-information-au-dpe-sanction-itineraire-dun-devoiement-gl-mai-2026/",
+  "title": "Du DPE-information au DPE-sanction : itinéraire d’un dévoiement",
+  "summary": "Face à l'explosion des fuites de données, Génération Libre dénonce l'échec du RGPD et propose un changement de paradigme : le droit de propriété pour reprendre le contrôle de vos données. L’article Du DPE-information au DPE-sanction : itinéraire d’un dévoiement est apparu en premier sur GenerationLibre .",
+  "published_at": "2026-06-15T08:59:59+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "generation-libre",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "generation-libre"
   ]
  },
  {
@@ -518,6 +689,23 @@
   ]
  },
  {
+  "id": "f3090fdba894ac75",
+  "url": "https://www.assemblee-nationale.fr/17/rap-info/i2909.asp",
+  "title": "N° 2909 rapport d'information - Rapport d'information de M. François Jolivet et Mme Karine Lebon déposé en application de l'article 146-3 du règlement, par le comité d'évaluation et de contrôle des politiques publiques d'évaluation de la politique du logement social dans les Outre-mer",
+  "summary": null,
+  "published_at": "2026-06-11T10:15:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "assemblee-nationale",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "assemblee-nationale-cec"
+  ]
+ },
+ {
   "id": "8a568c4d4d62022d",
   "url": "http://www.conseil-etat.fr/avis-consultatifs/derniers-avis-rendus/au-gouvernement/avis-sur-un-projet-de-loi-visant-la-relance-et-la-decentralisation-du-logement",
   "title": "Avis sur un projet de loi visant la relance et la décentralisation du logement",
@@ -605,6 +793,40 @@
   ]
  },
  {
+  "id": "c38a95129329aad3",
+  "url": "https://www.fondationconcorde.com/luxe-francais-le-vrai-danger-est-en-france-il-est-chez-nous-jacques-marceau-thierry-legrand-dans-les-echos/",
+  "title": "Luxe français : “le vrai danger est en France, il est chez-nous”, Jacques Marceau & Thierry Legrand dans Les Echos",
+  "summary": "Retrouvez l’analyse du luxe français par le président de notre Conseil Scientifique, Jacques Marceau et Thierry Legrand, associé et directeur général d’Exponens, parue dans les Echos le 8 juin 2026. Accédez à la tribune sans plus tarder : https://www.lesechos.fr/idees-debats/cercle/luxe-francais-le-vrai-danger-est-en-france-il-est-chez-nous-2235549",
+  "published_at": "2026-06-10T07:46:20+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "fondation-concorde",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "fondation-concorde"
+  ]
+ },
+ {
+  "id": "dea5129be0f5e3d9",
+  "url": "https://www.hautconseilclimat.fr/actualites/nomination-de-benjamin-konnert-en-tant-que-directeur-adjoint-du-haut-conseil-pour-le-climat/",
+  "title": "Nomination de Benjamin Konnert en tant que Directeur Adjoint du Haut conseil pour le climat",
+  "summary": "De formation initiale en sciences politiques et géographie des risques, Benjamin Konnert dispose d’une solide expérience à l’interface entre sciences et action publique. Il a occupé différents postes de coordination et de production de rapports d’expertise dans le domaine du climat et de la biodiversité, notamment à la Royal Society de Londres (Académie des sciences […] L’article Nomination de Benjamin Konnert en tant que Directeur Adjoint du Haut conseil pour le climat est apparu en premier …",
+  "published_at": "2026-06-08T14:58:05+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "haut-conseil-climat",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "haut-conseil-climat"
+  ]
+ },
+ {
   "id": "8910aab77bcccbae",
   "url": "https://www.vie-publique.fr/loi/299363-contrat-de-professionnalisation-experimental-loi-du-4-juin-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
   "title": "Loi du 4 juin 2026 portant pérennisation du contrat de professionnalisation expérimental",
@@ -637,6 +859,23 @@
   ],
   "feed_ids": [
    "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "82c676311b5e98f6",
+  "url": "https://www.hautconseilclimat.fr/actualites/publication-de-deux-notes-redigees-par-marta-torre-schaub-a-lattention-du-haut-conseil-pour-le-climat/",
+  "title": "Publication de deux notes rédigées par Marta Torre Schaub à l’attention du Haut conseil pour le climat",
+  "summary": "Marta Torre Schaub, juriste, spécialiste de l’environnement et du changement climatique et directrice de recherche au CNRS, a rédigé deux notes à l’attention du Haut conseil pour le climat (HCC) dans le cadre d’une mission d’expertise visant à éclairer les travaux du HCC sur les aspects juridiques liés aux politiques de la France en matière […] L’article Publication de deux notes rédigées par Marta Torre Schaub à l’attention du Haut conseil pour le climat est apparu en premier sur Haut Conseil …",
+  "published_at": "2026-06-04T10:01:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "haut-conseil-climat",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "haut-conseil-climat"
   ]
  },
  {

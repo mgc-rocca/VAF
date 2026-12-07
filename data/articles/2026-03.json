@@ -17,6 +17,23 @@
   ]
  },
  {
+  "id": "aa76e649ea874760",
+  "url": "https://institut-rousseau.fr/publications/crise-aide-humanitaire-ong",
+  "title": "L’effondrement du modèle de l’aide humanitaire internationale traduit la rupture des pays occidentaux, principaux financeurs, avec une société civile agissante.",
+  "summary": "Par Pierre Micheletti, médecin, administrateur de SOS Méditerranée-France, président d’honneur d’Action Contre la Faim, membre associé de l’Observatoire Canadien sur les Crises et l’Action Humanitaire...",
+  "published_at": "2026-03-23T23:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-rousseau",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-rousseau"
+  ]
+ },
+ {
   "id": "1aff3bddf0efc8b2",
   "url": "http://www.conseil-etat.fr/publications-colloques/discours-et-contributions/dialogue-des-juridictions-un-engagement-commun-discours-de-didier-roland-tabuteau-a-l-occasion-du-colloque-cour-de-cassation-conseil-d-etat",
   "title": "Dialogue des juridictions, un engagement commun : discours de Didier-Roland Tabuteau à l'occasion du colloque Cour de cassation / Conseil d’État",
@@ -51,6 +68,23 @@
   ]
  },
  {
+  "id": "a17206a5f4182aa1",
+  "url": "https://institut-rousseau.fr/publications/big-oil-renewables-venezuela-oil",
+  "title": "Les majors pétrolières n'investiront pas au Venezuela, pour la même raison qu'elles n'investiront pas dans les énergies renouvelables",
+  "summary": "Note analysant pourquoi les cinq majors pétrolières (ExxonMobil, Chevron, TotalEnergies, BP, Shell), contrôlées par les mêmes grands fonds d'investissement institutionnels, ne réinvestiront massivement ni dans le pétrole vénézuélien ni dans les énergies renouvelables.",
+  "published_at": "2026-03-13T23:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-rousseau",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-rousseau"
+  ]
+ },
+ {
   "id": "0ffb18643316285e",
   "url": "https://www.fonction-publique.gouv.fr/toutes-les-publications/rapport-2024-sur-legalite-professionnelle-entre-les-femmes-et-les-hommes-dans-la-fonction-publique",
   "title": "Rapport 2024 sur l’égalité professionnelle entre les femmes et les hommes dans la fonction publique",
@@ -82,6 +116,58 @@
   ],
   "feed_ids": [
    "dgafp-publications"
+  ]
+ },
+ {
+  "id": "deaebd02edaefa4f",
+  "url": "https://www.generationlibre.eu/legrandgaspillage/",
+  "title": "Le grand gaspillage. Analyse des subventions municipales à Paris, Lyon et Marseille",
+  "summary": "Analyse de plus de 8 000 subventions municipales à Paris, Lyon et Marseille : 473 millions d’euros distribués chaque année, souvent sans évaluation ni transparence. La note de Génération Libre propose six réformes pour rationaliser ces dépenses publiques locales. L’article Le grand gaspillage. Analyse des subventions municipales à Paris, Lyon et Marseille est apparu en premier sur GenerationLibre .",
+  "published_at": "2026-03-11T07:35:47+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "generation-libre",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "generation-libre"
+  ]
+ },
+ {
+  "id": "9521762096506f46",
+  "url": "https://institut-rousseau.fr/publications/economie-circulaire-critique",
+  "title": "Économie circulaire : un nécessaire recadrage critique",
+  "summary": "Limites et promesses de l'économie circulaire comme outil de transition écologique.",
+  "published_at": "2026-03-04T23:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-rousseau",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-rousseau"
+  ]
+ },
+ {
+  "id": "77c293808ec15276",
+  "url": "https://www.fondationconcorde.com/la-lettre-de-concorde-n5-mars-2026/",
+  "title": "La Lettre de Concorde N°5/ mars 2026",
+  "summary": "Retrouvez la cinquième Lettre de Concorde ! Un ensemble d’articles, rédigés par : notre Président Christian de Boissieu, Nicolas Sironneau, vice-Président, et Jacques Marceau, Président du Conseil Scientifique.",
+  "published_at": "2026-03-04T16:45:50+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "fondation-concorde",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "fondation-concorde"
   ]
  }
 ]

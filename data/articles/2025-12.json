@@ -17,6 +17,23 @@
   ]
  },
  {
+  "id": "91f494e3c0c65e19",
+  "url": "https://institut-rousseau.fr/publications/bilan-cop30-belem-gael-giraud",
+  "title": "Un petit bilan d’une COP 30 pas totalement négative par Gaël Giraud",
+  "summary": "La plupart des médias dressent un bilan catastrophique de la trentième édition de la COP, qui eut lieu, cette année, à Belém, au Brésil, située à la fois aux portes de la forêt amazonienne et au bord ...",
+  "published_at": "2025-12-12T23:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-rousseau",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-rousseau"
+  ]
+ },
+ {
   "id": "dd8de28b4364439b",
   "url": "http://www.conseil-etat.fr/publications-colloques/discours-et-contributions/le-juge-administratif-et-le-climat-article-de-didier-roland-tabuteau-vice-president-du-conseil-d-etat",
   "title": "Le juge administratif et le climat : article de Didier-Roland Tabuteau, vice-président du Conseil d’État",
@@ -49,6 +66,40 @@
   ],
   "feed_ids": [
    "conseil-etat-discours"
+  ]
+ },
+ {
+  "id": "05ff16b3a4146c9f",
+  "url": "https://www.fondationconcorde.com/lettre-concorde-n4/",
+  "title": "La Lettre de Concorde N°4/ novembre-décembre 2025",
+  "summary": "Retrouvez la quatrième Lettre de Concorde ! Un ensemble d’articles, rédigés par : notre Président Christian de Boissieu et Xavier Fontanet, ancien Président d’Essilor.",
+  "published_at": "2025-12-04T12:31:39+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "fondation-concorde",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "fondation-concorde"
+  ]
+ },
+ {
+  "id": "5903bf29e9aa9d6c",
+  "url": "https://www.fondationconcorde.com/christian-de-boissieu-dans-les-echos-la-reforme-du-franc-cfa-est-plus-que-jamais-dactualite/",
+  "title": "Christian de Boissieu dans les Echos : « La réforme du franc CFA est plus que jamais d’actualité »",
+  "summary": "Découvrez la tribune de notre président, Christian de Boissieu, dans les Echos sur la réforme du franc CFA. Cliquez sur le lien pour la lire dans son intégralité : « La réforme du franc CFA est plus que jamais d’actualité » | Les Echos",
+  "published_at": "2025-12-03T13:32:38+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "fondation-concorde",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "fondation-concorde"
   ]
  },
  {

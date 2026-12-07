@@ -16,5 +16,22 @@
   "feed_ids": [
    "defenseur-des-droits-actualites"
   ]
+ },
+ {
+  "id": "39c60a39ff62b103",
+  "url": "https://droit.cairn.info/journal-revue-francaise-d-administration-publique-2022-3?lang=en",
+  "title": "Public sector accounting | Revue française d’administration publique (2022/3 No 183)",
+  "summary": "Pages 649 à 651 | Explaining two centuries of public accounting | Sébastien Kott Pages 653 à 666 | Construction-Deconstruction of public sector accounting | Sébastien Kott Pages 667 à 680 | The legal regime of public accounts | Aurélien Camus Pages 681 à 691 | The ordinance of September 14, 1822: an example of the influence of commercial accounting on state accounting? | Pierre Labardin Pages 693 à 706 | Two ignored administrative codes: the general regulations on public accounting of 1838 and …",
+  "published_at": "2023-01-09T23:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "rfap",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "rfap-cairn"
+  ]
  }
 ]

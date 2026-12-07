@@ -1,5 +1,56 @@
 [
  {
+  "id": "0046b015b2e9bb25",
+  "url": "https://droit.cairn.info/journal-revue-francaise-d-administration-publique-2024-1?lang=en",
+  "title": "State and internal security. The dynamics of reform | Revue française d’administration publique (2024/1 No 185)",
+  "summary": "Pages 3 à 3 | Editorial Pages 7 à 23 | Introduction | Valérie Icard , Élodie Lemaire , Jacques de Maillard Pages 25 à 44 | Police hierarchy and police cultures: internal antagonisms and their consequences on police-public relations | Christian Mouhanna Pages 45 à 63 | A reform between opacity and injunction, an improbable mobilization. The judicial police grapples with departmentalisation | Marion Guenot , Jean-Michel Schlosser Pages 65 à 87 | Police oversight agencies and the rule of law: the …",
+  "published_at": "2024-09-22T22:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "rfap",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "rfap-cairn"
+  ]
+ },
+ {
+  "id": "d2c930db2bdc3aaf",
+  "url": "https://www.autoritedelaconcurrence.fr/fr/node/10589",
+  "title": "Txaran Echegu",
+  "summary": "Txaran Echegu Rapporteur à l'Autorité txaran.echegu@autoritedelaconcurrence.fr",
+  "published_at": "2024-09-19T08:34:22+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "autorite-concurrence",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "autorite-concurrence"
+  ]
+ },
+ {
+  "id": "091e3385db1cc36f",
+  "url": "https://www.autoritedelaconcurrence.fr/fr/node/10588",
+  "title": "Valentin Baudin",
+  "summary": "Valentin Baudin Rapporteur à l'Autorité valentin.baudin@autoritedelaconcurrence.fr",
+  "published_at": "2024-09-19T08:34:12+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "autorite-concurrence",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "autorite-concurrence"
+  ]
+ },
+ {
   "id": "e4e2ac9611a63b47",
   "url": "http://www.conseil-etat.fr/publications-colloques/etudes/etudes-annuelles/etude-annuelle-sur-la-souverainete",
   "title": "Étude annuelle sur la souveraineté",

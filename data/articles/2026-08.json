@@ -17,6 +17,74 @@
   ]
  },
  {
+  "id": "148f5a7ad6044204",
+  "url": "https://www.ipp.eu/baisse-demographique-moins-deleves-mais-faut-il-moins-denseignants/",
+  "title": "Baisse démographique : moins d’élèves, mais faut-il moins d’enseignants ?",
+  "summary": "Plus d’11 millions d’élèves effectueront leur rentrée scolaire à compter de ce mardi 1er septembre en France. C’est également la (...) L’article Baisse démographique : moins d’élèves, mais faut-il moins d’enseignants ? est apparu en premier sur Institut des politiques publiques .",
+  "published_at": "2026-08-31T15:44:31+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "ipp",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "ipp"
+  ]
+ },
+ {
+  "id": "b5a4fef67089824e",
+  "url": "https://www.cglpl.fr/publications/en-liberte-une-bd-de-mathieu-sapin-en-immersion-avec-le-cglpl",
+  "title": "En liberté : une BD de Mathieu Sapin en immersion avec le CGLPL",
+  "summary": "The post En liberté : une BD de Mathieu Sapin en immersion avec le CGLPL appeared first on CGLPL .",
+  "published_at": "2026-08-28T08:17:29+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "cglpl",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "cglpl"
+  ]
+ },
+ {
+  "id": "ff6d08392cc90abd",
+  "url": "https://www.insee.fr/fr/statistiques/9031856",
+  "title": "Les ZFE renforcent le verdissement du parc automobile et contribuent au recul de ses émissions polluantes",
+  "summary": "La mise en place de neuf zones à faibles émissions (ZFE) dans les grandes métropoles régionales jusqu'en 2023 encourage le renouvellement du parc automobile, en faveur de voitures moins polluantes. L’effet des ZFE reste toutefois faible par rapport au renouvellement tendanciel du parc, lié à l’obsolescence progressive des véhicules anciens et leur remplacement par des véhicules neufs. Sur cinq ans, le parc des voitures les moins polluantes (Crit’Air 1 et électriques) augmente de 88,4 % dans les …",
+  "published_at": "2026-08-27T15:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "1e84138aeb8aa3ae",
+  "url": "https://www.insee.fr/fr/statistiques/9039123",
+  "title": "L’impact des zones à faibles émissions sur le parc automobile en France",
+  "summary": null,
+  "published_at": "2026-08-27T15:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
   "id": "2d4babff63f18b98",
   "url": "https://www.fonction-publique.gouv.fr/toutes-les-publications/bilan-dactivite-2024-des-plates-formes-regionales-dappui-interministeriel-la-gestion-des-ressources-humaines-pfrh",
   "title": "Bilan d'activité 2024 des plates-formes régionales d'appui interministériel à la gestion des ressources humaines (PFRH)",
@@ -31,6 +99,24 @@
   ],
   "feed_ids": [
    "dgafp-publications"
+  ]
+ },
+ {
+  "id": "73b7e1dc8c3c8e86",
+  "url": "https://www.ipp.eu/sous-indexation-desindexation-des-retraites-bien-poser-les-termes-du-debat/",
+  "title": "Sous-indexation/désindexation des retraites : bien poser les termes du débat",
+  "summary": "La thématique de la désindexation (ou de la sous-indexation) des pensions de retraite de base est revenue récemment dans le (...) L’article Sous-indexation/désindexation des retraites : bien poser les termes du débat est apparu en premier sur Institut des politiques publiques .",
+  "published_at": "2026-08-26T13:25:28+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "ipp",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques",
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "ipp"
   ]
  },
  {
@@ -65,6 +151,23 @@
   ],
   "feed_ids": [
    "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "937b0b99749e44d8",
+  "url": "https://www.generationlibre.eu/enrichissez-vous/",
+  "title": "Patrons et salariés : enrichissez-vous !",
+  "summary": "Face à l'explosion des fuites de données, Génération Libre dénonce l'échec du RGPD et propose un changement de paradigme : le droit de propriété pour reprendre le contrôle de vos données. L’article Patrons et salariés : enrichissez-vous ! est apparu en premier sur GenerationLibre .",
+  "published_at": "2026-08-24T07:22:53+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "generation-libre",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "generation-libre"
   ]
  },
  {
@@ -184,6 +287,40 @@
   ],
   "feed_ids": [
    "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "af7dc98a57a63e95",
+  "url": "https://www.cglpl.fr/publications/prison-de-bordeaux-gradignan-le-tribunal-administratif-de-bordeaux-ordonne-des-mesures-durgence-face-a-lindignite-des-conditions-de-detention",
+  "title": "Prison de Bordeaux-Gradignan : le tribunal administratif de Bordeaux ordonne des mesures d’urgence face à l’indignité des conditions de détention",
+  "summary": "The post Prison de Bordeaux-Gradignan : le tribunal administratif de Bordeaux ordonne des mesures d’urgence face à l’indignité des conditions de détention appeared first on CGLPL .",
+  "published_at": "2026-08-10T17:42:17+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "cglpl",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "cglpl"
+  ]
+ },
+ {
+  "id": "cbf0db31482ffe6c",
+  "url": "https://www.cglpl.fr/publications/infirmerie-psychiatrique-de-la-prefecture-de-police-de-paris-le-conseil-detat-ordonne-des-mesures-pour-garantir-les-droits-fondamentaux-des-patients",
+  "title": "Infirmerie psychiatrique de la préfecture de police de Paris : le Conseil d’État ordonne des mesures pour garantir les droits fondamentaux des patients",
+  "summary": "The post Infirmerie psychiatrique de la préfecture de police de Paris : le Conseil d’État ordonne des mesures pour garantir les droits fondamentaux des patients appeared first on CGLPL .",
+  "published_at": "2026-08-10T17:31:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "cglpl",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "cglpl"
   ]
  },
  {

@@ -1,5 +1,22 @@
 [
  {
+  "id": "1bf6b8992269a381",
+  "url": "https://institut-rousseau.fr/publications/annuler-les-dettes-publiques-d-tenues-par-la-bce-pourquoi-les-objections-ne-tiennent-pas",
+  "title": "Annuler les dettes publiques détenues par la BCE : pourquoi les objections ne tiennent pas",
+  "summary": "Dans cette note, Nicolas Dufrêne revient sur la proposition d’annuler tout ou partie des dettes publiques détenues par l’Eurosystème, formulée dès 2020 avec Alain Grandjean et soutenue en 2021 par plus de 150 économistes européens. Six ans après les premières controverses, l’auteur réexamine à la lumière des faits les principales objections économiques, comptables et juridiques qui lui avaient été opposées : pertes des banques centrales, disparition des dividendes, nécessité d’une …",
+  "published_at": "2026-07-31T22:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-rousseau",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-rousseau"
+  ]
+ },
+ {
   "id": "be3e2529ee69cc48",
   "url": "https://www.vie-publique.fr/loi/302835-allongement-retention-etrangers-dangereux-loi-philippine-27-juillet-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
   "title": "Loi du 27 juillet 2026 visant à renforcer la sécurité, la rétention administrative et la prévention des risques d’attentat",
@@ -155,6 +172,40 @@
   ]
  },
  {
+  "id": "59dc31de2d6e8787",
+  "url": "https://www.cglpl.fr/publications/uhsa-publication-de-huit-rapports-de-visite",
+  "title": "UHSA: publication de huit rapports de visite",
+  "summary": "The post UHSA: publication de huit rapports de visite appeared first on CGLPL .",
+  "published_at": "2026-07-20T10:02:44+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "cglpl",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "cglpl"
+  ]
+ },
+ {
+  "id": "c01f3b4eb8e14105",
+  "url": "https://www.cglpl.fr/publications/publication-de-rapports-de-visite-60",
+  "title": "Publication de rapports de visite",
+  "summary": "The post Publication de rapports de visite appeared first on CGLPL .",
+  "published_at": "2026-07-17T14:15:09+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "cglpl",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "cglpl"
+  ]
+ },
+ {
   "id": "5837a16df0c08a20",
   "url": "https://www.fonction-publique.gouv.fr/toutes-les-publications/guide-agir-pour-son-projet-de-mobilite-professionnelle-edition-2026",
   "title": "Guide \"Agir pour son projet de mobilité professionnelle\" (édition 2026)",
@@ -275,6 +326,57 @@
   ]
  },
  {
+  "id": "e92e468bc512b12b",
+  "url": "https://www.ipp.eu/budget-2027/",
+  "title": "Quels enjeux pour le budget 2027 ?",
+  "summary": "Le 15 juin dernier 2026, les chercheuses et chercheurs de l’IPP ont présenté leurs analyses et réflexions autour des grands (...) L’article Quels enjeux pour le budget 2027 ? est apparu en premier sur Institut des politiques publiques .",
+  "published_at": "2026-07-14T18:26:19+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "ipp",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "ipp"
+  ]
+ },
+ {
+  "id": "0faac1dbca3c0749",
+  "url": "https://www.ipp.eu/defile-du-14-juillet-et-augmentation-des-depenses-militaires/",
+  "title": "Sous les drapeaux, l’impôt",
+  "summary": "Comment financer ces dépenses supplémentaires pour les armées ? L’article Sous les drapeaux, l’impôt est apparu en premier sur Institut des politiques publiques .",
+  "published_at": "2026-07-14T13:07:33+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "ipp",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "ipp"
+  ]
+ },
+ {
+  "id": "757f9d1e8068ba7a",
+  "url": "https://www.ipp.eu/conference-de-presse-du-projet-brsa/",
+  "title": "Présentation des résultats de l’évaluation du dispositif d’accompagnement rénové des bénéficiaires du RSA",
+  "summary": "Présentation des résultats de l'évaluation du dispositif d'accompagnement rénové des bénéficiaires du RSA. L’article Présentation des résultats de l’évaluation du dispositif d’accompagnement rénové des bénéficiaires du RSA est apparu en premier sur Institut des politiques publiques .",
+  "published_at": "2026-07-14T12:51:44+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "ipp",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "ipp"
+  ]
+ },
+ {
   "id": "475a8aafe278eadb",
   "url": "https://www.fonction-publique.gouv.fr/toutes-les-publications/autorisations-speciales-dabsence-le-point-sur-vos-droits",
   "title": "Autorisations spéciales d’absence - Le point sur vos droits",
@@ -289,6 +391,23 @@
   ],
   "feed_ids": [
    "dgafp-publications"
+  ]
+ },
+ {
+  "id": "4c567551d240e471",
+  "url": "https://www.hautconseilclimat.fr/actualites/dangers-climatiques-la-france-face-a-ses-responsabilites-8eme-rapport-annuel-du-hcc/",
+  "title": "Dangers climatiques : la France face à ses responsabilités – 8ème rapport annuel du HCC",
+  "summary": "Des chocs d’une ampleur inédite En 2025, le niveau de réchauffement planétaire dû aux activités humaines atteint 1,4°C. Il se poursuit à un rythme record et l’Europe est le continent qui se réchauffe le plus vite. Les impacts du changement climatique deviennent de plus en plus dangereux pour la santé, pour les écosystèmes, pour […] L’article Dangers climatiques : la France face à ses responsabilités – 8ème rapport annuel du HCC est apparu en premier sur Haut Conseil pour le climat .",
+  "published_at": "2026-07-09T05:00:32+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "haut-conseil-climat",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "haut-conseil-climat"
   ]
  },
  {
@@ -341,6 +460,57 @@
   ],
   "feed_ids": [
    "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "a3c04a940dc42345",
+  "url": "https://www.ipp.eu/audition-des-auteurs-du-chapitre-finances-publiques-qui-est-responsable-du-deficit-public-au-senat/",
+  "title": "Audition des auteurs du chapitre « Finances publiques : Qui est responsable du déficit public ? » au Sénat",
+  "summary": "Octave De Brouwer, Antoine Bozio et Ilya Eryzhenskiy ont été auditionnés ce mercredi 8 juillet par la mission parlementaire sur (...) L’article Audition des auteurs du chapitre « Finances publiques : Qui est responsable du déficit public ? » au Sénat est apparu en premier sur Institut des politiques publiques .",
+  "published_at": "2026-07-08T20:51:15+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "ipp",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "ipp"
+  ]
+ },
+ {
+  "id": "8567791bfceb793b",
+  "url": "https://www.assemblee-nationale.fr/17/rap-info/i3020.asp",
+  "title": "N° 3020 rapport d'information - Rapport d'information de Mme Agnès Firmin Le Bodo et M. Matthias Renault déposé en application de l'article 146-3 du règlement, par le comité d'évaluation et de contrôle des politiques publiques sur l'évaluation de la compétitivité des ports français",
+  "summary": null,
+  "published_at": "2026-07-07T17:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "assemblee-nationale",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "assemblee-nationale-cec"
+  ]
+ },
+ {
+  "id": "2f476c66b1a34a1a",
+  "url": "https://droit.cairn.info/journal-revue-francaise-d-administration-publique-2025-2?lang=en",
+  "title": "Calls for proposals | Revue française d’administration publique (2025/2 n° 189)",
+  "summary": "Pages 289 à 293 | Front matter Pages 295 à 313 | Calls for proposals as a policy instrument: Diffusion, professionalisation, and contestations | Simon Cottin-Marx , Renaud Epstein , Gilles Jeannot Pages 315 à 340 | A typology of calls for proposals according to their financial circuits | Antoine Ducastel , Edoardo Ferlazzo Pages 341 à 362 | Enrolment, autonomy and discipline. What the European call for proposals does to cultural organisations | Mehdi Arfaoui Pages 363 à 385 | Transforming …",
+  "published_at": "2026-07-02T22:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "rfap",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "rfap-cairn"
   ]
  }
 ]

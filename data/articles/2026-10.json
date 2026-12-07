@@ -35,6 +35,40 @@
   ]
  },
  {
+  "id": "1cfecf8299ca01c4",
+  "url": "https://www.i4ce.org/adaptation-changement-climatique-silence-matignon/",
+  "title": "Adaptation au changement climatique : dans le silence de Matignon",
+  "summary": "Après l'été caniculaire de 2026, le Premier ministre a commandé à un Plan d'accélération de l'adaptation de la France au changement climatique, remis fin septembre. Et depuis ? Silence radio. L’article Adaptation au changement climatique : dans le silence de Matignon est apparu en premier sur I4CE .",
+  "published_at": "2026-10-29T16:52:20+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "i4ce",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "i4ce"
+  ]
+ },
+ {
+  "id": "c9e955608ceabace",
+  "url": "https://tnova.fr/democratie/politique-institutions/presidentielle-2027-la-peur-au-centre/",
+  "title": "Présidentielle 2027 : la peur au centre",
+  "summary": "Que disent les Français lorsqu’on leur demande, sans aucune proposition de réponse, ce que leur évoque l’échéance de 2027 ? Les enquêtes menées depuis fin avril par Toluna Harris Interactive montrent que, si le désir de changement arrive toujours en tête des expressions spontanées, un vent d’inquiétude croissante souffle sur le centre et le centre-gauche.",
+  "published_at": "2026-10-29T04:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "terra-nova",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "terra-nova"
+  ]
+ },
+ {
   "id": "bbc866a89cdb6b83",
   "url": "http://www.conseil-etat.fr/actualites/prevention-des-conflits-d-interets-le-conseil-d-etat-precise-les-regles-et-l-office-de-la-haute-autorite-pour-la-transparence-de-la-vie-publique",
   "title": "Prévention des conflits d’intérêts : Le Conseil d’État précise les règles et l’office de la Haute autorité pour la transparence de la vie publique",
@@ -86,6 +120,23 @@
   ]
  },
  {
+  "id": "6f8c67230d92e180",
+  "url": "https://www.insee.fr/fr/statistiques/9103970",
+  "title": "L'investissement agricole depuis 1990 : diffusion des machines spécialisées et de l'informatique, recul des plantations et du bétail reproducteur",
+  "summary": "Depuis 1990, le modèle productif agricole s’est transformé par un recours accru au capital. Le taux d'investissement agricole, qui rapporte la formation brute de capital fixe (FBCF) à la valeur ajoutée, est ainsi passé de 23,4 % à 37,5 % entre les périodes 1990-1994 et 2020-2024. La mécanisation des exploitations a accru la productivité du travail, si bien que, dans le même temps, l’emploi agricole a chuté de 50,9 %.En 2020-2024, la FBCF est très majoritairement consacrée à l'acquisition …",
+  "published_at": "2026-10-28T16:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
   "id": "c2c90be4aad5f037",
   "url": "https://www.vie-publique.fr/loi/305089-projet-de-loi-casseur-payeur-reparation-dommages-saisie-allocations?egn-publisher=dila_vp&egn-name=informer_rss_lois",
   "title": "Projet de loi relatif à la réparation des dommages résultant de violences ou de dégradations commises dans l'espace public et au recouvrement des dommages et intérêts",
@@ -100,6 +151,23 @@
   ],
   "feed_ids": [
    "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "11d3625cce405e98",
+  "url": "https://tnova.fr/societe/education/enseignements-scolaires-ce-quil-faut-retenir-de-plus-des-comparaisons-internationales/",
+  "title": "Enseignements scolaires : ce qu’il faut retenir (de plus ?) des comparaisons internationales",
+  "summary": "L’expression massive du malaise lycéen ces dernières semaines a surpris nombre d’observateurs. Pourtant, les revendications des élèves rejoignent le diagnostic qu’on peut porter sur notre système scolaire à la lumière des comparaisons internationales.",
+  "published_at": "2026-10-27T04:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "terra-nova",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "terra-nova"
   ]
  },
  {
@@ -137,6 +205,91 @@
   ]
  },
  {
+  "id": "36e0ae4822ad5ff2",
+  "url": "https://www.conseil-constitutionnel.fr/actualites/la-decision-en-bref-decision-n-2026-1229-qpc-du-23-octobre-2026",
+  "title": "La décision en bref : décision n° 2026-1229 QPC du 23 octobre 2026",
+  "summary": null,
+  "published_at": "2026-10-23T10:38:54+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "2362b1d912607913",
+  "url": "https://www.i4ce.org/plan-relance-agricole-viser-juste-climat/",
+  "title": "Plan de relance agricole : comment viser juste ?",
+  "summary": "Face aux pertes considérables de l’été 2026 dans l'agriculture, le gouvernement a annoncé un plan de relance de plus d’un milliard d’euros. L’article Plan de relance agricole : comment viser juste ? est apparu en premier sur I4CE .",
+  "published_at": "2026-10-23T08:45:58+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "i4ce",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "i4ce"
+  ]
+ },
+ {
+  "id": "4918692ee9d296f7",
+  "url": "https://www.i4ce.org/quel-plan-relance-agriculture-francaise-climat/",
+  "title": "Quel plan de relance pour l’agriculture française ?",
+  "summary": "Après avoir annoncé plus d’un milliard d’euros d’aides d’urgence pour l'agriculture après l'été, un plan de relance est annoncé. L’article Quel plan de relance pour l’agriculture française ? est apparu en premier sur I4CE .",
+  "published_at": "2026-10-23T08:45:35+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "i4ce",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "i4ce"
+  ]
+ },
+ {
+  "id": "30ccb9bc8d1d23db",
+  "url": "https://www.conseil-constitutionnel.fr/actualites/communique/decision-n-2026-12301231-qpc-du-23-octobre-2026-communique-de-presse",
+  "title": "Décision n° 2026-1230/1231 QPC du 23 octobre 2026 - Communiqué de presse",
+  "summary": "Le Conseil constitutionnel censure le gel du montant des cotisations d’assurance maladie complémentaire pour 2026.",
+  "published_at": "2026-10-23T08:30:12+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "8b98f0acd60c1b50",
+  "url": "https://www.conseil-constitutionnel.fr/actualites/la-decision-en-bref-decision-n-2026-12301231-qpc-du-23-octobre-2026",
+  "title": "La décision en bref : décision n° 2026-1230/1231 QPC du 23 octobre 2026",
+  "summary": null,
+  "published_at": "2026-10-23T07:54:16+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
   "id": "bb91c26a59402423",
   "url": "https://www.vie-publique.fr/loi/297630-bistrots-en-zone-rurale-debits-de-boissons-proposition-de-loi-kasbarian?egn-publisher=dila_vp&egn-name=informer_rss_lois",
   "title": "Proposition de loi simplifiant l'ouverture des débits de boissons en zone rurale",
@@ -154,6 +307,91 @@
   ]
  },
  {
+  "id": "8e2096a0a0a7f041",
+  "url": "https://www.insee.fr/fr/statistiques/9087193",
+  "title": "Les salaires dans le secteur privé en 2025",
+  "summary": "En 2025, un salarié du secteur privé gagne en moyenne 2 797 euros net par mois en équivalent temps plein (EQTP). L’inflation poursuivant sa décrue en 2025 (+0,9 %, après +2,0 % en 2024), le salaire net moyen en euros constants progresse pour la deuxième année consécutive : +1,5 %, après +0,8 % en 2024.La moitié des salariés du secteur privé perçoit moins de 2 238 euros net par mois en EQTP. Un salarié sur dix gagne moins de 1 519 euros, tandis qu’un sur dix perçoit plus de 4 441 euros.En 2025 …",
+  "published_at": "2026-10-22T15:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "df87e1096a32a6e1",
+  "url": "https://www.conseil-constitutionnel.fr/decision/2026/20261230_1231QPC.htm",
+  "title": "Décision n° 2026-1230/1231 QPC du 23 octobre 2026",
+  "summary": null,
+  "published_at": "2026-10-22T14:12:43+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "fdad9387b17749a7",
+  "url": "https://www.conseil-constitutionnel.fr/decision/2026/20261229QPC.htm",
+  "title": "Décision n° 2026-1229 QPC du 23 octobre 2026",
+  "summary": null,
+  "published_at": "2026-10-22T13:17:01+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "f78aab0b2eec0e60",
+  "url": "https://www.conseil-constitutionnel.fr/decision/2026/20261228QPC.htm",
+  "title": "Décision n° 2026-1228 QPC du 22 octobre 2026",
+  "summary": null,
+  "published_at": "2026-10-22T13:17:01+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "aa19a12ba7002509",
+  "url": "https://www.conseil-constitutionnel.fr/actualites/la-decision-en-bref-decision-n-2026-1228-qpc-du-22-octobre-2026",
+  "title": "La décision en bref : décision n° 2026-1228 QPC du 22 octobre 2026",
+  "summary": null,
+  "published_at": "2026-10-22T08:41:47+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
   "id": "146c98f78a45f572",
   "url": "https://www.vie-publique.fr/loi/303411-etablissements-medico-sociaux-experimentaux-esms-loi-du-21-octobre-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
   "title": "Loi du 21 octobre 2026 visant à assouplir la procédure d'autorisation des établissements et services sociaux et médico-sociaux à caractère expérimental",
@@ -168,6 +406,40 @@
   ],
   "feed_ids": [
    "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "0b2670e2396baae9",
+  "url": "https://www.fondationconcorde.com/la-lettre-de-concorde-n6-octobre-2026/",
+  "title": "La Lettre de Concorde N°6/ octobre 2026",
+  "summary": "Dans ce numéro :Sur le fil du rasoir, éditorial de Christian de Boissieu, Président de la Fondation ConcordeEntreprises familiales : un rempart pour notre souveraineté économique ?, par Timothée Waxin, membre du Conseil scientifiqueComment l’Europe peut-elle peser dans la course aux télécommunications spatiales ?, par Jean-Benoit Arvis, membre du Conseil scientifiqueRetrouvez également notre prochain rendez-vous,...",
+  "published_at": "2026-10-21T16:49:04+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "fondation-concorde",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "fondation-concorde"
+  ]
+ },
+ {
+  "id": "7764952731e20b2d",
+  "url": "https://tnova.fr/societe/immigration-integration-non-discrimination/immigration-et-emploi-en-france-decodage-dune-radiographie-manipulee/",
+  "title": "Immigration et emploi en France : décodage d’une radiographie manipulée",
+  "summary": "La main d’œuvre étrangère est-elle un atout pour l’économie française ? Les « analyses » qui tentent de démontrer une faible participation des étrangers au marché du travail procèdent à une série de falsifications qui sont ici démontées.",
+  "published_at": "2026-10-21T05:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "terra-nova",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "terra-nova"
   ]
  },
  {
@@ -222,6 +494,23 @@
   ]
  },
  {
+  "id": "dd18687f028d006d",
+  "url": "https://www.insee.fr/fr/statistiques/9086100",
+  "title": "Les fortes hausses de prix entre 2020 et 2024 ont favorisé la rentabilité économique des grossistes de l’agroalimentaire",
+  "summary": "Les grossistes de l’agroalimentaire sont des acteurs majeurs de la distribution de ces produits, qui réalisent 49 milliards d’euros de marge commerciale en 2025. Entre 2020 et 2024, les prix du commerce de gros agroalimentaire ont fortement augmenté, dans le sillage de la hausse des cours mondiaux des produits agricoles et de l’énergie, provoquée notamment par la reprise économique post-Covid et le déclenchement de la guerre en Ukraine.Au cours de cette période, les ventes ont crû de façon très …",
+  "published_at": "2026-10-20T15:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
   "id": "51dd729d213672ff",
   "url": "http://www.conseil-etat.fr/publications-colloques/discours-et-contributions/80e-anniversaire-du-premier-statut-des-fonctionnaires-discours-de-marc-guillaume-vice-president-du-conseil-d-etat",
   "title": "« 80e anniversaire du premier statut des fonctionnaires » : discours de Marc Guillaume, vice-président du Conseil d'Etat",
@@ -273,6 +562,142 @@
   ]
  },
  {
+  "id": "cc86a99b225acf92",
+  "url": "https://tnova.fr/ecologie/climat/9-fiona-mille/",
+  "title": "JO 2030, surtourisme, réchauffement climatique… comment réinventer la montagne ?",
+  "summary": "Quel avenir pour la montagne face au réchauffement climatique ? Entre disparition progressive de la neige, crise du modèle économique des stations de ski et organisation des Jeux olympiques d’hiver 2030 dans les Alpes françaises, les territoires de montagne sont confrontés à des défis environnementaux, économiques et sociaux majeurs.",
+  "published_at": "2026-10-17T22:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "terra-nova",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "terra-nova"
+  ]
+ },
+ {
+  "id": "164abcd306a0f485",
+  "url": "https://www.conseil-constitutionnel.fr/actualites/la-decision-en-bref-decision-n-2026-1225-qpc-du-16-octobre-2026",
+  "title": "La décision en bref : décision n° 2026-1225 QPC du 16 octobre 2026",
+  "summary": null,
+  "published_at": "2026-10-16T09:59:36+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "1db6b431e3b11367",
+  "url": "https://www.conseil-constitutionnel.fr/actualites/la-decision-en-bref-decision-n-2026-1227-qpc-du-16-octobre-2026",
+  "title": "La décision en bref : décision n° 2026-1227 QPC du 16 octobre 2026",
+  "summary": null,
+  "published_at": "2026-10-16T08:19:48+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "7de764ae852b575b",
+  "url": "https://www.conseil-constitutionnel.fr/actualites/la-decision-en-bref-decision-n-2026-1226-qpc-du-16-octobre-2026",
+  "title": "La décision en bref : décision n° 2026-1226 QPC du 16 octobre 2026",
+  "summary": null,
+  "published_at": "2026-10-16T08:06:15+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "4b9deaa339d788c7",
+  "url": "https://www.conseil-constitutionnel.fr/decision/2026/20261227QPC.htm",
+  "title": "Décision n° 2026-1227 QPC du 16 octobre 2026",
+  "summary": null,
+  "published_at": "2026-10-16T07:38:57+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "19ec58ce8c13960d",
+  "url": "https://www.conseil-constitutionnel.fr/actualites/communique/decision-n-2026-1225-qpc-du-16-octobre-2026-communique-de-presse",
+  "title": "Décision n° 2026-1225 QPC du 16 octobre 2026 - Communiqué de presse",
+  "summary": "Le Conseil constitutionnel admet la validation de contributions versées pendant quatre années par les entreprises du secteur pharmaceutique au titre de la « clause de sauvegarde » des médicaments.",
+  "published_at": "2026-10-16T07:19:26+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "f6a525d859d4ace5",
+  "url": "https://www.conseil-constitutionnel.fr/decision/2026/20261225QPC.htm",
+  "title": "Décision n° 2026-1225 QPC du 16 octobre 2026",
+  "summary": null,
+  "published_at": "2026-10-16T07:17:27+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "7d5ce82e2e592b31",
+  "url": "https://www.conseil-constitutionnel.fr/decision/2026/20261226QPC.htm",
+  "title": "Décision n° 2026-1226 QPC du 16 octobre 2026",
+  "summary": null,
+  "published_at": "2026-10-16T07:17:27+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
   "id": "bdefb0294e35d3fc",
   "url": "https://www.vie-publique.fr/loi/304983-prescription-de-laction-publique-penal-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
   "title": "Proposition de loi réformant la prescription de l'action publique en matière criminelle et actualisant la notion d'obstacle insurmontable",
@@ -287,6 +712,40 @@
   ],
   "feed_ids": [
    "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "e7779d0ea208acff",
+  "url": "https://www.insee.fr/fr/statistiques/9071848",
+  "title": "Les décès en 2025",
+  "summary": "En 2025, 647 818 personnes sont décédées en France, soit 1,0 % de plus qu’en 2024 (en neutralisant le fait que l’année 2024 est bissextile). Cette hausse est notamment liée à l’épidémie de grippe hivernale, particulièrement virulente en janvier 2025. Elle s’inscrit également dans une tendance de fond observée depuis le début des années 2010, liée à l’arrivée à des âges de forte mortalité des générations nombreuses du baby-boom. Sur les huit premiers mois de 2026, les décès augmentent légèrement …",
+  "published_at": "2026-10-15T15:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "8e71f246fdf8b953",
+  "url": "https://www.conseil-constitutionnel.fr/decision/2026/2026341L.htm",
+  "title": "Décision n° 2026-341 L du 15 octobre 2026",
+  "summary": null,
+  "published_at": "2026-10-15T13:48:21+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
   ]
  },
  {
@@ -375,6 +834,74 @@
   ]
  },
  {
+  "id": "4a70ed93e0a5a4b0",
+  "url": "https://www.insee.fr/fr/statistiques/9082794",
+  "title": "Mesures du volume de la production d’enseignement non marchand",
+  "summary": null,
+  "published_at": "2026-10-14T15:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "3e6fdede1794c92a",
+  "url": "https://www.cglpl.fr/publications/le-mandat-de-dominique-simonnnot-sest-acheve-le-13-octobre-2026",
+  "title": "Le mandat de Dominique Simonnot s’est achevé le 13 octobre 2026",
+  "summary": "The post Le mandat de Dominique Simonnot s’est achevé le 13 octobre 2026 appeared first on CGLPL .",
+  "published_at": "2026-10-14T14:09:23+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "cglpl",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "cglpl"
+  ]
+ },
+ {
+  "id": "cb5216c25c58644e",
+  "url": "https://www.hautconseilclimat.fr/actualites/publication-dune-note-sur-les-points-de-vigilance-pour-la-revision-post-2030-du-seqe-ue-1/",
+  "title": "Publication d’une note sur les points de vigilance pour la révision post-2030 du SEQE-UE 1",
+  "summary": "Le Haut conseil pour le climat publie une note détaillant les points de vigilance pour la révision post-2030 du marché carbone européen (SEQE-UE 1). Cette note rappelle que le SEQE-UE 1 est un instrument clé de la lutte contre le changement climatique et élément central de la politique climatique de l’UE. L’intérêt de la France […] L’article Publication d’une note sur les points de vigilance pour la révision post-2030 du SEQE-UE 1 est apparu en premier sur Haut Conseil pour le climat .",
+  "published_at": "2026-10-14T12:38:54+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "haut-conseil-climat",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "haut-conseil-climat"
+  ]
+ },
+ {
+  "id": "0cb2f4cc83f10780",
+  "url": "https://www.ipp.eu/mobilisation-des-lyceens-le-sentiment-dinegalite-territoriale-peut-il-etre-objective/",
+  "title": "Mobilisation des lycéens : le sentiment d’inégalité territoriale peut-il être objectivé ?",
+  "summary": "Depuis la fin du mois de septembre 2026, une partie des lycéens se mobilisent fortement pour revendiquer de meilleures conditions (...) L’article Mobilisation des lycéens : le sentiment d’inégalité territoriale peut-il être objectivé ? est apparu en premier sur Institut des politiques publiques .",
+  "published_at": "2026-10-14T03:32:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "ipp",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "ipp"
+  ]
+ },
+ {
   "id": "4419f6dbe23bd044",
   "url": "https://www.vie-publique.fr/loi/304947-proposition-de-loi-relative-la-modernisation-de-la-radio?egn-publisher=dila_vp&egn-name=informer_rss_lois",
   "title": "Proposition de loi relative à la modernisation de la radio",
@@ -389,6 +916,74 @@
   ],
   "feed_ids": [
    "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "69417fcd9feb09ad",
+  "url": "https://www.insee.fr/fr/statistiques/9074153",
+  "title": "Émissions de gaz à effet de serre et empreinte carbone de la France en 2025",
+  "summary": "En 2025, les émissions de gaz à effet de serre des unités résidentes françaises, qui incluent certaines émissions à l’étranger pour le transport maritime et aérien notamment, s'établissent à 398 millions de tonnes équivalent CO2 (Mt CO2 éq), soit 5,8 tonnes par personne, alors que l’empreinte carbone de la France est estimée à 571 Mt CO2 éq, soit 8,3 tonnes par personne. La différence s’explique par les émissions importées pour satisfaire la demande finale française, nettes des émissions …",
+  "published_at": "2026-10-13T15:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "432b53a58c8c2f63",
+  "url": "https://www.insee.fr/fr/statistiques/9070970",
+  "title": "Entre 2010 et 2025, demande finale intérieure en hausse mais empreinte carbone en baisse, principalement grâce à la décarbonation des produits",
+  "summary": "Entre 2010 et 2025, l’empreinte carbone de la France a diminué de 23 % (hors émissions directes des ménages) alors que la demande finale intérieure a augmenté, en volume, de 18 %. Le contenu carbone unitaire de la demande finale, exprimé en kg équivalent CO₂ par euro constant, a donc reculé de 35 % sur la période, ce qui caractérise une situation de découplage.En décomposant la demande finale entre 64 biens et services différents, la baisse du contenu carbone produit par produit explique 85 % …",
+  "published_at": "2026-10-13T15:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "bd8a484885dc1770",
+  "url": "https://tnova.fr/societe/education/enfants-et-ecrans-prendre-le-probleme-a-la-racine/",
+  "title": "Enfants et écrans : prendre le problème à la racine",
+  "summary": "Pour réduire le temps passé par les jeunes enfants devant les écrans, il ne suffit pas d’adresser des messages de prévention, parfois culpabilisants, aux parents : il faut surtout les aider à occuper différemment le temps de leurs enfants, en leur suggérant des activités et en mettant à leur disposition des jeux ou des livres adaptés aux différentes étapes de la petite enfance.",
+  "published_at": "2026-10-13T03:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "terra-nova",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "terra-nova"
+  ]
+ },
+ {
+  "id": "4e31e085054bc12a",
+  "url": "https://www.assemblee-nationale.fr/17/rap-info/i3294.asp",
+  "title": "N° 3294 rapport d'information - Rapport d'information de M. Louis Boyard et Mme Liliana Tanguy déposé en application de l'article 146-3 du règlement, par le comité d'évaluation et de contrôle des politiques publiques sur l'évaluation des conditions de travail des étudiants en médecine",
+  "summary": null,
+  "published_at": "2026-10-13T00:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "assemblee-nationale",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "assemblee-nationale-cec"
   ]
  },
  {
@@ -426,6 +1021,23 @@
   ]
  },
  {
+  "id": "e1839a62b8899273",
+  "url": "https://www.cglpl.fr/publications/les-enferme%c2%b7es-episode-8-dans-les-geoles-podcast",
+  "title": "Les Enfermé·es – Episode 8 : Dans les geôles",
+  "summary": "The post Les Enfermé·es – Episode 8 : Dans les geôles appeared first on CGLPL .",
+  "published_at": "2026-10-12T08:00:21+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "cglpl",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "cglpl"
+  ]
+ },
+ {
   "id": "9c1e8134841069cb",
   "url": "https://www.fonction-publique.gouv.fr/toutes-les-publications/rapport-annuel-sur-letat-de-la-fonction-publique-edition-2026",
   "title": "Rapport annuel sur l’état de la fonction publique – édition 2026",
@@ -440,6 +1052,23 @@
   ],
   "feed_ids": [
    "dgafp-rapport-annuel"
+  ]
+ },
+ {
+  "id": "6c1e746c95ff190f",
+  "url": "https://www.insee.fr/fr/statistiques/9066596",
+  "title": "Economie et Statistique / Economics and Statistics no 550 - 2026",
+  "summary": null,
+  "published_at": "2026-10-08T15:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
   ]
  },
  {
@@ -477,6 +1106,23 @@
   ]
  },
  {
+  "id": "e9223b4c9f11dacc",
+  "url": "https://www.ipp.eu/inegalites-scolaires-en-ile-de-france/",
+  "title": "Inégalités scolaires en Île-de-France",
+  "summary": "L’actuel mouvement de mobilisation touche de nombreux lycées en Île-de-France. Parmi les principales revendications des élèves, figure l’amélioration de leurs (...) L’article Inégalités scolaires en Île-de-France est apparu en premier sur Institut des politiques publiques .",
+  "published_at": "2026-10-07T15:32:55+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "ipp",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "ipp"
+  ]
+ },
+ {
   "id": "da5efa277ed7442a",
   "url": "https://www.strategie-plan.gouv.fr/conference-presentation-densemble-du-rapport-de-prospective-france-2035-france-2050",
   "title": "Conférence | Présentation d’ensemble du rapport de prospective « France 2035, France 2050 »",
@@ -494,6 +1140,23 @@
   ]
  },
  {
+  "id": "8006f3883bec995a",
+  "url": "https://www.fondationconcorde.com/reformer-le-dpe-pour-adapter-le-parc-de-logements-au-changement-climatique/",
+  "title": "Réformer le DPE pour adapter le parc de logements au changement climatique",
+  "summary": "Réformer le DPE pour adapter le parc de logements au changement climatiquePhilippe Ansel et Bertrand Moine, Fondation Concorde, septembre 2026 La France compte quatre à cinq fois plus de « bouilloires thermiques » que de passoires énergétiques : près d’un logement sur deux (48,2 %) est inadapté aux fortes chaleurs, contre un sur dix (9,9...",
+  "published_at": "2026-10-07T12:50:09+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "fondation-concorde",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "fondation-concorde"
+  ]
+ },
+ {
   "id": "2d23aabf063a9226",
   "url": "http://www.conseil-etat.fr/actualites/nuit-du-droit-2026-plus-de-500-etudiantes-et-etudiants-en-immersion-au-conseil-d-etat",
   "title": "Nuit du droit 2026 : plus de 500 étudiantes et étudiants en immersion au Conseil d’État !",
@@ -508,6 +1171,40 @@
   ],
   "feed_ids": [
    "conseil-etat-actualites"
+  ]
+ },
+ {
+  "id": "a2eceed16686f9af",
+  "url": "https://tnova.fr/ecologie/transition-energetique/8-thierry-mallet/",
+  "title": "La mobilité, nouvelle fracture sociale ?",
+  "summary": "Prix de l’essence, voiture individuelle, transports en commun : se déplacer est-il en train de devenir une nouvelle fracture sociale ? Pour des millions de Français, notamment dans les territoires périurbains et ruraux, la mobilité reste largement dépendante de la voiture. Dans le même temps, les transports collectifs doivent répondre à des besoins croissants, accélérer leur transition écologique et s’adapter au changement climatique.",
+  "published_at": "2026-10-06T22:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "terra-nova",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "terra-nova"
+  ]
+ },
+ {
+  "id": "30706c1bdd63006c",
+  "url": "https://www.insee.fr/fr/statistiques/9061645",
+  "title": "Les héritiers d’un bien immobilier ont en moyenne 54 ans, les bénéficiaires d’une donation en ont 48",
+  "summary": "Entre 2018 et 2023, en France hors Alsace, Moselle et Mayotte, 702 000 logements sont transmis en moyenne chaque année, 519 000 par héritage (d’une personne défunte à son ou ses héritiers) et 183 000 par donation (entre personnes vivantes). En moyenne, un héritier d’un bien immobilier a 54 ans et un bénéficiaire d’une donation a 48 ans, alors qu’un acheteur a 43 ans.Dans trois transmissions immobilières sur quatre, le propriétaire cède un bien à une personne qui a entre 20 et 39 ans de moins …",
+  "published_at": "2026-10-06T15:18:16+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
   ]
  },
  {
@@ -545,6 +1242,23 @@
   ]
  },
  {
+  "id": "13542ecfad30ca20",
+  "url": "https://tnova.fr/economie-social/finances-macro-economie/le-cout-social-de-la-dette-au-feu/",
+  "title": "Le coût social de la « dette au feu »",
+  "summary": "Pourquoi ce sont toujours les pauvres qui paient les défauts souverains… et comment les riches s’en tirent.",
+  "published_at": "2026-10-05T03:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "terra-nova",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "terra-nova"
+  ]
+ },
+ {
   "id": "1f4aff799e317b8e",
   "url": "http://www.conseil-etat.fr/actualites/le-conseil-d-etat-rencontre-la-cour-administrative-supreme-portugaise",
   "title": "Le Conseil d'État rencontre la Cour administrative suprême portugaise",
@@ -559,6 +1273,23 @@
   ],
   "feed_ids": [
    "conseil-etat-actualites"
+  ]
+ },
+ {
+  "id": "a217395560412735",
+  "url": "https://www.insee.fr/fr/statistiques/9058410",
+  "title": "En quinze ans, des épisodes de pauvreté monétaire plus durables",
+  "summary": "En France hors outre-mer, une personne sur quatre est au moins une fois en situation de pauvreté monétaire entre 2021 et 2024. Cette proportion était quasi la même entre 2008 et 2011, soit près de quinze ans auparavant.Ces épisodes de pauvreté sont souvent récurrents : 71 % des personnes en situation de pauvreté monétaire en 2023 le sont encore un an plus tard en 2024.D’une année sur l’autre, les sorties d’une situation de pauvreté monétaire sont minoritaires ; elles sont en outre loin d’être …",
+  "published_at": "2026-10-01T15:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
   ]
  },
  {

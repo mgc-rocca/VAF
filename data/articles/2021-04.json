@@ -16,5 +16,39 @@
   "feed_ids": [
    "defenseur-des-droits-actualites"
   ]
+ },
+ {
+  "id": "e946e32d3925c739",
+  "url": "https://www.autoritedelaconcurrence.fr/fr/article/la-commission-europeenne-ouvre-une-procedure-dexamen-du-rachat-de-grail-par-illumina-fondee",
+  "title": "La Commission européenne ouvre une procédure d’examen du rachat de Grail par Illumina fondée sur la procédure de l’article 22 du règlement concentrations de 2004",
+  "summary": null,
+  "published_at": "2021-04-20T11:21:16+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "autorite-concurrence",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "autorite-concurrence"
+  ]
+ },
+ {
+  "id": "5d7930c42bcac4cd",
+  "url": "https://droit.cairn.info/journal-revue-francaise-d-administration-publique-2021-1?lang=en",
+  "title": "The evaluation of public policies, between managerial necessities and democratic requirements | Revue française d’administration publique (2021/1 No 177)",
+  "summary": "Pages 1 à 15 | Evaluation of public policies: lessons from experience | Patrice Duran Pages 17 à 28 | The slow development of public policy impact assessment in France: an actor-based approach | Pierre-Henri Bono , Rozenn Desplatz , Sandra Debu , Clément Lacouette-Fougère Pages 29 à 43 | The role of supreme audit institutions in transforming evaluation practices: the example of Belgium | Franz Wascotte , Pol Fyalkowski , Julien Raone Pages 45 à 56 | The assessment of European public policies in …",
+  "published_at": "2021-04-01T22:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "rfap",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "rfap-cairn"
+  ]
  }
 ]

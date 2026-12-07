@@ -68,6 +68,40 @@
   ]
  },
  {
+  "id": "d7dd87bf90b04ac1",
+  "url": "https://drees.solidarites-sante.gouv.fr/communique-de-presse-jeux-de-donnees/jeux-de-donnees/261201-suivi-mensuel-des-prestations-de-solidarite-novembre-2026",
+  "title": "Suivi mensuel des prestations de solidarité - Édition de novembre 2026",
+  "summary": "Depuis 2020, la Direction de la recherche, des études, de l’évaluation et des statistiques (Drees) publie un tableau de suivi des prestations de solidarité, réalisé avec le concours des organismes gestionnaires de ces prestations. Cette publication vise à mettre à disposition les données mensuelles disponibles les plus récentes, ainsi qu’à éclairer sur l’évolution de la pauvreté en France, y compris à l’échelle des territoires. La diffusion de ce tableau est trimestrielle. La prochaine édition …",
+  "published_at": "2026-11-30T13:11:15+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "drees",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "drees"
+  ]
+ },
+ {
+  "id": "9e552ca554f724ac",
+  "url": "https://www.ccomptes.fr/fr/publications/le-conservatoire-national-superieur-dart-dramatique",
+  "title": "Le Conservatoire national supérieur d’art dramatique",
+  "summary": "Le Conservatoire national supérieur d’art dramatique (CNSAD) est l’un des plus anciens établissements européens d’enseignement artistique supérieur. Héritier de l’École royale de chant et de déclamation créée en 1784, érigé en établissement distinct en 1946, il a retrouvé depuis 1947 la rue du Conservatoire, au cœur de Paris. Dans son précédent contrôle du CNSAD portant sur la période 2000 à 2011, la Cour appelait à un meilleur suivi de l’insertion des anciens élèves et à une ouverture …",
+  "published_at": "2026-11-30T10:21:51+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "cour-des-comptes",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "cour-des-comptes-cour"
+  ]
+ },
+ {
   "id": "7354f35ed46441b5",
   "url": "https://www.modernisation.gouv.fr/actualites/mieux-comprendre-les-usagers-eloignes-des-services-publics",
   "title": "Mieux comprendre les usagers éloignés des services publics",
@@ -116,6 +150,23 @@
   ],
   "feed_ids": [
    "conseil-etat-actualites"
+  ]
+ },
+ {
+  "id": "b5c351cd1a7f9336",
+  "url": "https://www.ccomptes.fr/fr/actualites/laction-de-lunion-europeenne-en-nouvelle-caledonie-nouvelle-caledonie",
+  "title": "L'action de l'Union européenne en Nouvelle-Calédonie (Nouvelle-Calédonie)",
+  "summary": null,
+  "published_at": "2026-11-29T23:32:08+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "cour-des-comptes",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "cour-des-comptes-actualites"
   ]
  },
  {
@@ -189,6 +240,108 @@
   ]
  },
  {
+  "id": "27b30dc40e12876d",
+  "url": "https://tnova.fr/societe/immigration-integration-non-discrimination/penser-limmigration-repenser-lintegration/",
+  "title": "Penser l’immigration, repenser l’intégration",
+  "summary": "Bien qu’au cœur des débats politiques et médiatiques en cette année d’élection présidentielle, l’immigration reste trop souvent abordée sous le prisme des postures idéologiques et des idées reçues. Pourtant, l’immigration est aujourd’hui un maillon central du bon fonctionnement de notre société et de notre économie.",
+  "published_at": "2026-11-28T23:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "terra-nova",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "terra-nova"
+  ]
+ },
+ {
+  "id": "5e15d2cf2d6e2aea",
+  "url": "https://www.conseil-constitutionnel.fr/actualites/la-decision-en-bref-decision-n-2026-1238-qpc-du-27-novembre-2026",
+  "title": "La décision en bref : décision n° 2026-1238 QPC du 27 novembre 2026",
+  "summary": null,
+  "published_at": "2026-11-27T16:53:57+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "33de0ac1f9acec58",
+  "url": "https://www.conseil-constitutionnel.fr/actualites/la-decision-en-bref-decision-n-2026-1236-qpc-du-27-novembre-2026",
+  "title": "La décision en bref : décision n° 2026-1236 QPC du 27 novembre 2026",
+  "summary": null,
+  "published_at": "2026-11-27T16:42:14+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "1ecc4476130cb8d3",
+  "url": "https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse/les-dossiers-de-la-drees/261130_laide-sociale-departementale",
+  "title": "L’aide sociale départementale : bénéficiaires, dépenses, financement, personnel – Édition 2026",
+  "summary": "Ce dossier, consacré à l’aide sociale départementale, décrit les tendances nationales et les disparités départementales relatives aux bénéficiaires, aux personnels, au financement et aux dépenses. En 2024, le nombre d’aides sociales poursuit sa progression, porté par les aides aux personnes handicapées, à l’enfance et aux personnes âgées, tandis que le nombre d’allocataires du revenu de solidarité active (RSA) continue de diminuer. Dans ce contexte, les dépenses d’aide sociale restent orientées …",
+  "published_at": "2026-11-27T15:35:44+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "drees",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "drees"
+  ]
+ },
+ {
+  "id": "9fe23cca0fddef4a",
+  "url": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil",
+  "title": "IA en contexte de soins : accompagner le bon usage avec le guide CNIL et HAS",
+  "summary": "Avec la publication du guide «&nbsp;IA en contexte de soins&nbsp;: accompagner le bon usage&nbsp;» qu’elles ont conjointement élaboré, la Haute Autorité de santé (HAS) et la CNIL se mobilisent pour accompagner les acteurs de la santé en clarifiant les règles et les bonnes pratiques.",
+  "published_at": "2026-11-27T12:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "cnil",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "cnil"
+  ]
+ },
+ {
+  "id": "cd8d1f713b6438d1",
+  "url": "https://www.institutmontaigne.org/expressions/jusquou-la-russie-est-elle-prete-aller-pour-defendre-le-regime-iranien",
+  "title": "Jusqu’où la Russie est-elle prête à aller pour défendre le régime iranien ?",
+  "summary": "Alors que Moscou et Téhéran s'enlisent dans leur guerre respective, les deux capitales renforcent leur coopération. Une telle stratégie présente des risques et des opportunités pour les deux parties, particulièrement pour les secteurs militaires et énergétiques. Clément Therme, chercheur associé à l’Ifri, revient sur les détails de cette alliance.",
+  "published_at": "2026-11-27T10:53:11+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-montaigne",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-montaigne"
+  ]
+ },
+ {
   "id": "90afb7b44fb5d865",
   "url": "https://www.modernisation.gouv.fr/presse/acces-aux-services-publics-intelligence-artificielle-et-simplification-les-priorites-de-la",
   "title": "Accès aux services publics, Intelligence artificielle et Simplification : les priorités de la future DITSP",
@@ -203,6 +356,57 @@
   ],
   "feed_ids": [
    "ditp-actualites"
+  ]
+ },
+ {
+  "id": "a35e4ffb9ce1b141",
+  "url": "https://www.conseil-constitutionnel.fr/actualites/le-conseil-constitutionnel-a-tenu-sa-14e-audience-publique-hors-les-murs-au-tribunal-judiciaire-de",
+  "title": "Le Conseil constitutionnel a tenu sa 14e audience publique hors-les-murs au tribunal judiciaire de Bobigny",
+  "summary": "Après s'être déplacé à Metz, Nantes, et Pau en 2019, à Lyon en 2020, à Bourges en 2021, à Marseille et à Montpellier en 2022, à Bordeaux et à Douai en 2023, à Toulouse et à Rennes en 2024, Versailles en 2025, Mende en mai 2026, le Conseil constitutionnel a siégé une nouvelle fois hors de ses murs, le mardi 24 novembre 2026, dans la salle des assises du tribunal judiciaire de Bobigny.",
+  "published_at": "2026-11-27T09:42:29+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "5a093a0b4eedd505",
+  "url": "https://www.i4ce.org/industrialiser-cleantechs-innovation-climat/",
+  "title": "Industrialiser les cleantechs : le plus dur commence après l’innovation",
+  "summary": "Les cleantechs, ont une place de choix : elles sont aujourd'hui l'un des moteurs des nouvelles implantations industrielles L’article Industrialiser les cleantechs : le plus dur commence après l’innovation est apparu en premier sur I4CE .",
+  "published_at": "2026-11-27T09:20:10+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "i4ce",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "i4ce"
+  ]
+ },
+ {
+  "id": "b9a1d332b877a2ce",
+  "url": "https://www.ccomptes.fr/fr/publications/les-entrepots-de-donnees-de-sante-hospitaliers-edsh",
+  "title": "Les entrepôts de données de santé hospitaliers (EDSH)",
+  "summary": "Les données de santé produites par les hôpitaux et cliniques constituent une ressource précieuse pour la recherche médicale, l'amélioration des soins et le pilotage des établissements. Pour en faciliter la réutilisation, la France a soutenu le développement des entrepôts de données de santé hospitaliers (EDSH), en mobilisant 75 M€ de financements publics dans le cadre du plan France 2030. Si les objectifs quantitatifs de déploiement ont été atteints, cette dynamique s'est engagée sans stratégie …",
+  "published_at": "2026-11-27T08:59:27+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "cour-des-comptes",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "cour-des-comptes-cour"
   ]
  },
  {
@@ -275,6 +479,159 @@
   ]
  },
  {
+  "id": "dd53c8167f82f89c",
+  "url": "https://www.i4ce.org/financer-cleantechs-outils-europe-climat/",
+  "title": "Financer les cleantechs : ce qui doit guider la refonte de la boîte à outils européenne",
+  "summary": "La négociation du prochain budget européen et la révision du marché carbone ouvrent une fenêtre rare pour rendre plus cohérent le financement des cleantechs en Europe L’article Financer les cleantechs : ce qui doit guider la refonte de la boîte à outils européenne est apparu en premier sur I4CE .",
+  "published_at": "2026-11-26T18:42:08+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "i4ce",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "i4ce"
+  ]
+ },
+ {
+  "id": "948b3f70435894d2",
+  "url": "https://www.i4ce.org/decarboner-acier-france-soutien-climat/",
+  "title": "Décarboner l’acier en France : mieux articuler les dispositifs de soutien",
+  "summary": "La sidérurgie française est à un tournant. L’article Décarboner l’acier en France : mieux articuler les dispositifs de soutien est apparu en premier sur I4CE .",
+  "published_at": "2026-11-26T17:03:26+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "i4ce",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "i4ce"
+  ]
+ },
+ {
+  "id": "7ba11811f568e5cf",
+  "url": "https://www.institutmontaigne.org/recrutement/26-11-2026-assistante-chargee-de-projets-communication",
+  "title": "Assistant(e) chargé(e) de projets - Communication",
+  "summary": "Nature : Stage conventionné à temps plein, rémunéré ; Domaine : Communication ; Lieu : Paris 8e, jusqu’à deux jours de télétravail par semaine ; Durée : À partir du lundi 1er mars 2027, pour une durée de 6 mois. Au sein de la direction du développement et de la communication, vous rejoignez une équipe dynamique et engagée pour participer à la mise en œuvre des stratégies de communication de l…",
+  "published_at": "2026-11-26T16:53:11+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-montaigne",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-montaigne"
+  ]
+ },
+ {
+  "id": "ee227f1a69e54a63",
+  "url": "https://www.insee.fr/fr/statistiques/9130533",
+  "title": "Les reprises des commerces et services de la vie courante s’enrayent entre 2019 et 2022",
+  "summary": "Entre 2019 et 2022, la part des reprises des commerces et services de la vie courante s’est repliée de -3,2 points pour atteindre 19,0 %. Le nombre de reprises a baissé (-5,8 %) tandis que les sorties d’activité économique sans reprise ont augmenté (+14,9 %). La part des reprises est structurellement plus élevée dans les secteurs d’activité dans lesquels l’installation est réglementée (pharmacie, débit de boissons) et relativement faible dans les secteurs pour lesquels la question de …",
+  "published_at": "2026-11-26T16:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "d4431d921e88fa58",
+  "url": "https://www.conseil-constitutionnel.fr/decision/2026/20266576AN.htm",
+  "title": "Décision n° 2026-6576 AN du 27 novembre 2026",
+  "summary": null,
+  "published_at": "2026-11-26T15:13:39+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "966681e764c368e6",
+  "url": "https://www.conseil-constitutionnel.fr/decision/2026/20266577AN.htm",
+  "title": "Décision n° 2026-6577 AN du 27 novembre 2026",
+  "summary": null,
+  "published_at": "2026-11-26T15:13:39+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "8cbe4017d8f38b61",
+  "url": "https://www.conseil-constitutionnel.fr/decision/2026/20266575AN.htm",
+  "title": "Décision n° 2026-6575 AN du 27 novembre 2026",
+  "summary": null,
+  "published_at": "2026-11-26T15:13:39+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "895ceaca84c966a8",
+  "url": "https://www.conseil-constitutionnel.fr/decision/2026/20266578AN.htm",
+  "title": "Décision n° 2026-6578 AN du 27 novembre 2026",
+  "summary": null,
+  "published_at": "2026-11-26T15:13:39+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "3407a87c06fde0a2",
+  "url": "https://www.institutmontaigne.org/recrutement/26-11-2026-assistante-chargee-de-projets-etudes-france",
+  "title": "Assistant(e) chargé(e) de projets - Études France",
+  "summary": "Nature : Stage conventionné à temps plein, rémunéré ; Domaine : Politiques publiques ; Lieu : Paris 8e (possibilité d’un jour de télétravail par semaine) ; Durée : 4 à 5 mois - début le 1 février 2027 L’Institut Montaigne est le plus important think tank en France. Reconnu pour son indépendance et la qualité de ses publications, il se consacre à la réflexion sur les sujets d’intérêt général…",
+  "published_at": "2026-11-26T15:07:25+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-montaigne",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-montaigne"
+  ]
+ },
+ {
   "id": "ae23600816a647fa",
   "url": "https://www.modernisation.gouv.fr/presse/acces-aux-services-publics-la-ditp-met-disposition-des-acteurs-locaux-un-outil-de",
   "title": "Accès aux services publics : la DITP met à disposition des acteurs locaux un outil de cartographie",
@@ -289,6 +646,125 @@
   ],
   "feed_ids": [
    "ditp-actualites"
+  ]
+ },
+ {
+  "id": "4a77aa8cbf708724",
+  "url": "https://www.conseil-constitutionnel.fr/decision/2026/20261238QPC.htm",
+  "title": "Décision n° 2026-1238 QPC du 27 novembre 2026",
+  "summary": null,
+  "published_at": "2026-11-26T14:15:47+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "2c8aa8b187b19f99",
+  "url": "https://www.conseil-constitutionnel.fr/decision/2026/20261236QPC.htm",
+  "title": "Décision n° 2026-1236 QPC du 27 novembre 2026",
+  "summary": null,
+  "published_at": "2026-11-26T14:15:47+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "559cb57eef1bdc95",
+  "url": "https://institutdelors.eu/publications/en-europe-ukraine-defence-partnership-investment-in-shared-security/",
+  "title": "[EN] Europe-Ukraine defence partnership: Investment in shared security",
+  "summary": "Ukraine’s emerging role in European defence encompasses strategic, industrial and military cooperation. This includes contributing to balancing Russia’s military power, the co-development of defence technologies, joint exercises and the exchange of intelligence and battlefield experience. While the future of the Europe-Ukraine defence partnership ultimately depends on political developments and the outcome of the war, several…",
+  "published_at": "2026-11-26T12:17:38+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-delors",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "institut-delors"
+  ]
+ },
+ {
+  "id": "6af9cdef6caeffb7",
+  "url": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-26-novembre-2026",
+  "title": "Ordre du jour de la séance plénière du 26 novembre 2026",
+  "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 26 novembre 2026 à 9&nbsp;h&nbsp;30 avec l’ordre du jour suivant&nbsp;:",
+  "published_at": "2026-11-26T12:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "cnil",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "cnil"
+  ]
+ },
+ {
+  "id": "5fce60883eaf94d2",
+  "url": "https://institutdelors.eu/publications/hubs-de-retour-rwandais-les-migrants-et-les-europeens-meritent-mieux/",
+  "title": "Hubs de retour rwandais, les migrants et les Européens méritent mieux",
+  "summary": "Communiqué de presse",
+  "published_at": "2026-11-26T11:44:28+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-delors",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "institut-delors"
+  ]
+ },
+ {
+  "id": "db1ae2ac42b7eb19",
+  "url": "https://institutdelors.eu/publications/en-europes-digital-policy-at-a-crossroads-regulate-or-simplify-to-enhance-competitiveness/",
+  "title": "[EN] Europe’s Digital Policy at a Crossroads: Regulate or Simplify to Enhance Competitiveness?",
+  "summary": "As the European Union (EU) enters a new and decisive phase in the enactment of the Digital Markets Act (DMA), the policy debate has outpaced the narrow confines of competition law. On 28 April 2026, the European Commission concluded its first formal review of DMA regulation, finding it “fit for purpose” by delivering greater contestability…",
+  "published_at": "2026-11-26T11:29:41+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-delors",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "institut-delors"
+  ]
+ },
+ {
+  "id": "83910bee422ab6db",
+  "url": "https://institutdelors.eu/publications/a-mi-mandat-lheure-de-verite-pour-la-majorite-centrale-du-parlement-europeen-a-mi-mandat-lheure-de-verite-pour-la-majorite-centrale-du-parlement-europeen/",
+  "title": "À mi-mandat, l’heure de vérité pour la majorité centrale du Parlement européen – Two Years into the Tenth European Parliament: Political Cohesion and Shifting Dynamics",
+  "summary": "Où en est le Parlement européen, élu en juillet 2024 pour 5 ans ? À mi-mandat, les dynamiques politiques que nous avions identifiées un an après ont-elles évolué ? Ce Parlement penche de plus en plus à droite comme on l’entend souvent dire ? Les deux notes que nous publions, l’une d’Isabelle Marchais sur la…",
+  "published_at": "2026-11-26T11:16:09+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-delors",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "institut-delors"
   ]
  },
  {
@@ -310,6 +786,40 @@
   ]
  },
  {
+  "id": "542fd8beb5226183",
+  "url": "https://www.ccomptes.fr/fr/publications/les-marches-interministeriels-de-formation-des-agents-de-letat-un-usage-recentrer",
+  "title": "Les marchés interministériels de formation des agents de l’État : un usage à recentrer",
+  "summary": "La formation des agents de l'État, dont le budget a augmenté de 70 % entre 2018 et 2025, s’appuie sur une stratégie visant la mutualisation entre ministères des moyens mis en œuvre pour les domaines communs et transverses. Dans ce cadre, le recours aux marchés interministériels a été, de facto, privilégié.",
+  "published_at": "2026-11-26T09:10:23+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "cour-des-comptes",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "cour-des-comptes-cour"
+  ]
+ },
+ {
+  "id": "830b4c25cf8b3ec6",
+  "url": "https://tnova.fr/democratie/politique-institutions/lfi-et-lenergie-objectifs-ambitieux-moyens-absents/",
+  "title": "LFI et l’énergie : objectifs ambitieux, moyens absents",
+  "summary": "Le programme insoumis affiche des objectifs ambitieux pour le climat. Pour les atteindre, il ne mentionne pas les technologies les plus mûres, en abandonne d’autres et mise sur certaines qui ne sont pas à l’échelle industrielle.",
+  "published_at": "2026-11-26T04:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "terra-nova",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "terra-nova"
+  ]
+ },
+ {
   "id": "1054bffc45df5b52",
   "url": "https://www.vie-publique.fr/loi/305499-dispositions-dadaptation-au-droit-de-lue-projet-de-loi-ddadue-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
   "title": "Projet de loi portant diverses dispositions d'adaptation au droit de l'Union européenne en matière économique, financière, énergétique, de consommation, de santé et de travail",
@@ -325,6 +835,74 @@
   ],
   "feed_ids": [
    "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "8a9faf83c27f56c4",
+  "url": "https://institutdelors.eu/evenements/euroquestions-briefing-delors-a-lapproche-du-conseil-europeen-26-27-novembre-2026-avec-lequipe-de-linstitut-jacques-delors/",
+  "title": "EuroQuestions | Briefing Delors : à l’approche du Conseil Européen, 26-27 novembre 2026, avec l’équipe de l’Institut Jacques Delors",
+  "summary": "EuroQuestions : Saison 2026, Épisode 20 Date / Lieu : L e 25 novembre 2026, de 16:30 à 17:30, en ligne (sur inscription) Titre : Briefing Delors : à l’approche du Conseil Européen, 26-27 novembre 2026 Contexte : L’Institut Jacques Delors a lancé un nouveau rendez-vous au sein des EuroQuestions: Briefing Delors : à l’approche du Conseil Européen . Cette session réunira quatre experts de l’Institut Jacques Delors pour apporter les clés de compréhension du contexte dans lequel se tient ce Conseil …",
+  "published_at": "2026-11-25T16:30:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-delors",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "institut-delors"
+  ]
+ },
+ {
+  "id": "807d4955f5752bdb",
+  "url": "https://www.insee.fr/fr/statistiques/9125951",
+  "title": "Les firmes multinationales françaises en 2024",
+  "summary": "En 2024, les 7 300 firmes multinationales françaises contrôlent 58 500 filiales à l’étranger. Elles y emploient 7,4 millions de personnes et y réalisent la moitié de leur chiffre d’affaires consolidé.Parmi elles, les grandes firmes multinationales (d’au moins 5 000 salariés ou d’un chiffre d’affaires annuel consolidé supérieur à 1,5 milliard d’euros en France), bien qu’elles ne soient que 212, sont prépondérantes : elles regroupent 43 % des filiales à l’étranger et représentent 82 % du chiffre …",
+  "published_at": "2026-11-25T16:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "7d63c3539b6a6236",
+  "url": "https://www.insee.fr/fr/statistiques/9148373",
+  "title": "L’emploi en France sous contrôle étranger en 2024",
+  "summary": "En 2024, 21 400 entreprises sous contrôle étranger emploient 2,3 millions de personnes en France. Elles représentent moins de 1 % des entreprises des secteurs principalement marchands non agricoles et non financiers, mais 13 % des effectifs. L'industrie et le commerce sont surreprésentés et regroupent 59 % de ces emplois. Ces entreprises réalisent 17 % de la valeur ajoutée du secteur marchand, et 16 % des investissements corporels. La moitié des emplois et 59 % des investissements sous contrôle …",
+  "published_at": "2026-11-25T16:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "6850d6cf79736b27",
+  "url": "https://www.institutmontaigne.org/expressions/le-monde-vu-dailleurs-vladimir-poutine-vainqueur-shenzhen",
+  "title": "[Le monde vu d’ailleurs] Vladimir Poutine, vainqueur à Shenzhen ?",
+  "summary": "Vu de Moscou, le sommet réunissant Xi, Poutine et Trump en marge de l’APEC était-il un Yalta 2.0 ? En dépit de résultats modestes, il illustre l’affaiblissement des États-Unis et l’affirmation d’un monde multipolaire. En outre, la prise en compte par Washington de la demande russe d’inclure la question de l’architecture de sécurité européenne dans les négociations sur le conflit russo-ukrainien fait craindre le rétablissement d’une zone d’influence dans le voisinage de la Russie.",
+  "published_at": "2026-11-25T15:01:43+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-montaigne",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-montaigne"
   ]
  },
  {
@@ -345,6 +923,23 @@
   ]
  },
  {
+  "id": "f67b9616cee900c7",
+  "url": "https://www.ccomptes.fr/fr/publications/les-abus-et-les-fraudes-aux-aides-lapprentissage",
+  "title": "Les abus et les fraudes aux aides à l’apprentissage",
+  "summary": "Instrument essentiel de formation et d’insertion professionnelle, en particulier pour les jeunes les moins qualifiés, l’apprentissage a connu un développement considérable depuis 2018. Pourtant, cette montée en puissance ne s’est pas accompagnée d’un renforcement des contrôles à la hauteur des enjeux. Dans son rapport consacré aux abus et aux fraudes aux aides à l’apprentissage, la Cour des comptes constate que les défaillances dans la prévention, la détection et le traitement de ces pratiques …",
+  "published_at": "2026-11-25T13:47:23+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "cour-des-comptes",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "cour-des-comptes-cour"
+  ]
+ },
+ {
   "id": "65f5f21e7625ed68",
   "url": "https://www.modernisation.gouv.fr/mois-de-linnovation-publique/seminaire-des-cadres-de-la-sous-direction-des-personnels",
   "title": "Séminaire des cadres de la sous direction des personnels",
@@ -362,6 +957,75 @@
   ]
  },
  {
+  "id": "9095d4f01b3a43e7",
+  "url": "https://www.ccomptes.fr/fr/actualites/travail-frontalier-dans-le-grand-est-quatre-institutions-signent-un-protocole-de",
+  "title": "Travail frontalier dans le Grand Est : quatre institutions signent un protocole de coopération",
+  "summary": null,
+  "published_at": "2026-11-25T11:14:51+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "cour-des-comptes",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "cour-des-comptes-actualites"
+  ]
+ },
+ {
+  "id": "d3de99fa94d22694",
+  "url": "https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse/etudes-et-resultats/261126-250000-personnes-accueillies-centres-hebergement-debut-2025",
+  "title": "Près de 250 000 personnes accueillies en centres d’hébergement début 2025",
+  "summary": "Cette étude est consacrée aux personnes accueillies, début 2025, en centres d'hébergement pour personnes en difficulté sociale. Elle analyse les effectifs des personnes accueillies et décrit leurs principales caractéristiques socio-démographiques. Elle repose sur l’édition 2024-2025 de l’enquête auprès des établissements et services en faveur des adultes et familles en difficulté sociale (ES-DS).",
+  "published_at": "2026-11-25T10:05:36+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "drees",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "drees"
+  ]
+ },
+ {
+  "id": "485bcfd5b2382ef8",
+  "url": "https://tnova.fr/ecologie/transition-energetique/pour-un-nouveau-pacte-de-financement-de-nos-infrastructures-strategiques/",
+  "title": "Pour un nouveau pacte de financement de nos infrastructures stratégiques",
+  "summary": "Adapter nos infrastructures au changement climatique, les transformer pour atteindre nos objectifs de décarbonation et assurer leur entretien et leur modernisation nécessitent des investissements considérables. Dans un contexte de finances publiques contraintes, le défi est double : mieux identifier et hiérarchiser les besoins d’investissement, et mobiliser de nouvelles sources de financement. Cela suppose de renforcer la coopération entre acteurs publics et privés, de construire une …",
+  "published_at": "2026-11-25T10:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "terra-nova",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "terra-nova"
+  ]
+ },
+ {
+  "id": "2e99b195051a7c64",
+  "url": "https://www.institutmontaigne.org/expressions/jeunesses-bresil-une-mobilisation-sans-revolte-mais-pas-sans-revendications",
+  "title": "Brésil : une mobilisation sans révolte, mais pas sans revendications",
+  "summary": "Au Brésil, la jeunesse est descendue dans la rue cet automne. Mais contrairement aux autres mouvements dans le monde réclamant la chute des pouvoirs en place, les Brésiliens ont battu le pavé pour défendre leurs représentants.. Ainsi, entre les deux tours de la présidentielle, étudiants, syndicats étudiants et jeunes élus ont mené la campagne qui a permis à Luiz Inácio Lula da Silva, octogénaire, d'arracher un quatrième mandat le 25 octobre. Neuf jours plus tôt, le Congrès avait inscrit dans…",
+  "published_at": "2026-11-25T09:50:17+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-montaigne",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-montaigne"
+  ]
+ },
+ {
   "id": "02af2a950e70ad51",
   "url": "https://www.vie-publique.fr/rapport/305525-4e-plan-national-sante-environnement-rapport-final?egn-publisher=dila_vp&egn-name=informer_rss_rapports",
   "title": "4e Plan national santé environnement - Rapport final",
@@ -376,6 +1040,228 @@
   ],
   "feed_ids": [
    "vie-publique-rapports"
+  ]
+ },
+ {
+  "id": "c00eb2f2c1d92b2a",
+  "url": "https://www.ccomptes.fr/fr/actualites/limpact-des-recommandations-emises-par-la-chambre-en-2024-nouvelle-caledonie-exercices",
+  "title": "L’impact des recommandations émises par la chambre en 2024 (Nouvelle-Calédonie) - Exercices 2024 et suivants",
+  "summary": null,
+  "published_at": "2026-11-24T22:16:09+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "cour-des-comptes",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "cour-des-comptes-actualites"
+  ]
+ },
+ {
+  "id": "eb959e18ac2201a1",
+  "url": "https://www.institutmontaigne.org/expressions/lechec-de-la-cop31-et-la-nouvelle-politique-du-depassement",
+  "title": "L’échec de la COP31 et la nouvelle politique du dépassement",
+  "summary": "La COP31 qui s’est tenue à Antalya s’est soldée par un échec, sans aucun doute le plus lourd depuis le revers de la COP15 de Copenhague. En cause, l’opposition de l’Union européenne et d’autres pays à un accord final omettant toute mention des énergies fossiles. Ce nouveau coup porté à la diplomatie climatique vient fragiliser les ambitions de l’Accord de Paris signé en 2015. Il vient aussi nourrir l’inquiétude vis-à-vis de l’environnement, alors que l’ONU communiquait en septembre dernier…",
+  "published_at": "2026-11-24T16:07:07+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-montaigne",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-montaigne"
+  ]
+ },
+ {
+  "id": "0faf015b2a5df9c5",
+  "url": "https://www.insee.fr/fr/statistiques/9158612",
+  "title": "Quel a été l’impact de l’augmentation de l’âge d’annulation de la décote sur l’activité des seniors ?",
+  "summary": null,
+  "published_at": "2026-11-24T16:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "815022e4cb5d85eb",
+  "url": "https://www.conseil-constitutionnel.fr/actualites/audience-delocalisee-du-conseil-constitutionnel-au-tribunal-judiciaire-de-bobigny-le-24-novembre",
+  "title": "Audience délocalisée du Conseil constitutionnel au tribunal judiciaire de Bobigny le 24 novembre 2026 : discours d'ouverture de Richard Ferrand, Président du Conseil constitutionnel",
+  "summary": "Le 24 novembre 2026, le Conseil constitutionnel a siégé au tribunal judiciare de Bobigny pour sa 14e audience délocalisée de question prioritaire de constitutionnalité. Retrouvez le discours d'ouverture de Richard Ferrand, Président du Conseil constitutionnel :",
+  "published_at": "2026-11-24T15:40:35+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "28c6155c8162f248",
+  "url": "https://www.conseil-constitutionnel.fr/actualites/le-conseil-constitutionnel-a-bobigny-pour-une-nouvelle-audience-delocalisee-de-question-prioritaire",
+  "title": "Le Conseil constitutionnel à Bobigny pour une nouvelle audience délocalisée de question prioritaire de constitutionnalité",
+  "summary": "Le Conseil constitutionnel siègera le 24 novembre 2026 au tribunal judiciaire de Bobigny pour sa 14e audience délocalisée de question prioritaire de constitutionnalité.",
+  "published_at": "2026-11-24T15:38:44+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "f8c1236b452bad3f",
+  "url": "https://www.cnil.fr/fr/acteurs-secteur-livraison-responsabilites",
+  "title": "Acteurs du secteur de la livraison : comment définir les responsabilités au regard du RGPD ?",
+  "summary": "Dans le cadre de leurs activités, les professionnels de la livraison sont amenés à traiter des données personnelles. Dans la plupart des cas, la CNIL considère que le transporteur est responsable de traitement, mais ce n’est pas systématique. Comment clarifier les rôles de chacun&nbsp;?",
+  "published_at": "2026-11-24T12:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "cnil",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "cnil"
+  ]
+ },
+ {
+  "id": "29b2ec328187434e",
+  "url": "https://institutdelors.eu/publications/leurope-face-aux-trois-parias-de-schenzhen/",
+  "title": "L’Europe face aux trois parias de Schenzhen",
+  "summary": "Le 19 novembre 2026, à Schenzhen, Xi Jinping, Vladimir Poutine et Donald Trump ont offert au monde un Yalta « Canada dry » : on se souvient en effet de la célèbre publicité pour un soda qui avait la couleur de l’alcool, l’odeur de l’alcool mais qui n’était pas de l’alcool. La même illusion s’est…",
+  "published_at": "2026-11-24T11:44:52+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-delors",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "institut-delors"
+  ]
+ },
+ {
+  "id": "e7b8ab01c3d99519",
+  "url": "https://www.insee.fr/fr/statistiques/9148164",
+  "title": "Projections de population à l’horizon 2070",
+  "summary": "À l’horizon 2070, si les tendances démographiques récentes se poursuivaient, la France compterait 65,9 millions d’habitants, soit 3,2 millions de moins qu’en 2026. Dans quelques territoires, la population s’établirait toutefois à un niveau plus élevé qu’aujourd’hui, avec une croissance tendanciellement forte à Mayotte et, de façon bien plus modérée, dans les régions du sud (Nouvelle-Aquitaine, Occitanie, Provence-Alpes-Côte d’Azur et Corse), en Bretagne ainsi qu’en Guyane et à La Réunion. Elle …",
+  "published_at": "2026-11-24T11:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "db964f05256450c5",
+  "url": "https://drees.solidarites-sante.gouv.fr/actualites-evenements/quelle-est-lesperance-de-vie-a-la-retraite",
+  "title": "Quelle est l’espérance de vie à la retraite ?",
+  "summary": "Sachant que l’espérance de vie progresse et que l’âge de départ à la retraite recule, combien de temps peut-on espérer vivre à la retraite ? Pour l’objectiver, la Drees actualise chaque année l’indicateur d’espérance de durée de retraite.",
+  "published_at": "2026-11-24T10:35:42+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "drees",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "drees"
+  ]
+ },
+ {
+  "id": "784ab93d96a678d4",
+  "url": "https://institutdelors.eu/evenements/assessing-romanias-competitiveness-a-2026-2035-strategic-outlook-bucharest-launch/",
+  "title": "Assessing Romania’s Competitiveness: A 2026–2035 Strategic Outlook, Bucharest Launch",
+  "summary": "Strada Lipscani 25, Sector 3, Bucharest 030031, Romania.",
+  "published_at": "2026-11-24T10:30:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-delors",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "institut-delors"
+  ]
+ },
+ {
+  "id": "361af09a233c10b7",
+  "url": "https://institutdelors.eu/publications/en-assessing-romanias-competitiveness-a-2027-2035-strategic-outlook/",
+  "title": "[EN] Assessing Romania’s Competitiveness : A 2027–2035 Strategic Outlook",
+  "summary": "Europe is at a turning point. Either we act together, overcoming the fragmentation of the Single Market, achieve the scale needed to compete globally, and make innovation the driving forces of our economies, or we risk becoming increasingly dependent on decisions taken elsewhere. Competitiveness is no longer simply an economic objective. It is a condition…",
+  "published_at": "2026-11-24T09:40:42+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-delors",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "institut-delors"
+  ]
+ },
+ {
+  "id": "3721427a45cde45b",
+  "url": "https://institutdelors.eu/evenements/paris-energy-week-2026-the-challenges-of-electrification/",
+  "title": "Paris Energy Week 2026 | Les défis de l’électrification",
+  "summary": "Paris Energy Week 2026 : Les défis de l’électrification Cet événement se déroulera en anglais et en français, sur plusieurs jours et dans différents lieux. Retrouvez le programme de cette édition de la Paris Energy Week 2026 en pièce jointe. Date : Du 24 au 27 novembre 2026, de 9:30 à 18:30, (sur inscriptions) Lieu : 24/11/2026 – Jour 1 – emlyon Business School, 15 boulevard Diderot, 75012 Paris 25/11/2026 – Jour 2 – MATIN : Salon des Maires, Porte de Versailles, Paris ET APRÈS-MIDI …",
+  "published_at": "2026-11-24T09:30:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-delors",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions",
+   "territoires"
+  ],
+  "feed_ids": [
+   "institut-delors"
+  ]
+ },
+ {
+  "id": "2b9641431099414c",
+  "url": "https://www.ccomptes.fr/fr/actualites/les-infractions-financieres-decryptees-5-la-non-production-des-comptes-0",
+  "title": "Les infractions financières décryptées (5) : la non-production des comptes",
+  "summary": null,
+  "published_at": "2026-11-24T08:44:16+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "cour-des-comptes",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "cour-des-comptes-actualites"
   ]
  },
  {
@@ -440,7 +1326,7 @@
   "kind": "rapport",
   "origin": "feed",
   "themes": [
-   "general"
+   "action-publique"
   ],
   "feed_ids": [
    "inspections-vie-publique-rapports",
@@ -465,6 +1351,108 @@
   ]
  },
  {
+  "id": "15f02e0829c4f47a",
+  "url": "https://www.institutmontaigne.org/expressions/climat-electrique-la-cop31-europe-chine-et-programme-daction",
+  "title": "COP31 à Antalya : quels enjeux pour les négociations climatiques ?",
+  "summary": "La trente-et-unième Conférence des parties de la Convention-cadre des Nations unies sur les changements climatiques s’est ouverte lundi 9 novembre sous l’égide de la Turquie et de l’Australie. Après une précédente édition marquée par l’impasse des négociations, l’espoir d’une COP qui aboutirait à un texte ambitieux laisse la place au scepticisme quant à une rencontre qui confirmerait les points de tensions entre les parties prenantes. Avant deux semaines de négociations, nous faisons le…",
+  "published_at": "2026-11-23T15:15:12+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-montaigne",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-montaigne"
+  ]
+ },
+ {
+  "id": "d4bb98af80b2cba8",
+  "url": "https://www.cnil.fr/fr/trophees-des-classes-2027",
+  "title": "Trophées des classes 2027 - Ensemble, tous protégés sur Internet !",
+  "summary": "Le ministère de l’Éducation nationale et la CNIL organisent le concours Trophées des classes dont la thématique, pour cette édition 2027, est&nbsp;: «&nbsp;Comment je sécurise mes données personnelles en ligne&nbsp;?&nbsp;».",
+  "published_at": "2026-11-23T12:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "cnil",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "cnil"
+  ]
+ },
+ {
+  "id": "13c74830be8d6857",
+  "url": "https://www.cnil.fr/fr/trophees-des-classes-2026-laureats",
+  "title": "Découvrez les lauréats du concours Trophées des classes 2026 « Comment je protège ma vie privée en ligne ? »",
+  "summary": "La CNIL et le ministère de l’Éducation nationale dévoilent les classes gagnantes de l’édition 2026 des «&nbsp;Trophées des classes&nbsp;», un concours pour sensibiliser les élèves à leurs droits numériques et à la citoyenneté en ligne.",
+  "published_at": "2026-11-23T12:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "cnil",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "cnil"
+  ]
+ },
+ {
+  "id": "0e0c2dd30403fc27",
+  "url": "https://www.cnil.fr/fr/controles-de-la-cnil-une-charte-pour-tout-comprendre",
+  "title": "Contrôles de la CNIL : une charte pour tout comprendre",
+  "summary": "La CNIL peut effectuer des contrôles auprès de l’ensemble des organismes qui traitent des données personnelles. Afin d’assurer une plus grande transparence sur cette activité et favoriser le bon déroulement des investigations, la CNIL présente une charte des contrôles.",
+  "published_at": "2026-11-23T12:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "cnil",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "cnil"
+  ]
+ },
+ {
+  "id": "b30b1366c9ac4586",
+  "url": "https://www.conseil-constitutionnel.fr/actualites/audience-delocalisee-au-tribunal-judiciaire-de-bobigny",
+  "title": "Audience délocalisée au tribunal judiciaire de Bobigny",
+  "summary": "Nous vous souhaitons la bienvenue à cette 14e audience délocalisée du Conseil constitutionnel, organisée au tribunal judiciaire de Bobigny.",
+  "published_at": "2026-11-23T09:41:10+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "44529ee7cec1556b",
+  "url": "https://www.institutmontaigne.org/expressions/shenzhen-ou-lavenement-du-monde-post-americain",
+  "title": "Shenzhen ou l'avènement du monde post-americain",
+  "summary": "La rencontre de Shenzhen a réuni pour la première fois autour d’une même table Donald Trump, Xi Jinping et Vladimir Poutine. Si le président américain estime avoir \" écrit l’histoire \", les détails du bref entretien d’environ 1h20 laissent présager de conclusions moins grandiloquentes qu’annoncées. Michel Duclos, expert résident, revient sur le sommet inédit du 19 novembre.",
+  "published_at": "2026-11-23T09:25:18+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-montaigne",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-montaigne"
+  ]
+ },
+ {
   "id": "42a3be28c942baa5",
   "url": "https://www.vie-publique.fr/loi/301319-loi-encadrement-des-loyers-equilibre-rapports-locatifs-21-novembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
   "title": "Loi du 21 novembre 2026 pour retrouver la confiance et l'équilibre dans les rapports locatifs",
@@ -482,6 +1470,109 @@
   ]
  },
  {
+  "id": "92b13b4229234d6d",
+  "url": "https://www.cnil.fr/fr/gpa-ia-education",
+  "title": "IA et éducation : une résolution mondiale pour la protection des données",
+  "summary": "En novembre 2026, l’Assemblée mondiale pour la protection de la vie privée (Global Privacy Assembly) a adopté une résolution sur l’intelligence artificielle dans le secteur de l’éducation. La CNIL revient sur les onze principes clés et les engagements pris.",
+  "published_at": "2026-11-20T12:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "cnil",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "institutions"
+  ],
+  "feed_ids": [
+   "cnil"
+  ]
+ },
+ {
+  "id": "c5112971480a0854",
+  "url": "https://www.i4ce.org/climat-collectivits-comment-accelerer-etat/",
+  "title": "Climat et collectivités : comment accélérer quand l’État lève le pied ?",
+  "summary": "Le message adressé au monde local est clair : « débrouillez-vous ». Il faut en tirer les conséquences. L’article Climat et collectivités : comment accélérer quand l’État lève le pied ? est apparu en premier sur I4CE .",
+  "published_at": "2026-11-20T09:45:35+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "i4ce",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "i4ce"
+  ]
+ },
+ {
+  "id": "f13b12f0d59c7dd0",
+  "url": "https://www.conseil-constitutionnel.fr/actualites/la-decision-en-bref-decision-n-2026-1234-qpc-du-20-novembre-2026",
+  "title": "La décision en bref : décision n° 2026-1234 QPC du 20 novembre 2026",
+  "summary": null,
+  "published_at": "2026-11-20T09:00:59+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "d888a4d8dac95529",
+  "url": "https://www.conseil-constitutionnel.fr/actualites/la-decision-en-bref-decision-n-2026-1233-qpc-du-20-novembre-2026",
+  "title": "La décision en bref : décision n° 2026-1233 QPC du 20 novembre 2026",
+  "summary": null,
+  "published_at": "2026-11-20T08:58:45+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "daceacbe42d09d9b",
+  "url": "https://www.conseil-constitutionnel.fr/actualites/communique/decision-n-2026-1234-qpc-du-20-novembre-2026-communique-de-presse",
+  "title": "Décision n° 2026-1234 QPC du 20 novembre 2026 - Communiqué de presse",
+  "summary": "Le Conseil constitutionnel censure la validation des montants versés par les entreprises du secteur pharmaceutique entre 2014 et 2024 au titre de la contribution sur le chiffre d’affaires des entreprises exploitant une ou plusieurs spécialités pharmaceutiques. Il juge que cette validation n’est pas justifiée par un motif impérieux d’intérêt général.",
+  "published_at": "2026-11-20T06:29:04+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "b63c13baf1bd3c89",
+  "url": "https://www.conseil-constitutionnel.fr/actualites/communique/decision-n-2026-1233-qpc-du-20-novembre-2026-communique-de-presse",
+  "title": "Décision n° 2026-1233 QPC du 20 novembre 2026 - Communiqué de presse",
+  "summary": "Le Conseil constitutionnel censure pour méconnaissance des droits de la défense et du principe fondamental reconnu par les lois de la République en matière de justice des mineurs des dispositions du code de la justice pénale des mineurs, faute pour celles-ci de prévoir l’information des représentants légaux du mineur en cas de prolongation de sa garde à vue.",
+  "published_at": "2026-11-20T06:29:03+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
   "id": "d7b0fac55b11e5e0",
   "url": "https://www.vie-publique.fr/loi/304942-moderniser-et-reequilibrer-le-titre-restaurant-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
   "title": "Proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant",
@@ -496,6 +1587,160 @@
   ],
   "feed_ids": [
    "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "c3f5541dafa9f587",
+  "url": "https://www.institutmontaigne.org/recrutement/19-11-2026-assistante-chargee-de-projets-programme-asie",
+  "title": "Assistant(e) chargé(e) de projets - Programme Asie",
+  "summary": "Nature : stage conventionné à temps plein, rémunéré ; Domaine : direction des études internationales, programme Asie ; Lieu : Paris 8e, jusqu’à deux jours de télétravail par semaine ; Date de début du stage : 1er mars 2027 ; Durée : cinq mois. Missions principales Rattaché(e) au programme Asie, au sein de la direction des études internationales de l’Institut…",
+  "published_at": "2026-11-19T16:36:37+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-montaigne",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-montaigne"
+  ]
+ },
+ {
+  "id": "e9dab78a6c90cacf",
+  "url": "https://www.conseil-constitutionnel.fr/decision/2026/20261234QPC.htm",
+  "title": "Décision n° 2026-1234 QPC du 20 novembre 2026",
+  "summary": null,
+  "published_at": "2026-11-19T16:18:51+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "0d6b7fe696577fd4",
+  "url": "https://www.conseil-constitutionnel.fr/decision/2026/20261233QPC.htm",
+  "title": "Décision n° 2026-1233 QPC du 20 novembre 2026",
+  "summary": null,
+  "published_at": "2026-11-19T16:18:51+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "e56bc8b2885f150e",
+  "url": "https://www.insee.fr/fr/statistiques/9097249",
+  "title": "L’artisanat : une présence plus forte dans le rural et les zones touristiques",
+  "summary": "En 2023, 1,1 million d’établissements exercent une activité artisanale identifiée comme activité principale en France et contribuent au PIB national à hauteur de 5,2 %. Parmi eux, 744 000 établissements de 10 salariés ou moins, hors micro‑entrepreneurs, emploient 1,8 million de personnes, soit 28 % de l’emploi et 19 % de la valeur ajoutée des établissements marchands de cette taille.L’artisanat est particulièrement présent dans les territoires ruraux et touristiques, où il répond aux besoins …",
+  "published_at": "2026-11-19T16:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "784dc1f72400997f",
+  "url": "https://www.institutmontaigne.org/expressions/shenzhen-un-nouveau-yalta-le-vrai-et-le-faux",
+  "title": "Shenzhen, un nouveau Yalta ? Le vrai et le faux",
+  "summary": "On peut qualifier d’historique la rencontre qui s’est déroulée le 19 novembre à Shenzhen impliquant Donald Trump, Xi Jinping et Vladimir Poutine. Si beaucoup de commentateurs ont rappelé les souvenirs de Yalta, l’entretien entre les trois premières puissances militaires du monde doit être analysé à l’aune des crises actuelles. François Godement revient sur la conclusion de ce sommet et sur sa \"déclaration de paix\".",
+  "published_at": "2026-11-19T15:43:51+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-montaigne",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-montaigne"
+  ]
+ },
+ {
+  "id": "15dc597199c295ce",
+  "url": "https://www.hautconseilclimat.fr/actualites/chargee-detudes-batiment-amenagement-et-action-climatique-territoriale/",
+  "title": "Chargé(e) d’études bâtiment, aménagement et action climatique territoriale",
+  "summary": "Emploi réservé aux fonctionnaires et lauréats d’un concours territorial Catégorie : A/A+ Vos missions en quelques mots Le/la chargé(e) d’études bâtiment et aménagement et action climatique territoriale est placé(e) sous l’autorité du directeur adjoint, et aura pour missions principales de : Assurer une veille et un suivi des politiques publiques mises en œuvre ou en […] L’article Chargé(e) d’études bâtiment, aménagement et action climatique territoriale est apparu en premier sur Haut Conseil …",
+  "published_at": "2026-11-19T12:40:33+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "haut-conseil-climat",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "haut-conseil-climat"
+  ]
+ },
+ {
+  "id": "3888cd0b317440a3",
+  "url": "https://www.hautconseilclimat.fr/actualites/le-haut-conseil-pour-le-climat-presente-la-version-grand-public-de-son-rapport-annuel-2026/",
+  "title": "Le Haut conseil pour le climat présente la version grand public de son rapport annuel 2026",
+  "summary": "À travers ce document accessible et pédagogique, le Haut conseil pour le climat met en lumière l’urgence de renforcer l’action climatique pour protéger les personnes, les écosystèmes et l’économie. Alors que la période de mai à octobre 2026 a été la plus chaude jamais enregistrée en France depuis le début du XXe siècle, le HCC […] L’article Le Haut conseil pour le climat présente la version grand public de son rapport annuel 2026 est apparu en premier sur Haut Conseil pour le climat .",
+  "published_at": "2026-11-19T09:37:07+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "haut-conseil-climat",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "haut-conseil-climat"
+  ]
+ },
+ {
+  "id": "035b1b9e9f98b4d6",
+  "url": "https://www.institutmontaigne.org/expressions/paroles-de-candidats-au-bourget-jean-luc-melenchon-et-la-defense-des-causes-communes",
+  "title": "[Paroles de candidats] Au Bourget, Jean-Luc Mélenchon et la défense des causes communes",
+  "summary": "Une heure et 7 minutes, 6821 mots et plus de 20 000 personnes selon les organisateurs : au Bourget, Jean-Luc Mélenchon a tenté le tour de force pour s’imposer comme le candidat de la gauche. L’exercice a été l’occasion pour La France insoumise de présenter son programme, L’Avenir en commun, et de définir les thèmes qui seront au cœur de sa campagne. Comment l’analyse des discours nous permet-elle de comprendre la stratégie du leader insoumis ? Dans ce nouvel épisode de la série [Paroles de…",
+  "published_at": "2026-11-19T09:03:24+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-montaigne",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-montaigne"
+  ]
+ },
+ {
+  "id": "de53b63fb62c4d88",
+  "url": "https://tnova.fr/democratie/politique-institutions/le-rn-au-parlement-europeen-la-droite-de-lextreme-droite/",
+  "title": "Le RN au Parlement européen : la droite de l’extrême-droite",
+  "summary": "Quand ils travaillent, que font les députés RN au Parlement européen ? C’est en étudiant leurs votes qu’on observe le mieux leur positionnement politique, en particulier par rapport aux autres groupes d’extrême droite du continent.",
+  "published_at": "2026-11-19T04:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "terra-nova",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "institutions"
+  ],
+  "feed_ids": [
+   "terra-nova"
   ]
  },
  {
@@ -550,6 +1795,74 @@
   ]
  },
  {
+  "id": "75b02f629526ce01",
+  "url": "https://www.insee.fr/fr/statistiques/9129562",
+  "title": "En milieu rural, les bourgs structurent l’accès aux services de la vie courante",
+  "summary": "En France hors Mayotte, les temps d’accès moyens en voiture aux principaux commerces et services de la vie courante varient du simple au double entre espace urbain et rural, de 3 à 6 minutes, et dépassent localement 12 minutes dans certains massifs montagneux ou territoires forestiers peu denses. Ce contraste entre l’urbain et le rural n’est toutefois pas systématique : près de 1,3 million d’habitants résident dans l’une des 400 communes rurales où l’accès aux services essentiels est contenu à …",
+  "published_at": "2026-11-18T16:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "3c0db8b8efad7ffa",
+  "url": "https://www.insee.fr/fr/statistiques/9032286",
+  "title": "Services Publics",
+  "summary": "Cet ouvrage réunit un ensemble d'analyses et de statistiques sur les services publics et les services aux publics.",
+  "published_at": "2026-11-18T16:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "2deabb905701ad8d",
+  "url": "https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse/261119-determinants-benefice-APA-a-domicile-et-en-etablissement",
+  "title": "De la demande à l’attribution : les déterminants du bénéfice de l’APA, à domicile et en établissement",
+  "summary": "À perte d’autonomie comparable, les personnes âgées en établissement bénéficient bien plus souvent de l’APA que celles vivant à domicile. En croisant les données des enquêtes Care (Drees, 2015-2016) et les données des départements, cette étude analyse les deux étapes qui mènent à l’allocation : la demande, puis l’attribution.",
+  "published_at": "2026-11-18T13:13:24+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "drees",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "drees"
+  ]
+ },
+ {
+  "id": "5a40b0f68e975997",
+  "url": "https://www.institutmontaigne.org/expressions/rn-et-lfi-le-paradoxe-des-leaders",
+  "title": "RN et LFI : le paradoxe des leaders",
+  "summary": "Deux partis radicaux font aujourd’hui office de favoris pour la présidentielle d’après les sondages. Le premier, mené par Marine Le Pen, récolte les fruits d’une stratégie de dédiabolisation qui a débuté il y a plus d’une décennie. Le second, représenté par Jean-Luc Mélenchon, bénéficie d’une dynamique que l’insoumis entend renforcer avec la crise sociale que traverse la France. Mais malgré un momentum sans précédent, les deux leaders font face au rejet d’une partie des citoyens. Cette…",
+  "published_at": "2026-11-18T09:31:12+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-montaigne",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-montaigne"
+  ]
+ },
+ {
   "id": "e7822a027e388246",
   "url": "https://www.vie-publique.fr/loi/295752-projet-de-loi-resilience-infrastructures-critiques-cybersecurite?egn-publisher=dila_vp&egn-name=informer_rss_lois",
   "title": "Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
@@ -584,6 +1897,57 @@
   ]
  },
  {
+  "id": "4d022432dfe2939d",
+  "url": "https://www.insee.fr/fr/statistiques/9128369",
+  "title": "Les femmes représentent 35 % des dirigeants d’entreprise",
+  "summary": "En 2024, les femmes représentent 35 % des dirigeants d’entreprises. La parité est presque atteinte parmi les entrepreneurs individuels : 46 % sont des femmes, pour les micro-entrepreneurs comme pour les entreprises individuelles classiques. En revanche, dans les sociétés, les femmes ne représentent que 23 % des dirigeants.La part de dirigeantes varie fortement selon le secteur, de 6 % dans la construction, secteur toujours très masculin, à 62 % dans les activités de services aux ménages. Elle …",
+  "published_at": "2026-11-17T16:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "3cbf3540057dbf35",
+  "url": "https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse/jeux-de-donnees/261117_lutte-contre-lantibioresistance",
+  "title": "Lutte contre l’antibiorésistance : la datavisualisation sur le bon usage des antibiotiques s’étend aux chirurgiens-dentistes",
+  "summary": "Dans le cadre de la Mission ministérielle de prévention des infections et de l’antibiorésistance en santé humaine (MMPIA), et à l’occasion de la Semaine mondiale de sensibilisation à la résistance aux antimicrobiens 2026, la Drees enrichit son outil de datavisualisation consacré à la pertinence des prescriptions d’antibiotiques. Celui-ci intègre pour la première fois quatre indicateurs indirects (proxy-indicateurs) relatifs aux chirurgiens-dentistes, et actualise onze proxy-indicateurs …",
+  "published_at": "2026-11-17T15:30:19+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "drees",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "drees"
+  ]
+ },
+ {
+  "id": "a44f722dd3369a40",
+  "url": "https://institutdelors.eu/evenements/midis-deuropa-experience-7-crise-du-logement-leurope-logee-a-la-meme-enseigne-avec-sarah-coupechoux/",
+  "title": "Midis d’Europa Experience #7 – Crise du logement : l’Europe logée à la même enseigne ? avec Sarah Coupechoux",
+  "summary": "Les Midis d’Europa Expérience #7 – Crise du logement : l’Europe logée à la même enseigne ? Date : le 17 novembre 2026, de 12:30 à 13:30 (sur inscription) Lieu : à Europa Expérience, 28, Place de la Madeleine, 75008, Paris Contexte : La crise du logement est devenue un enjeu social et économique majeur dans de nombreux États membres. Hausse des prix, manque de logements abordables, croissance exponentielle des logements touristiques courte durée et difficultés d’accès au logement pour les jeunes …",
+  "published_at": "2026-11-17T12:30:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-delors",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "institut-delors"
+  ]
+ },
+ {
   "id": "b44a5413ae2c2183",
   "url": "https://www.strategie-plan.gouv.fr/offres-demploi/chargee-de-mission-et-de-la-communication-pour-le-conseil-dorientation-des-retraites",
   "title": "Chargé(e) de mission et de la communication pour le Conseil d’orientation des retraites",
@@ -599,6 +1963,23 @@
   ],
   "feed_ids": [
    "hcsp-publications"
+  ]
+ },
+ {
+  "id": "cdf3701276ebd8f7",
+  "url": "https://drees.solidarites-sante.gouv.fr/communique-de-presse-jeux-de-donnees/jeux-de-donnees/261117-demographie-des-paramedicaux-au-1er-janvier-2026",
+  "title": "Démographie des paramédicaux au 1er janvier 2026",
+  "summary": "Des données sur la démographie des professions paramédicales au 1er janvier 2026 sont disponibles. Elles sont issues du répertoire partagé des professionnels de santé (RPPS).",
+  "published_at": "2026-11-17T08:28:47+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "drees",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "drees"
   ]
  },
  {
@@ -672,6 +2053,40 @@
   ]
  },
  {
+  "id": "06daa95faaeb0a90",
+  "url": "https://www.cglpl.fr/publications/publication-de-rapports-de-visite-62",
+  "title": "Publication de rapports de visite",
+  "summary": "The post Publication de rapports de visite appeared first on CGLPL .",
+  "published_at": "2026-11-16T15:45:34+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "cglpl",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "cglpl"
+  ]
+ },
+ {
+  "id": "f7e3c29270edc283",
+  "url": "https://institutdelors.eu/evenements/conference-ecfr-x-cge-x-dg-enest-elargir-lespace-de-securite-limpact-de-ladhesion-a-lue-sur-la-securite-de-leurope/",
+  "title": "Conférence ECFR x CGE x DG ENEST : Élargir l’espace de sécurité : L’impact de l’adhésion à l’UE sur la sécurité de l’Europe",
+  "summary": "Conférence ECFR x Centre Grande Europe x DG ENEST : Élargir l’espace de sécurité : L’impact de l’adhésion à l’UE sur la sécurité de l’Europe *Cet évènement se tiendra en anglais Date : Le 16 novembre 2026, de 15:00 à 16:30, (sur inscriptions) Lieu : à Europa Expérience, 28 Place de la Madeleine, 75008 Paris. À propos : L’Europe traverse une période tumultueuse. Les fondements mêmes de notre sécurité ont été ébranlés par le retrait des États-Unis d’Europe et par l’invasion à grande échelle de …",
+  "published_at": "2026-11-16T15:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-delors",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "institut-delors"
+  ]
+ },
+ {
   "id": "e3450f7b06b35830",
   "url": "https://www.strategie-plan.gouv.fr/focus-finances-publiques-politiques-inchangees-comment-evolueraient-les-depenses-et-les-recettes",
   "title": "Focus Finances publiques | À politiques inchangées, comment évolueraient les dépenses et les recettes des administrations publiques ?",
@@ -724,6 +2139,74 @@
   ]
  },
  {
+  "id": "50f4dfdda176525f",
+  "url": "https://tnova.fr/ecologie/climat/canicules-pouvoir-dachat-lagriculture-peut-elle-encore-encaisser-les-chocs/",
+  "title": "Canicules, pouvoir d’achat… L’agriculture peut-elle encore encaisser les chocs ?",
+  "summary": "La succession des crises climatiques, comme les canicules et les sécheresses de l’été 2026, et des crises sanitaires, comme la dermatose, fragilisent durablement l’agriculture française. Mais au-delà de l’urgence de court terme, c’est tout notre modèle agricole et alimentaire qu’il s’agit de repenser.",
+  "published_at": "2026-11-15T23:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "terra-nova",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "terra-nova"
+  ]
+ },
+ {
+  "id": "d49c30b23a5e0065",
+  "url": "https://institutdelors.eu/evenements/academie-notre-europe-2-leurope-dans-le-monde/",
+  "title": "Académie Notre Europe #2 – L’Europe dans le Monde",
+  "summary": "Académie Notre Europe – Session 2 : L’Europe dans le monde L’Institut Jacques Delors poursuit le programme de la nouvelle promotion 2026-2027 de l’Académie Notre Europe avec une deuxième session qui se tiendra le vendredi 13 novembre 2026, à Europa Expérience . Cette journée sera consacrée au thème « L’Europe dans le monde » et permettra aux jeunes de l’Académie de réfléchir à la place de l’Union européenne sur la scène internationale, à ses relations avec les grandes puissances et aux défis …",
+  "published_at": "2026-11-13T09:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-delors",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "institut-delors"
+  ]
+ },
+ {
+  "id": "c9139ee41ac43c63",
+  "url": "https://www.conseil-constitutionnel.fr/actualites/la-decision-en-bref-decision-n-2026-1232-qpc-du-13-novembre-2026",
+  "title": "La décision en bref : décision n° 2026-1232 QPC du 13 novembre 2026",
+  "summary": null,
+  "published_at": "2026-11-13T08:27:43+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "cbe52590f152fb0f",
+  "url": "https://www.conseil-constitutionnel.fr/decision/2026/20261232QPC.htm",
+  "title": "Décision n° 2026-1232 QPC du 13 novembre 2026",
+  "summary": null,
+  "published_at": "2026-11-13T07:55:53+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
   "id": "c77edffb55e9ae17",
   "url": "https://www.vie-publique.fr/rapport/305424-mission-relative-la-creation-dun-mediateur-du-ministere-de-la-justice?egn-publisher=dila_vp&egn-name=informer_rss_rapports",
   "title": "Mission relative à la création d'un médiateur du Ministère de la Justice",
@@ -738,6 +2221,91 @@
   ],
   "feed_ids": [
    "vie-publique-rapports"
+  ]
+ },
+ {
+  "id": "63022fe4b836cdb7",
+  "url": "https://www.insee.fr/fr/statistiques/9111734",
+  "title": "Le patrimoine économique national en 2025",
+  "summary": "Fin 2025, le patrimoine économique national, qui mesure la richesse économique de la Nation, s’est élevé à 20 196 milliards d’euros, en croissance de 1,2 %, après +3,1 % en 2024 et -3,0 % en 2023. Après avoir crû beaucoup plus rapidement que la richesse produite annuellement durant plus de vingt ans, le patrimoine national a progressé beaucoup moins vite depuis 2022 (+1,3 %) en raison du repli du prix du foncier. Le patrimoine non financier, principalement détenu par les ménages, a néanmoins …",
+  "published_at": "2026-11-12T16:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "f6a03256afe24688",
+  "url": "https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse/261112_salaries-handicapes",
+  "title": "Salariés handicapés : une adaptation de la situation de travail moins fréquente en l’absence de reconnaissance administrative de handicap",
+  "summary": "La Direction de l’animation de la recherche, des études et des statistiques (Dares) et la Direction de la recherche, des études, de l’évaluation et des statistiques (Drees) publient une étude sur l’insertion des personnes handicapées sur le marché du travail à partir de l’enquête Autonomie de la Drees, réalisée en 2022. Cette étude analyse l’activité professionnelle des personnes handicapées âgées de 15 à 64 ans, ainsi que les contraintes subies et les éventuelles mesures mises en œuvre pour …",
+  "published_at": "2026-11-12T14:07:34+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "drees",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "drees"
+  ]
+ },
+ {
+  "id": "c8ef21276d824f21",
+  "url": "https://www.cglpl.fr/publications/pierre-coppey-controleur-general-des-lieux-de-privation-de-liberte",
+  "title": "Pierre Coppey, Contrôleur général des lieux de privation de liberté",
+  "summary": "The post Pierre Coppey, Contrôleur général des lieux de privation de liberté appeared first on CGLPL .",
+  "published_at": "2026-11-12T13:47:56+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "cglpl",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "cglpl"
+  ]
+ },
+ {
+  "id": "89951b70af886662",
+  "url": "https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse/26111-ponderations-regionales-enquete-es-handicap-2022",
+  "title": "Pondérations régionales de l’enquête ES-Handicap 2022 – Dossier méthodologique",
+  "summary": "L’enquête auprès des structures accompagnant des personnes handicapées (ES-Handicap) recueille des informations sur l’activité des établissements, ainsi que sur le personnel qui y travaille et les personnes handicapées qui y sont accompagnées.",
+  "published_at": "2026-11-12T10:27:02+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "drees",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "drees"
+  ]
+ },
+ {
+  "id": "75b6428bfbaf18d8",
+  "url": "https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse/26111-corrections-ponderations-enquete-es-handicap-2022",
+  "title": "Corrections et pondérations de l’enquête ES-Handicap 2022 – Dossier méthodologique",
+  "summary": "L’enquête auprès des structures accompagnant des personnes handicapées (ES-Handicap) recueille des informations sur l’activité des établissements, ainsi que sur le personnel qui y travaille et les personnes handicapées qui y sont accompagnées.",
+  "published_at": "2026-11-12T09:54:37+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "drees",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "drees"
   ]
  },
  {
@@ -845,6 +2413,75 @@
   ]
  },
  {
+  "id": "b7051d0c77a96c2c",
+  "url": "https://www.conseil-constitutionnel.fr/actualites/visite-de-jacques-mezard-au-tribunal-constitutionnel-d-espagne",
+  "title": "Visite de Jacques Mézard au Tribunal constitutionnel d'Espagne",
+  "summary": "Le 11 novembre 2026, Monsieur Jacques Mézard, membre du Conseil constitutionnel, a été reçu au Tribunal constitutionnel d’Espagne à Madrid à l’invitation de son président, Monsieur Candido Conde-Pumpido Touron.",
+  "published_at": "2026-11-11T16:07:14+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "674df5f909df032b",
+  "url": "https://tnova.fr/economie-social/finances-macro-economie/baisser-la-tva-sur-les-carburants/",
+  "title": "Baisser la TVA sur les carburants ?",
+  "summary": "Le coût de la vie dû à l’augmentation des prix de l’énergie tient une place importante dans les mobilisations sociales des dernières semaines. Pour contrer la hausse, le RN veut une baisse de la TVA et LFI un blocage des prix à la pompe. Pour des raisons différentes, ces deux pistes ne sont pas souhaitables, puisqu’il faut avant tout libérer les consommateurs de la dépendance aux hydrocarbures.",
+  "published_at": "2026-11-11T04:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "terra-nova",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "terra-nova"
+  ]
+ },
+ {
+  "id": "84c6e9fa4fd91c98",
+  "url": "https://institutdelors.eu/publications/le-nouveau-cadre-europeen-pour-la-resilience-climatique-une-initiative-opportune-mais-est-elle-a-la-hauteur-des-enjeux/",
+  "title": "Le nouveau cadre européen pour la résilience climatique : une initiative opportune, mais est-elle à la hauteur des enjeux ?",
+  "summary": "Le 27 octobre, la Commission a présenté son cadre européen pour la résilience climatique, dont l’objectif est de doter l’Europe des moyens d’anticiper les risques climatiques et de mieux s’y préparer. L’été 2026 a rappelé de manière frappante pourquoi une telle proposition est urgente. L’Europe occidentale a connu son été le plus chaud jamais enregistré,…",
+  "published_at": "2026-11-10T18:10:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-delors",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "institut-delors"
+  ]
+ },
+ {
+  "id": "9aca555364111c59",
+  "url": "https://www.insee.fr/fr/statistiques/9129350",
+  "title": "Les trajectoires de croissance régionale au travers des crises depuis 2000",
+  "summary": "En 2024, le PIB de la France métropolitaine s’élève à 2 863 milliards d’euros, dont plus de 40 % sont réalisés dans les régions Île-de-France et Auvergne‑Rhône‑Alpes. Ces deux régions se placent également en tête en matière de PIB par habitant et par emploi.Depuis 2000, la croissance des régions a été marquée par deux crises majeures, celle de 2008, puis la pandémie de Covid-19 en 2020. Leurs effets se sont révélés contrastés selon les territoires, mais ces crises n’ont pas fondamentalement …",
+  "published_at": "2026-11-10T11:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
   "id": "e6ef563165d24d1f",
   "url": "https://www.strategie-plan.gouv.fr/actualites/remise-du-prix-jean-monnet-pour-la-jeunesse-du-haut-commissariat-la-strategie-et-au-plan",
   "title": "Remise du Prix Jean Monnet pour la Jeunesse du Haut-commissariat à la Stratégie et au Plan",
@@ -859,6 +2496,23 @@
   ],
   "feed_ids": [
    "hcsp-publications"
+  ]
+ },
+ {
+  "id": "7798ea9051b3fea4",
+  "url": "https://www.assemblee-nationale.fr/17/rap-info/i3450.asp",
+  "title": "N° 3450 rapport d'information - Rapport d'information de M. Pierrick Courbon et Mme Liliana Tanguy déposé en application de l'article 146-3 du règlement, par le comité d'évaluation et de contrôle des politiques publiques sur l'évaluation des dispositifs de soutien à l'engagement bénévole de la population active",
+  "summary": null,
+  "published_at": "2026-11-10T00:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "assemblee-nationale",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "assemblee-nationale-cec"
   ]
  },
  {
@@ -889,11 +2543,62 @@
   "kind": "rapport",
   "origin": "feed",
   "themes": [
-   "general"
+   "action-publique"
   ],
   "feed_ids": [
    "inspections-vie-publique-rapports",
    "vie-publique-rapports"
+  ]
+ },
+ {
+  "id": "6340c8853499af3a",
+  "url": "https://www.conseil-constitutionnel.fr/actualites/le-president-de-la-cour-supreme-du-kazakhstan-recu-en-visite-de-courtoisie-par-laurence-vichnievsky",
+  "title": "Le Président de la Cour suprême du Kazakhstan reçu en visite de courtoisie par Laurence Vichnievsky, membre du Conseil constitutionnel",
+  "summary": "La délégation menée par Monsieur Aslambek Mergaliyev, Président de la Cour suprême de la République du Kazakhstan, a été reçue, lundi 9 novembre, par Laurence Vichnievsky, à l’occasion d’une visite de courtoisie en France.",
+  "published_at": "2026-11-09T10:07:05+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "02ba32784b117d27",
+  "url": "https://www.conseil-constitutionnel.fr/actualites/reunion-du-bureau-de-l-association-des-cours-constitutionnelles-francophones",
+  "title": "Réunion du bureau de l’Association des cours constitutionnelles francophones",
+  "summary": "Madame Véronique Malbec, membre du Conseil constitutionnel, a participé à la réunion semestrielle du bureau de l’Association des cours constitutionnelles francophones (ACCF) organisée à Bucarest par la Cour constitutionnelle roumaine qui préside l’association.",
+  "published_at": "2026-11-07T09:29:51+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "ed3a1133eee82ca2",
+  "url": "https://www.i4ce.org/cop31-comment-traduire-les-engagements-climatiques-en-investissements/",
+  "title": "COP31 – Comment traduire les engagements climatiques en investissements ?",
+  "summary": "La COP31 s’ouvre la semaine prochaine, avec une attention renouvelée sur la concrétisation des engagements climatiques en investissements. L’article COP31 – Comment traduire les engagements climatiques en investissements ? est apparu en premier sur I4CE .",
+  "published_at": "2026-11-06T09:45:40+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "i4ce",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "i4ce"
   ]
  },
  {
@@ -958,11 +2663,46 @@
   "kind": "rapport",
   "origin": "feed",
   "themes": [
+   "action-publique",
    "politiques-sociales"
   ],
   "feed_ids": [
    "inspections-vie-publique-rapports",
    "vie-publique-rapports"
+  ]
+ },
+ {
+  "id": "2faaa2f9e3850607",
+  "url": "https://www.insee.fr/fr/statistiques/9102022",
+  "title": "Début 2024, la part des ménages endettés augmente avec le niveau de vie",
+  "summary": "Début 2024, 46 % des ménages ont au moins un emprunt en cours. La part des ménages endettés augmente avec le niveau de vie : elle s’élève à 27 % pour les 10 % des ménages les plus modestes et atteint 57 % pour les 10 % les plus aisés.L’endettement est également fortement lié au cycle de vie : en lien avec l’accès à la propriété, il concerne jusqu’à 67 % des ménages entre 30 et 49 ans, porté par l’endettement immobilier. Mis à part pour les propriétaires accédants, qui par définition sont tous …",
+  "published_at": "2026-11-05T16:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "40a95463d63ca92c",
+  "url": "https://www.generationlibre.eu/encadrement-loyers-bombe-sociale-logement/",
+  "title": "Minuit moins une pour le logement : la bombe de l’encadrement des loyers",
+  "summary": "Face à l'explosion des fuites de données, Génération Libre dénonce l'échec du RGPD et propose un changement de paradigme : le droit de propriété pour reprendre le contrôle de vos données. L’article Minuit moins une pour le logement : la bombe de l’encadrement des loyers est apparu en premier sur GenerationLibre .",
+  "published_at": "2026-11-05T14:09:18+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "generation-libre",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "generation-libre"
   ]
  },
  {
@@ -1017,6 +2757,57 @@
   ]
  },
  {
+  "id": "2efc4d61270c642a",
+  "url": "https://www.conseil-constitutionnel.fr/actualites/sur-le-theme-de-l-ordre-public-le-nouveau-numero-de-titre-vii-est-en-ligne",
+  "title": "Sur le thème de l'ordre public, le nouveau numéro de Titre VII est en ligne",
+  "summary": "Titre VII, la revue du Conseil constitutionnel, vient de paraître. Elle s’intéresse ce semestre à \"l'ordre public\". Retrouvez également les chroniques et la rubrique « La vie du Conseil » revenant sur 6 mois de jurisprudence et d’actualités.",
+  "published_at": "2026-11-04T15:28:45+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "cb412a8bbb5be402",
+  "url": "https://www.insee.fr/fr/statistiques/9119400",
+  "title": "Panorama des risques climatiques en France : exposition des ménages et de leur patrimoine immobilier",
+  "summary": null,
+  "published_at": "2026-11-03T16:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "86125fdd3a33568e",
+  "url": "https://www.conseil-constitutionnel.fr/actualites/retrouvez-toute-l-actualite-du-conseil-constitutionnel-sur-notre-site-internet",
+  "title": "Retrouvez toute l’actualité du Conseil constitutionnel sur notre site internet",
+  "summary": null,
+  "published_at": "2026-11-03T13:27:02+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
   "id": "e4d6521765114af4",
   "url": "https://www.vie-publique.fr/loi/303397-abrogation-du-code-noir-loi-du-2-novembre-2026-mathiasin?egn-publisher=dila_vp&egn-name=informer_rss_lois",
   "title": "Loi du 2 novembre 2026 portant abrogation du \"code noir\"",
@@ -1034,6 +2825,23 @@
   ]
  },
  {
+  "id": "06c6a7005634f49d",
+  "url": "https://www.generationlibre.eu/contre-budget-liberal-2027-generation-libre/",
+  "title": "Contre-budget libéral 2027 : recentrer l’État sur ses missions, libérer l’économie et simplifier la vie des Français",
+  "summary": "Loin d’un exercice technique, ce contre-budget se veut un budget de crise porteur d’une vision politique fondée sur la liberté, la responsabilité et la soutenabilité. L’article Contre-budget libéral 2027 : recentrer l’État sur ses missions, libérer l’économie et simplifier la vie des Français est apparu en premier sur GenerationLibre .",
+  "published_at": "2026-11-02T19:00:06+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "generation-libre",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "generation-libre"
+  ]
+ },
+ {
   "id": "f33228011c23e53b",
   "url": "http://www.conseil-etat.fr/decisions-de-justice/jurisprudence/analyses-de-jurisprudence/fiches-mensuelles-d-analyse-de-jurisprudence/analyses-du-conseil-d-etat-du-1er-au-15-octobre-2026",
   "title": "Analyses du Conseil d’État du 1er au 15 octobre 2026",
@@ -1048,6 +2856,23 @@
   ],
   "feed_ids": [
    "conseil-etat-jurisprudence"
+  ]
+ },
+ {
+  "id": "0d91668020817fb4",
+  "url": "https://tnova.fr/ecologie/transition-energetique/10-marine-braud/",
+  "title": "L’écologie à l’épreuve de la politique",
+  "summary": "La prise de conscience face au réchauffement climatique est là, mais pourquoi l’action publique peine-t-elle encore à engager la transition écologique ? Plus d’une décennie après les accords de Paris, les politiques publiques écologiques restent confrontées à de puissants freins.",
+  "published_at": "2026-11-01T23:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "terra-nova",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "terra-nova"
   ]
  }
 ]

@@ -1,5 +1,22 @@
 [
  {
+  "id": "0636aed627e0c42a",
+  "url": "https://institut-rousseau.fr/publications/cop30-belem",
+  "title": "COP30 à Belém : un bilan contrasté mais pas totalement négatif",
+  "summary": "Bilan nuancé de la COP30 de Belém : premières références commerciales (CBAM), Plan d'action Genre 2025-2034, confirmation de l'objectif de 1 300 Mds$/an de finance climat d'ici 2035.",
+  "published_at": "2025-11-30T23:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-rousseau",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-rousseau"
+  ]
+ },
+ {
   "id": "b6f996bb2336712a",
   "url": "https://www.fonction-publique.gouv.fr/toutes-les-publications/bilan-de-laction-sociale-interministerielle-pour-lannee-2024",
   "title": "Bilan de l’action sociale interministérielle pour l’année 2024",

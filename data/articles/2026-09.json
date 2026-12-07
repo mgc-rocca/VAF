@@ -1,5 +1,22 @@
 [
  {
+  "id": "a47138359addfdfd",
+  "url": "https://www.insee.fr/fr/statistiques/9055697",
+  "title": "Parc de logements au 1er janvier 2026",
+  "summary": "Au 1er janvier 2026, la France hors Mayotte compte 38,6 millions de logements. 82,7 % d’entre eux sont des résidences principales et 54,4 % des logements individuels (maisons). Depuis 2010, la croissance du parc de logements s’atténue : le nombre de logements augmente en moyenne de 0,8 % par an depuis 2016, contre +1,2 % par an entre 2000 et 2009 et +1,1 % entre 2010 et 2015.Après avoir fortement augmenté entre 2005 et 2019, la part des logements vacants diminue, passant de 8,1 % en 2019 à 7,6 …",
+  "published_at": "2026-09-30T15:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
   "id": "3f3075bf0a9a0a9c",
   "url": "https://www.strategie-plan.gouv.fr/webconference-evenements-climatiques-extremes-tirer-les-lecons-de-lete-2026-pour-mieux-preparer",
   "title": "Webconférence | Événements climatiques extrêmes : tirer les leçons de l’été 2026 pour mieux préparer l’avenir",
@@ -14,6 +31,74 @@
   ],
   "feed_ids": [
    "hcsp-publications"
+  ]
+ },
+ {
+  "id": "77e25ae0a47dc96e",
+  "url": "https://www.generationlibre.eu/le-choc-du-net-pouvoir-achat-salaires/",
+  "title": "Choc du net : Rendre 10 % de pouvoir d’achat aux salariés",
+  "summary": "Face à l'explosion des fuites de données, Génération Libre dénonce l'échec du RGPD et propose un changement de paradigme : le droit de propriété pour reprendre le contrôle de vos données. L’article Choc du net : Rendre 10 % de pouvoir d’achat aux salariés est apparu en premier sur GenerationLibre .",
+  "published_at": "2026-09-30T08:18:21+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "generation-libre",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "generation-libre"
+  ]
+ },
+ {
+  "id": "1c29d47da0ba0c94",
+  "url": "https://tnova.fr/societe/education/la-bascule-ideologique-qui-se-cache-derriere-la-critique-du-college-unique-par-le-rassemblement-national/",
+  "title": "La bascule idéologique qui se cache derrière la critique du collège unique par le Rassemblement National",
+  "summary": "On ne connaît pas encore le programme officiel du Rassemblement national sur le sujet de l’école pour l’élection présidentielle de 2027. Mais si l’on se réfère à une proposition de loi déposée à l’Assemblée nationale par les députés RN en 2025, on voit clairement apparaître un projet lourdement idéologique, visant à réécrire les priorités de l’Education nationale.",
+  "published_at": "2026-09-30T03:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "terra-nova",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "terra-nova"
+  ]
+ },
+ {
+  "id": "9680249cfb4745b4",
+  "url": "https://www.insee.fr/fr/statistiques/9057120",
+  "title": "L’impact du télétravail sur la consommation locale : analyse à partir des données de téléphonie mobile et de transaction par carte bancaire",
+  "summary": null,
+  "published_at": "2026-09-29T15:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "6c9bc785c224f598",
+  "url": "https://www.insee.fr/fr/statistiques/9056644",
+  "title": "Saison touristique d’été 2026",
+  "summary": "La fréquentation des hébergements collectifs de tourisme durant la saison estivale 2026 dépasse celle de la saison 2025, déjà la plus élevée depuis 15 ans. Portée par un début de saison favorable et malgré un cœur de saison moins bien orienté, cette hausse profite à la fois aux hôtels et aux campings. Elle est surtout tirée par la clientèle résidente, alors que la fréquentation des non-résidents est stable. Les touristes en provenance d’autres pays sont un peu plus nombreux dans les hôtels …",
+  "published_at": "2026-09-29T15:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
   ]
  },
  {
@@ -68,6 +153,74 @@
   ]
  },
  {
+  "id": "09a9457c003b604e",
+  "url": "https://www.insee.fr/fr/statistiques/8688001",
+  "title": "La France et ses territoires",
+  "summary": null,
+  "published_at": "2026-09-24T15:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "3cf62d0a86a45e3b",
+  "url": "https://www.autoritedelaconcurrence.fr/fr/node/12336",
+  "title": "Le concours de l'Autorité",
+  "summary": "Le concours de l'Autorité Direction de l’organisation du Concours concours@autoritedelaconcurrence.fr",
+  "published_at": "2026-09-24T12:37:46+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "autorite-concurrence",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "autorite-concurrence"
+  ]
+ },
+ {
+  "id": "85881744bb5448d3",
+  "url": "https://www.insee.fr/fr/statistiques/9053584",
+  "title": "Le logement pèse moins sur le budget des ménages en 2024 qu’il y a dix ans, sauf pour les plus modestes",
+  "summary": "Début 2024, en France, les ménages consacrent 16,8 % de leurs revenus à leur résidence principale, après déduction des aides au logement. Ce taux d’effort net a globalement baissé en dix ans (18,3 % début 2014), principalement du fait de la suppression de la taxe d’habitation. Poussé à la hausse par la diminution des aides au logement, il s’est en revanche accru de 1,1 point pour le quart des ménages les plus modestes, pour lesquels il atteint 32,1 %.La part des dépenses consacrées au logement …",
+  "published_at": "2026-09-23T15:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "70b1993b5a74f8e4",
+  "url": "https://www.hautconseilclimat.fr/actualites/saisine-du-haut-conseil-pour-le-climat-sur-la-place-des-faits-et-de-la-parole-scientifique-dans-le-debat-public/",
+  "title": "Saisine du Haut conseil pour le climat sur la place des faits et de la parole scientifique dans le débat public",
+  "summary": "Le Haut conseil pour le climat a été saisi par le Premier ministre pour rendre un avis sur la place des faits scientifiques relatifs au changement climatique et de la parole des scientifiques dans le débat public et dans les médias. Cet avis sera rendu public dans un délai de six mois. Télécharger la saisine […] L’article Saisine du Haut conseil pour le climat sur la place des faits et de la parole scientifique dans le débat public est apparu en premier sur Haut Conseil pour le climat .",
+  "published_at": "2026-09-22T14:23:17+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "haut-conseil-climat",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "haut-conseil-climat"
+  ]
+ },
+ {
   "id": "ee0af9520141a14c",
   "url": "http://www.conseil-etat.fr/actualites/journees-europeennes-du-patrimoine-2026-4500-visiteurs-ont-decouvert-le-conseil-d-etat",
   "title": "Journées européennes du patrimoine 2026 : 4500 visiteurs ont découvert le Conseil d'Etat",
@@ -85,6 +238,57 @@
   ]
  },
  {
+  "id": "f671971437271c7c",
+  "url": "https://tnova.fr/democratie/nouvelles-pratiques-democratiques/7-jean-yves-dormagen/",
+  "title": "Il n’y a plus de front républicain",
+  "summary": "L’électorat français est-il devenu totalement volatil ou gazeux comme on l’entend souvent ? À quelques mois de l’élection présidentielle, la vie politique est marquée par une fragmentation inédite, la remise en question du clivage traditionnel gauche-droite et une polarisation croissante qui semble figer les débats.",
+  "published_at": "2026-09-19T22:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "terra-nova",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "terra-nova"
+  ]
+ },
+ {
+  "id": "8c51c14924a20f22",
+  "url": "https://tnova.fr/societe/sante/mettre-la-science-au-pas-un-scenario-francais/",
+  "title": "Mettre la science au pas : un scénario français",
+  "summary": "Quand Donald Trump s’attaque aux universités et à la recherche américaines, chacun se console en se disant qu’au moins, cela ne pourrait pas arriver en France, pays des Lumières, patrie de Louis Pasteur et de Marie Curie. Cette note montre le contraire : ultra-centralisé et peu autonome, le système français d’enseignement supérieur et de recherche est structurellement vulnérable à une prise en main politique, et les contre-pouvoirs pour l’en protéger sont quasi inexistants.",
+  "published_at": "2026-09-17T03:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "terra-nova",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "terra-nova"
+  ]
+ },
+ {
+  "id": "e55ef36c5c336c53",
+  "url": "https://www.insee.fr/fr/statistiques/9040114",
+  "title": "80 ans de prénoms : de plus en plus de diversité",
+  "summary": "Si Gabriel et Louise sont les prénoms les plus donnés en 2025, le paysage des prénoms donnés aux bébés nés en France s’est profondément transformé en 80 ans. De 8 007 prénoms différents donnés aux enfants nés en 1946 à 65 940 pour ceux nés en 2025, les choix des parents se sont largement diversifiés, à la faveur notamment de l’assouplissement de la réglementation. Avec cet éventail de prénoms beaucoup plus large aujourd’hui, de moins en moins de bébés portent un même prénom : les 5 prénoms les …",
+  "published_at": "2026-09-16T15:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
   "id": "b90c118873061c91",
   "url": "http://www.conseil-etat.fr/actualites/le-conseil-d-etat-recoit-une-delegation-cambodgienne",
   "title": "Le Conseil d’État reçoit une délégation cambodgienne",
@@ -99,6 +303,40 @@
   ],
   "feed_ids": [
    "conseil-etat-actualites"
+  ]
+ },
+ {
+  "id": "b02ad4ffeefa7264",
+  "url": "https://www.insee.fr/fr/statistiques/9052231",
+  "title": "Approche statistique de l'économie maritime en France",
+  "summary": null,
+  "published_at": "2026-09-15T15:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "ad0fc040305e6054",
+  "url": "https://www.insee.fr/fr/statistiques/9039503",
+  "title": "Sur un an, plus de 9 000 actifs des pays voisins s’installent dans le nord et l’est de la France, souvent en conservant un emploi à l’étranger",
+  "summary": "Au cours de l’année 2021, plus de 140 000 actifs ont emménagé en France métropolitaine en provenance d’un pays étranger. Parmi eux, 10 000 se sont installés en zone frontalière depuis le pays directement voisin, dont plus de 9 000 aux frontières belge, luxembourgeoise, allemande ou suisse.Beaucoup de ces nouveaux arrivants habitaient à moins de 20 km de la frontière. Le plus souvent, ils emménagent à proximité de la frontière et travaillent dans leur pays de provenance, particulièrement au …",
+  "published_at": "2026-09-15T15:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
   ]
  },
  {
@@ -171,6 +409,40 @@
   ]
  },
  {
+  "id": "e6cfc7fdb2578674",
+  "url": "https://www.insee.fr/fr/statistiques/9039040",
+  "title": "Prestations de la Caf en 2024 en France hexagonale",
+  "summary": "En 2024 en France hexagonale, les habitants des quartiers prioritaires de la politique de la ville (QPV) sont plus souvent couverts par les prestations versées par les caisses d’allocations familiales (Caf) que ceux résidant hors des QPV. Les foyers des QPV cumulent également davantage de prestations, avec une plus forte part de foyers allocataires percevant au moins deux prestations dans ces quartiers plutôt qu’ailleurs (51 % en QPV contre 35 % hors QPV). De plus, les montants par prestation …",
+  "published_at": "2026-09-09T15:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "ba2749a53226e843",
+  "url": "https://www.insee.fr/fr/statistiques/9039072",
+  "title": "Prestations de la Caf en 2024 dans les DROM",
+  "summary": "À La Réunion, en Martinique, en Guyane et en Guadeloupe, les habitants des quartiers prioritaires de la politique de la ville (QPV) sont plus fréquemment couverts en 2024 par les différentes prestations légales des caisses d’allocations familiales (Caf) que le reste des habitants de ces départements. Les foyers vivant en QPV cumulent plus souvent plusieurs prestations (53 % en QPV contre 40 % hors QPV), et les montants qu’ils perçoivent pour ces prestations sont également plus élevés, de 174 …",
+  "published_at": "2026-09-09T15:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
   "id": "0129739d6f264ed5",
   "url": "https://www.strategie-plan.gouv.fr/conference-quels-nouveaux-moteurs-pour-la-productivite-francaise",
   "title": "Conférence | Quels nouveaux moteurs pour la productivité française ?",
@@ -185,6 +457,23 @@
   ],
   "feed_ids": [
    "hcsp-publications"
+  ]
+ },
+ {
+  "id": "51ad5afdc29a739b",
+  "url": "https://www.ipp.eu/antonin-bergeaud-rejoint-lipp/",
+  "title": "Antonin Bergeaud rejoint l’IPP",
+  "summary": "L’IPP et Antonin Bergeaud approfondissent leur collaboration afin de développer les évaluations des politiques publiques de soutien à l’innovation et (...) L’article Antonin Bergeaud rejoint l’IPP est apparu en premier sur Institut des politiques publiques .",
+  "published_at": "2026-09-09T08:42:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "ipp",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "ipp"
   ]
  },
  {
@@ -240,6 +529,40 @@
   ]
  },
  {
+  "id": "58f86961a3ef2fd1",
+  "url": "https://www.insee.fr/fr/statistiques/9041706",
+  "title": "Mobilités professionnelles, salaires et fin de carrière",
+  "summary": null,
+  "published_at": "2026-09-08T15:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "1f01e0428a006dff",
+  "url": "https://www.insee.fr/fr/statistiques/9037833",
+  "title": "Les dépenses de carburant pèsent davantage sur le budget des ménages ruraux",
+  "summary": "En 2021, 2,2 millions de ménages, soit 10,6 % des ménages propriétaires d’une voiture, ont dépensé plus d’un mois de leurs revenus annuels en carburant. Le nombre de ces ménages au budget grevé par l’achat de carburant varie fortement au gré des prix à la pompe. Ainsi, ils auraient été plus de deux fois plus nombreux s’ils avaient dû faire face à une envolée des prix des carburants comparable à celle du printemps 2026. En revanche, les territoires les plus exposés seraient restés les mêmes.En …",
+  "published_at": "2026-09-08T15:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
   "id": "02fbb398f56e00e6",
   "url": "http://www.conseil-etat.fr/decisions-de-justice/jurisprudence/analyses-de-jurisprudence/fiches-mensuelles-d-analyse-de-jurisprudence/analyses-du-tribunal-des-conflits-de-juillet-2026",
   "title": "Analyses du Tribunal des conflits de juillet 2026",
@@ -257,6 +580,23 @@
   ]
  },
  {
+  "id": "75077e7053e01593",
+  "url": "https://www.cglpl.fr/publications/publication-de-rapports-de-visite-61",
+  "title": "Publication de rapports de visite",
+  "summary": "The post Publication de rapports de visite appeared first on CGLPL .",
+  "published_at": "2026-09-07T14:53:49+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "cglpl",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "cglpl"
+  ]
+ },
+ {
   "id": "4953385b2a65fc72",
   "url": "http://www.conseil-etat.fr/decisions-de-justice/jurisprudence/analyses-de-jurisprudence/fiches-mensuelles-d-analyse-de-jurisprudence/analyses-du-conseil-d-etat-du-16-juillet-au-31-aout-2026",
   "title": "Analyses du Conseil d'État du 16 juillet au 31 août 2026",
@@ -271,6 +611,40 @@
   ],
   "feed_ids": [
    "conseil-etat-jurisprudence"
+  ]
+ },
+ {
+  "id": "d4c9bd3c2cdc9e28",
+  "url": "https://www.insee.fr/fr/statistiques/9036739",
+  "title": "Les dépenses antipollution dans l’industrie en 2024",
+  "summary": "En 2024, 54 % des établissements industriels de 20 salariés ou plus ont réalisé des dépenses pour réduire l’impact environnemental de leur activité, pour un montant total de 3,5 milliards d’euros.Les investissements en constituent l’essentiel (3,1 milliards d’euros) et augmentent de plus de 10 % pour la troisième année consécutive. Depuis 2021, leur croissance augmente de moitié en valeur. La hausse est particulièrement forte pour les établissements du secteur de la chimie. Les autres dépenses …",
+  "published_at": "2026-09-03T15:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "4c6e1b668549afca",
+  "url": "https://www.insee.fr/fr/statistiques/9041404",
+  "title": "Taux d’épargne des ménages : les enseignements des données bancaires",
+  "summary": null,
+  "published_at": "2026-09-02T15:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
   ]
  }
 ]

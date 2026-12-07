@@ -1,5 +1,22 @@
 [
  {
+  "id": "12c922f9e8f9f2cb",
+  "url": "https://www.fondationconcorde.com/jacques-marceau-dans-les-echos-nucleaire-energie-de-droite-renouvelables-energie-de-gauche-cette-polarisation-politique-menace-notre-independance-energetique/",
+  "title": "Jacques Marceau dans Les Echos : Nucléaire, énergie de droite ? Renouvelables, énergie de gauche ? “Cette polarisation politique menace notre indépendance énergétique”.",
+  "summary": "Retrouvez la tribune de Jacques Marceau, président du Conseil Scientifique de la Fondation Concorde, dans les Echos, sur la guerre idéologique entre EnR et nucléaire. Tribune à retrouver dans son intégralité sur : Nucléaire, énergie de droite ? Renouvelables, énergie de gauche ? « Cette polarisation politique menace notre indépendance énergétique » | Les Echos",
+  "published_at": "2025-10-27T08:51:52+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "fondation-concorde",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "fondation-concorde"
+  ]
+ },
+ {
   "id": "41fded7b547d443c",
   "url": "http://www.conseil-etat.fr/publications-colloques/discours-et-contributions/jean-paul-costa-1941-2023-discours-de-didier-roland-tabuteau-a-l-occasion-du-colloque-du-comite-d-histoire-du-conseil-d-etat-et-de-la-juridicti",
   "title": "Jean-Paul Costa (1941-2023) : discours de Didier-Roland Tabuteau à l'occasion du colloque du comité d’histoire du Conseil d’Etat et de la juridicti...",
@@ -84,6 +101,23 @@
   ],
   "feed_ids": [
    "dgafp-rapport-annuel"
+  ]
+ },
+ {
+  "id": "04c2de7dc8dff2db",
+  "url": "https://www.autoritedelaconcurrence.fr/fr/contact-guichet/demande-sommaire-de-clemence",
+  "title": "Demande Sommaire de Clémence",
+  "summary": "Renseignements relatifs au demandeur de clémence Entreprise (nom, adresse postale) * Email * Représentant mandaté aux fins de la présentation de la demande Renseignements relatifs aux pratiques concernées Participants (nom, adresse) * Produits en cause (nature et usage) * Territoires affectés * Nature des pratiques concernées * Durée des pratiques concernées * Le ou les Etats membres où les preuves des pratiques concernées sont susceptibles de se trouver * Autres informations utiles Information …",
+  "published_at": "2025-10-14T01:31:02+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "autorite-concurrence",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "autorite-concurrence"
   ]
  }
 ]

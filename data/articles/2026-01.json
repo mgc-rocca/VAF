@@ -17,6 +17,23 @@
   ]
  },
  {
+  "id": "78b691f2bc786755",
+  "url": "https://www.generationlibre.eu/reformer-la-fin-de-vie-la-souverainete-individuelle-face-a-la-mort/",
+  "title": "Réformer la fin de vie : la souveraineté individuelle face à la mort",
+  "summary": "Loin d’un exercice technique, ce contre-budget se veut un budget de crise porteur d’une vision politique fondée sur la liberté, la responsabilité et la soutenabilité. L’article Réformer la fin de vie : la souveraineté individuelle face à la mort est apparu en premier sur GenerationLibre .",
+  "published_at": "2026-01-20T08:27:03+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "generation-libre",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "generation-libre"
+  ]
+ },
+ {
   "id": "95f05958feb1acc0",
   "url": "http://www.conseil-etat.fr/publications-colloques/discours-et-contributions/la-souverainete-et-l-europe-discours-de-didier-roland-tabuteau-vice-president-du-conseil-d-etat-a-l-occasion-des-entretiens-europeens",
   "title": "La souveraineté et l’Europe : discours de Didier-Roland Tabuteau, vice-président du Conseil d’État, à l'occasion des entretiens européens",
@@ -31,6 +48,23 @@
   ],
   "feed_ids": [
    "conseil-etat-discours"
+  ]
+ },
+ {
+  "id": "13f0b97eb6911a39",
+  "url": "https://institut-rousseau.fr/publications/lobbying-agroalimentaire-nutri-score",
+  "title": "Nutri-Score : ce que la victoire des lobbies agro-alimentaires révèle sur le lobbying",
+  "summary": "Dans le cadre des discussions budgétaires, l’Assemblée nationale a rejeté l’obligation d’afficher le Nutri-Score sur les emballages alimentaires. La mesure avait pourtant été adoptée en première lectu...",
+  "published_at": "2026-01-11T23:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-rousseau",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-rousseau"
   ]
  }
 ]

@@ -1,5 +1,39 @@
 [
  {
+  "id": "a84c7e15b15ddd73",
+  "url": "https://institut-rousseau.fr/publications/critique-liberale-liberalisme",
+  "title": "Critique libérale du libéralisme",
+  "summary": "Éditorial mensuel. Quand le libéralisme trahit ses propres promesses : une critique interne de la pensée libérale à l'aune des défis contemporains.",
+  "published_at": "2026-04-30T22:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-rousseau",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-rousseau"
+  ]
+ },
+ {
+  "id": "a2edd5e582152871",
+  "url": "https://institut-rousseau.fr/publications/pour-une-monnaie-souveraine-au-service-du-bien-commun",
+  "title": "Pour une monnaie souveraine au service du bien commun",
+  "summary": "Matthieu Constans propose, dans la lignée des travaux de l'Institut Rousseau ( Pour un nouveau mode de création monétaire libre et ciblé sous contrôle démocratique - Institut Rousseau ), une réforme audacieuse. La monnaie, loin d'être une ressource préexistante, est créée ex nihilo par les banques centrales et commerciales via le mécanisme du crédit. Ce système porte en lui une contradiction fondamentale : structurellement déflationniste, il condamne nos économies à une croissance perpétuelle …",
+  "published_at": "2026-04-30T22:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-rousseau",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-rousseau"
+  ]
+ },
+ {
   "id": "522afb90e1829a1d",
   "url": "http://www.conseil-etat.fr/avis-consultatifs/derniers-avis-rendus/au-gouvernement/avis-relatif-a-un-projet-de-loi-ratifiant-l-ordonnance-n-2025-1091-du-19-novembre-2025-portant-reecriture-du-code-de-procedure-penale-partie-legi",
   "title": "Avis relatif à un projet de loi ratifiant l'ordonnance n° 2025-1091 du 19 novembre 2025 portant réécriture du code de procédure pénale (partie légi...",
@@ -14,6 +48,23 @@
   ],
   "feed_ids": [
    "conseil-etat-avis"
+  ]
+ },
+ {
+  "id": "a66d9aab85ef954d",
+  "url": "https://institut-rousseau.fr/publications/trump-iran-strategie-petroliere-dernier-survivant",
+  "title": "La guerre de Trump contre l’Iran s’inscrit-elle dans une stratégie du « dernier survivant » pétrolier ?",
+  "summary": "« Ça paraît tellement insensé, au regard de ce sur quoi il a fait campagne. C’est pourquoi beaucoup de gens se sentent trahis, il a prôné la fin des guerres, de ces guerres idiotes et sans raison, et...",
+  "published_at": "2026-04-24T22:00:00+00:00",
+  "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-rousseau",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-rousseau"
   ]
  },
  {
