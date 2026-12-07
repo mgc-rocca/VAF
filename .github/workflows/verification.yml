@@ -29,7 +29,7 @@ jobs:
         run: python -m vaf.check_feeds --all
 
       - name: Recherche de flux (temporaire)
-        run: python -m vaf.discover https://www.economie.gouv.fr https://www.economie.gouv.fr/actualites https://www.collectivites-locales.gouv.fr https://www.maire-info.com https://www.info.gouv.fr https://www.lagazettedescommunes.com
+        run: python -m vaf.discover https://www.economie.gouv.fr/node/3234578 https://www.economie.gouv.fr/tous-les-fils-d-infos https://www.info.gouv.fr/actualites
 
       - name: Collecte d'essai et aperçu du site
         run: |

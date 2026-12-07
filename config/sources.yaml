@@ -195,7 +195,7 @@ sources:
     feeds:
       - id: economie-gouv-actualites
         title: economie.gouv.fr · Actualités
-        url: https://www.economie.gouv.fr/rss
+        url: https://www.economie.gouv.fr/rss.xml
         themes: [finances-publiques]
         kind: actualite
 
@@ -207,6 +207,21 @@ sources:
       - id: dgcl-actualites
         title: DGCL · Actualités
         url: https://www.collectivites-locales.gouv.fr/rss.xml
+        themes: [territoires]
+        kind: actualite
+        enabled: false
+        note: >-
+          Pas de flux RSS trouvé sur le site (vérifié le 7/12/2026).
+          S'abonner à la « Lettre d'information des collectivités locales ».
+
+  - id: maire-info
+    name: Maire info (AMF)
+    site: https://www.maire-info.com
+    priority: moyenne
+    feeds:
+      - id: maire-info-quotidien
+        title: Maire info · Le quotidien des élus locaux
+        url: https://www.maire-info.com/rss/
         themes: [territoires]
         kind: actualite
 
