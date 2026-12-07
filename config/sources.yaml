@@ -437,8 +437,8 @@ sources:
         kind: etude
 
   # ---------------------------------------------------------------------------
-  # Candidats à tester (7/12/2026) : adresses de flux supposées, désactivées.
-  # L'Action « Vérification » les lit tous (--all) : activer ceux qui répondent.
+  # Ajouts du 7/12/2026 vérifiés par l'Action « Vérification » : ceux qui répondent
+  # sont actifs, les autres restent désactivés avec la raison en note.
   # ---------------------------------------------------------------------------
 
   - id: terra-nova
@@ -451,8 +451,6 @@ sources:
         url: https://tnova.fr/feed/
         themes: [action-publique]
         kind: etude
-        enabled: false
-        note: Adresse supposée, à confirmer par l'Action « Vérification ».
 
   - id: ifrap
     name: "Fondation iFRAP"
@@ -465,7 +463,7 @@ sources:
         themes: [finances-publiques]
         kind: etude
         enabled: false
-        note: Adresse supposée, à confirmer par l'Action « Vérification ».
+        note: "Vérifié le 7/12/2026 : pas un flux (réponse sans type). Chercher une autre adresse ou la lettre d'information."
 
   - id: fondation-jean-jaures
     name: "Fondation Jean-Jaurès"
@@ -478,7 +476,7 @@ sources:
         themes: [action-publique]
         kind: etude
         enabled: false
-        note: Adresse supposée, à confirmer par l'Action « Vérification ».
+        note: "Vérifié le 7/12/2026 : le flux répond mais son dernier article date de septembre 2024. Chercher une autre adresse ou la lettre d'information."
 
   - id: fondapol
     name: "Fondapol"
@@ -491,7 +489,7 @@ sources:
         themes: [action-publique]
         kind: etude
         enabled: false
-        note: Adresse supposée, à confirmer par l'Action « Vérification ».
+        note: "Vérifié le 7/12/2026 : pas un flux (réponse sans type). Chercher une autre adresse ou la lettre d'information."
 
   - id: ipp
     name: "Institut des politiques publiques (IPP)"
@@ -503,8 +501,6 @@ sources:
         url: https://www.ipp.eu/feed/
         themes: [finances-publiques]
         kind: etude
-        enabled: false
-        note: Adresse supposée, à confirmer par l'Action « Vérification ».
 
   - id: ofce
     name: "OFCE (Sciences Po)"
@@ -517,7 +513,7 @@ sources:
         themes: [finances-publiques]
         kind: etude
         enabled: false
-        note: Adresse supposée, à confirmer par l'Action « Vérification ».
+        note: "Vérifié le 7/12/2026 : HTTP 404. Chercher une autre adresse ou la lettre d'information."
 
   - id: iddri
     name: "IDDRI"
@@ -530,7 +526,7 @@ sources:
         themes: [action-publique]
         kind: etude
         enabled: false
-        note: Adresse supposée, à confirmer par l'Action « Vérification ».
+        note: "Vérifié le 7/12/2026 : pas un flux (réponse sans type). Chercher une autre adresse ou la lettre d'information."
 
   - id: i4ce
     name: "I4CE"
@@ -542,8 +538,6 @@ sources:
         url: https://www.i4ce.org/feed/
         themes: [finances-publiques]
         kind: etude
-        enabled: false
-        note: Adresse supposée, à confirmer par l'Action « Vérification ».
 
   - id: institut-rousseau
     name: "Institut Rousseau"
@@ -555,8 +549,6 @@ sources:
         url: https://institut-rousseau.fr/feed/
         themes: [action-publique]
         kind: etude
-        enabled: false
-        note: Adresse supposée, à confirmer par l'Action « Vérification ».
 
   - id: institut-delors
     name: "Institut Jacques Delors"
@@ -568,8 +560,6 @@ sources:
         url: https://institutdelors.eu/feed/
         themes: [institutions]
         kind: etude
-        enabled: false
-        note: Adresse supposée, à confirmer par l'Action « Vérification ».
 
   - id: fondation-schuman
     name: "Fondation Robert Schuman"
@@ -582,7 +572,7 @@ sources:
         themes: [institutions]
         kind: etude
         enabled: false
-        note: Adresse supposée, à confirmer par l'Action « Vérification ».
+        note: "Vérifié le 7/12/2026 : flux illisible (XML mal formé). Chercher une autre adresse ou la lettre d'information."
 
   - id: ifri
     name: "IFRI"
@@ -595,7 +585,7 @@ sources:
         themes: [institutions]
         kind: etude
         enabled: false
-        note: Adresse supposée, à confirmer par l'Action « Vérification ».
+        note: "Vérifié le 7/12/2026 : HTTP 403 (site qui bloque GitHub). Chercher une autre adresse ou la lettre d'information."
 
   - id: iris
     name: "IRIS"
@@ -607,8 +597,6 @@ sources:
         url: https://www.iris-france.org/feed/
         themes: [institutions]
         kind: etude
-        enabled: false
-        note: Adresse supposée, à confirmer par l'Action « Vérification ».
 
   - id: generation-libre
     name: "GénérationLibre"
@@ -620,8 +608,6 @@ sources:
         url: https://www.generationlibre.eu/feed/
         themes: [action-publique]
         kind: etude
-        enabled: false
-        note: Adresse supposée, à confirmer par l'Action « Vérification ».
 
   - id: fondation-concorde
     name: "Fondation Concorde"
@@ -633,8 +619,6 @@ sources:
         url: https://www.fondationconcorde.com/feed/
         themes: [action-publique]
         kind: etude
-        enabled: false
-        note: Adresse supposée, à confirmer par l'Action « Vérification ».
 
   - id: hatvp
     name: "HATVP"
@@ -647,7 +631,7 @@ sources:
         themes: [institutions]
         kind: actualite
         enabled: false
-        note: Adresse supposée, à confirmer par l'Action « Vérification ».
+        note: "Vérifié le 7/12/2026 : pas un flux (réponse sans type). Chercher une autre adresse ou la lettre d'information."
 
   - id: cnil
     name: "CNIL"
@@ -659,8 +643,6 @@ sources:
         url: https://www.cnil.fr/fr/rss.xml
         themes: [institutions]
         kind: actualite
-        enabled: false
-        note: Adresse supposée, à confirmer par l'Action « Vérification ».
 
   - id: autorite-concurrence
     name: "Autorité de la concurrence"
@@ -672,8 +654,6 @@ sources:
         url: https://www.autoritedelaconcurrence.fr/fr/rss.xml
         themes: [institutions]
         kind: actualite
-        enabled: false
-        note: Adresse supposée, à confirmer par l'Action « Vérification ».
 
   - id: cglpl
     name: "Contrôleur général des lieux de privation de liberté"
@@ -685,8 +665,6 @@ sources:
         url: https://www.cglpl.fr/feed/
         themes: [institutions]
         kind: actualite
-        enabled: false
-        note: Adresse supposée, à confirmer par l'Action « Vérification ».
 
   - id: dinum
     name: "DINUM (numerique.gouv.fr)"
@@ -699,7 +677,7 @@ sources:
         themes: [action-publique]
         kind: actualite
         enabled: false
-        note: Adresse supposée, à confirmer par l'Action « Vérification ».
+        note: "Vérifié le 7/12/2026 : HTTP 404. Chercher une autre adresse ou la lettre d'information."
 
   - id: cae
     name: "Conseil d'analyse économique (CAE)"
@@ -712,7 +690,7 @@ sources:
         themes: [finances-publiques]
         kind: etude
         enabled: false
-        note: Adresse supposée, à confirmer par l'Action « Vérification ».
+        note: "Vérifié le 7/12/2026 : flux illisible (XML mal formé). Chercher une autre adresse ou la lettre d'information."
 
   - id: haut-conseil-climat
     name: "Haut Conseil pour le climat"
@@ -724,8 +702,6 @@ sources:
         url: https://www.hautconseilclimat.fr/feed/
         themes: [action-publique]
         kind: rapport
-        enabled: false
-        note: Adresse supposée, à confirmer par l'Action « Vérification ».
 
   - id: drees
     name: "DREES"
@@ -737,5 +713,3 @@ sources:
         url: https://drees.solidarites-sante.gouv.fr/rss.xml
         themes: [politiques-sociales]
         kind: etude
-        enabled: false
-        note: Adresse supposée, à confirmer par l'Action « Vérification ».

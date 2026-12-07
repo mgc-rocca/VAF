@@ -34,12 +34,19 @@ def main(argv: list[str] | None = None) -> int:
     failed = 0
     for feed, res in results:
         latest = max((a.published_at for a in res.articles), default="")[:10]
-        ok = res.ok and res.articles
+        # Un flux filtré peut répondre sans rien garder : ce n'est pas une panne.
+        ok = res.ok and (res.articles or feed.filtered)
         if not ok:
             failed += 1
-        detail = res.error or ("aucune entrée" if res.ok and not res.articles else res.feed_title or "")
+        if res.error:
+            detail = res.error
+        elif not res.articles:
+            detail = "aucune entrée retenue par le filtre" if feed.filtered else "aucune entrée"
+        else:
+            detail = res.feed_title or ""
+        mark = "✅" if ok and res.articles else ("⚪" if ok else "❌")
         lines.append(
-            f"| {'✅' if ok else '❌'} | `{feed.id}` | {res.http_status or '-'} | "
+            f"| {mark} | `{feed.id}` | {res.http_status or '-'} | "
             f"{len(res.articles)} | {latest} | {detail} |"
         )
     report = "\n".join([f"## Vérification des flux ({now})", "",
