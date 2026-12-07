@@ -436,13 +436,14 @@
   "summary": "Ce rapport a pour objectif d'identifier et recenser les raisons qui ont conduit à des situations de blocages durables de certains établissements scolaires dans le contexte du mouvement lycéen débuté fin septembre 2026. Il présente de manière synthétique la succession des événements affectant le fonctionnement de ces lycées, les contextes et facteurs explicatifs, les incidences du mouvement sur les équipes de direction et les personnels. La mission formule également des propositions et des …",
   "published_at": "2026-11-23T23:00:00+00:00",
   "collected_at": "2026-12-07T10:32:51+00:00",
-  "source_id": "vie-publique",
+  "source_id": "inspections",
   "kind": "rapport",
   "origin": "feed",
   "themes": [
    "general"
   ],
   "feed_ids": [
+   "inspections-vie-publique-rapports",
    "vie-publique-rapports"
   ]
  },
@@ -624,7 +625,7 @@
   "summary": "Le Conseil des prélèvements obligatoires (CPO) analyse les effets des réformes récentes sur la structure des ressources locales, sur la répartition de la charge fiscale entre contribuables (ménages et entreprises) et sur les inégalités entre territoires. Il examine les enjeux de gouvernance des finances locales. Il identifie des pistes de réformes pour poursuivre la modernisation du système de financement local, renforcer son équité et son efficacité et pour garantir sa soutenabilité. Ce …",
   "published_at": "2026-11-16T23:00:00+00:00",
   "collected_at": "2026-12-07T10:32:51+00:00",
-  "source_id": "vie-publique",
+  "source_id": "cpo",
   "kind": "rapport",
   "origin": "feed",
   "themes": [
@@ -632,6 +633,7 @@
    "territoires"
   ],
   "feed_ids": [
+   "cpo-vie-publique-rapports",
    "vie-publique-rapports"
   ]
  },
@@ -883,13 +885,14 @@
   "summary": "L'Inspection générale des affaires sociales a réalisé une mission de contrôle thématique dans cinq départements, portant sur les enfants confiés à l'aide sociale à l'enfance (ASE) et accueillis hors du département auquel ils ont été confiés.La mission a souhaité mettre en perspective les constats réalisés dans le cadre de ces contrôles en réalisant également une évaluation plus générale de ce phénomène, afin de donner à ses recommandations une portée nationale.Pour ce faire, elle a mené des …",
   "published_at": "2026-11-09T23:00:00+00:00",
   "collected_at": "2026-12-07T10:32:51+00:00",
-  "source_id": "vie-publique",
+  "source_id": "inspections",
   "kind": "rapport",
   "origin": "feed",
   "themes": [
    "general"
   ],
   "feed_ids": [
+   "inspections-vie-publique-rapports",
    "vie-publique-rapports"
   ]
  },
@@ -951,13 +954,14 @@
   "summary": "L'Inspection générale des affaires sociales (IGAS) publie son rapport consacré à l'expérience patient à l'hôpital. Il met en lumière les bénéfices de la prise en compte du vécu des patients et de leurs proches pour améliorer la qualité et la sécurité des soins, faire évoluer les organisations hospitalières et renforcer la relation entre patients et professionnels.Si les démarches d'expérience patient se développent dans les établissements de santé, leur déploiement reste encore à ce jour …",
   "published_at": "2026-11-05T23:00:00+00:00",
   "collected_at": "2026-12-07T10:32:51+00:00",
-  "source_id": "vie-publique",
+  "source_id": "inspections",
   "kind": "rapport",
   "origin": "feed",
   "themes": [
    "politiques-sociales"
   ],
   "feed_ids": [
+   "inspections-vie-publique-rapports",
    "vie-publique-rapports"
   ]
  },

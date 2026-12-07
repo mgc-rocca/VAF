@@ -45,8 +45,14 @@ class Article:
         known = {f for f in cls.__dataclass_fields__}
         return cls(**{k: v for k, v in data.items() if k in known})
 
-    def merge(self, other: "Article") -> None:
-        """Fusionne un doublon (même URL vue dans un autre flux)."""
+    def merge(self, other: "Article", take_source: bool = False) -> None:
+        """Fusionne un doublon (même URL vue dans un autre flux).
+
+        take_source : l'autre flux est plus précis (flux filtré qui repère une institution
+        dans un flux généraliste), l'article lui est donc attribué.
+        """
+        if take_source:
+            self.source_id = other.source_id
         self.themes = sorted(set(self.themes) | set(other.themes))
         self.feed_ids = sorted(set(self.feed_ids) | set(other.feed_ids))
         if not self.summary and other.summary:

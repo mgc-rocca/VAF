@@ -134,3 +134,31 @@ def test_senat_keeps_only_information_reports():
     assert keep.search("https://www.senat.fr/rap/r25-851/r25-851.html")
     assert not keep.search("http://www.senat.fr/rap/l26-219/l26-219.html")
     assert not keep.search("http://www.senat.fr/rap/a26-158-6/a26-158-6.html")
+
+
+def test_text_pattern_and_source_attribution():
+    vp = next(f for f in CONF.feeds() if f.id == "vie-publique-rapports")
+    hcfp = next(f for f in CONF.feeds() if f.id == "hcfp-vie-publique-rapports")
+    rss = ('<?xml version="1.0"?><rss version="2.0"><channel><title>VP</title>'
+           '<item><title>Avis sur le PLF 2027</title><link>https://www.vie-publique.fr/rapport/1</link>'
+           '<description>Le Haut Conseil des finances publiques estime que…</description></item>'
+           '<item><title>Autre rapport</title><link>https://www.vie-publique.fr/rapport/2</link></item>'
+           '</channel></rss>').encode()
+    _, general, _ = parse_feed(rss, vp, CONF.themes, NOW)
+    _, specific, _ = parse_feed(rss, hcfp, CONF.themes, NOW)
+    assert [a.url for a in specific] == ["https://www.vie-publique.fr/rapport/1"]
+    store = {}
+    merge_into(store, general, take_source=vp.filtered)
+    merge_into(store, specific, take_source=hcfp.filtered)
+    art = store[specific[0].id]
+    assert art.source_id == "hcfp" and set(art.feed_ids) == {vp.id, hcfp.id}
+    assert store[general[1].id].source_id == "vie-publique"
+
+
+def test_inspections_pattern_matches_vie_publique_wording():
+    feed = next(f for f in CONF.feeds() if f.id == "inspections-vie-publique-rapports")
+    import re
+    from vaf.model import fold
+    keep = re.compile(feed.text_pattern)
+    assert keep.search(fold("L'Inspection générale des affaires sociales (IGAS) publie son rapport"))
+    assert not keep.search(fold("Le Comité consultatif du secteur financier"))

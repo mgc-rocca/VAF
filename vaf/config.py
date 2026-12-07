@@ -44,6 +44,13 @@ class Feed:
     note: str | None = None
     # Expression régulière : seules les entrées dont l'adresse correspond sont gardées.
     url_pattern: str | None = None
+    # Expression régulière cherchée dans le titre et le résumé, en minuscules et sans accents :
+    # seules les entrées qui correspondent sont gardées.
+    text_pattern: str | None = None
+
+    @property
+    def filtered(self) -> bool:
+        return bool(self.url_pattern or self.text_pattern)
 
 
 @dataclass(frozen=True)
@@ -104,12 +111,12 @@ def load(config_dir: Path = CONFIG_DIR) -> Config:
             kind = f.get("kind", "actualite")
             if kind not in KINDS:
                 raise ValueError(f"Flux {f['id']} : nature inconnue « {kind} »")
-            url_pattern = f.get("url_pattern")
-            if url_pattern:
-                try:
-                    re.compile(url_pattern)
-                except re.error as exc:
-                    raise ValueError(f"Flux {f['id']} : url_pattern invalide ({exc})") from exc
+            for key in ("url_pattern", "text_pattern"):
+                if f.get(key):
+                    try:
+                        re.compile(f[key])
+                    except re.error as exc:
+                        raise ValueError(f"Flux {f['id']} : {key} invalide ({exc})") from exc
             feeds.append(
                 Feed(
                     id=f["id"],
@@ -121,7 +128,8 @@ def load(config_dir: Path = CONFIG_DIR) -> Config:
                     kind=kind,
                     enabled=f.get("enabled", True),
                     note=f.get("note"),
-                    url_pattern=url_pattern,
+                    url_pattern=f.get("url_pattern"),
+                    text_pattern=f.get("text_pattern"),
                 )
             )
         sources.append(

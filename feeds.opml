@@ -11,7 +11,13 @@
       <outline type="rss" text="DGAFP · Rapport annuel sur l'état de la fonction publique" title="DGAFP · Rapport annuel sur l'état de la fonction publique" xmlUrl="https://www.fonction-publique.gouv.fr/flux-rss-collection-etudes-et-statistiques-rapport-annuel" htmlUrl="https://www.fonction-publique.gouv.fr" />
     </outline>
     <outline text="Finances publiques" title="Finances publiques">
-      <outline type="rss" text="Cour des comptes · Publications" title="Cour des comptes · Publications" xmlUrl="https://www.ccomptes.fr/fr/rss/publications" htmlUrl="https://www.ccomptes.fr" />
+      <outline type="rss" text="Cour des comptes · Publications de la Cour (sans les chambres régionales)" title="Cour des comptes · Publications de la Cour (sans les chambres régionales)" xmlUrl="https://www.ccomptes.fr/fr/rss/juridiction/98" htmlUrl="https://www.ccomptes.fr" />
+      <outline type="rss" text="Cour des comptes · Actualités" title="Cour des comptes · Actualités" xmlUrl="https://www.ccomptes.fr/fr/rss/actualites" htmlUrl="https://www.ccomptes.fr" />
+      <outline type="rss" text="Haut Conseil des finances publiques (HCFP) · via Vie publique (rapports)" title="Haut Conseil des finances publiques (HCFP) · via Vie publique (rapports)" xmlUrl="https://www.vie-publique.fr/rapports-feeds.xml" htmlUrl="https://www.hcfp.fr" />
+      <outline type="rss" text="Haut Conseil des finances publiques (HCFP) · via Vie publique (actualités)" title="Haut Conseil des finances publiques (HCFP) · via Vie publique (actualités)" xmlUrl="https://www.vie-publique.fr/actualites-feeds.xml" htmlUrl="https://www.hcfp.fr" />
+      <outline type="rss" text="Conseil des prélèvements obligatoires (CPO) · via Vie publique (rapports)" title="Conseil des prélèvements obligatoires (CPO) · via Vie publique (rapports)" xmlUrl="https://www.vie-publique.fr/rapports-feeds.xml" htmlUrl="https://www.ccomptes.fr/fr/cpo" />
+      <outline type="rss" text="Conseil des prélèvements obligatoires (CPO) · via Vie publique (actualités)" title="Conseil des prélèvements obligatoires (CPO) · via Vie publique (actualités)" xmlUrl="https://www.vie-publique.fr/actualites-feeds.xml" htmlUrl="https://www.ccomptes.fr/fr/cpo" />
+      <outline type="rss" text="Assemblée nationale · Commission des finances (rapports d'information)" title="Assemblée nationale · Commission des finances (rapports d'information)" xmlUrl="https://www2.assemblee-nationale.fr/feeds/detail/ID_59048/(type)/instance" htmlUrl="https://www.assemblee-nationale.fr" />
     </outline>
     <outline text="Décentralisation et collectivités" title="Décentralisation et collectivités">
       <outline type="rss" text="Maire info · Le quotidien des élus locaux" title="Maire info · Le quotidien des élus locaux" xmlUrl="https://www.maire-info.com/rss/" htmlUrl="https://www.maire-info.com" />
@@ -25,16 +31,26 @@
       <outline type="rss" text="Conseil d'État · Analyses de jurisprudence" title="Conseil d'État · Analyses de jurisprudence" xmlUrl="https://www.conseil-etat.fr/rss/analyses-de-jurisprudence-rss" htmlUrl="https://www.conseil-etat.fr" />
       <outline type="rss" text="Conseil d'État · Discours et interventions" title="Conseil d'État · Discours et interventions" xmlUrl="https://www.conseil-etat.fr/rss/discours-et-interventions-rss" htmlUrl="https://www.conseil-etat.fr" />
       <outline type="rss" text="Défenseur des droits · Actualités" title="Défenseur des droits · Actualités" xmlUrl="https://www.defenseurdesdroits.fr/rss.xml" htmlUrl="https://www.defenseurdesdroits.fr" />
+      <outline type="rss" text="Conseil économique, social et environnemental (CESE) · via Vie publique (rapports)" title="Conseil économique, social et environnemental (CESE) · via Vie publique (rapports)" xmlUrl="https://www.vie-publique.fr/rapports-feeds.xml" htmlUrl="https://www.lecese.fr" />
+      <outline type="rss" text="Conseil économique, social et environnemental (CESE) · via Vie publique (actualités)" title="Conseil économique, social et environnemental (CESE) · via Vie publique (actualités)" xmlUrl="https://www.vie-publique.fr/actualites-feeds.xml" htmlUrl="https://www.lecese.fr" />
+      <outline type="rss" text="Conseil constitutionnel · Flux principal" title="Conseil constitutionnel · Flux principal" xmlUrl="https://www.conseil-constitutionnel.fr/flux/rss.xml" htmlUrl="https://www.conseil-constitutionnel.fr" />
     </outline>
     <outline text="Transformation et évaluation de l'action publique" title="Transformation et évaluation de l'action publique">
       <outline type="rss" text="Haut-commissariat à la Stratégie et au Plan" title="Haut-commissariat à la Stratégie et au Plan" xmlUrl="https://www.strategie-plan.gouv.fr/rss.xml" htmlUrl="https://www.strategie-plan.gouv.fr" />
       <outline type="rss" text="DITP · Actualités" title="DITP · Actualités" xmlUrl="https://www.modernisation.gouv.fr/rss.xml" htmlUrl="https://www.modernisation.gouv.fr" />
+      <outline type="rss" text="Inspections générales (IGF, IGA, IGAS, IGESR, IGEDD…) · via Vie publique (rapports)" title="Inspections générales (IGF, IGA, IGAS, IGESR, IGEDD…) · via Vie publique (rapports)" xmlUrl="https://www.vie-publique.fr/rapports-feeds.xml" htmlUrl="https://www.vie-publique.fr/rapports" />
+      <outline type="rss" text="Inspections générales (IGF, IGA, IGAS, IGESR, IGEDD…) · via Vie publique (actualités)" title="Inspections générales (IGF, IGA, IGAS, IGESR, IGEDD…) · via Vie publique (actualités)" xmlUrl="https://www.vie-publique.fr/actualites-feeds.xml" htmlUrl="https://www.vie-publique.fr/rapports" />
+      <outline type="rss" text="Assemblée nationale · Comité d'évaluation et de contrôle (rapports d'information)" title="Assemblée nationale · Comité d'évaluation et de contrôle (rapports d'information)" xmlUrl="https://www2.assemblee-nationale.fr/feeds/detail/ID_420375/(type)/instance" htmlUrl="https://www.assemblee-nationale.fr" />
+      <outline type="rss" text="RFAP · Articles (Cairn)" title="RFAP · Articles (Cairn)" xmlUrl="https://droit.cairn.info/rss/revue/E_RFAP" htmlUrl="https://www.cairn.info/revue-francaise-d-administration-publique.htm" />
+      <outline type="rss" text="Institut Montaigne" title="Institut Montaigne" xmlUrl="https://www.institutmontaigne.org/rss.xml" htmlUrl="https://www.institutmontaigne.org" />
     </outline>
     <outline text="Actualité générale" title="Actualité générale">
       <outline type="rss" text="Vie publique · Actualités" title="Vie publique · Actualités" xmlUrl="https://www.vie-publique.fr/actualites-feeds.xml" htmlUrl="https://www.vie-publique.fr" />
       <outline type="rss" text="Vie publique · Rapports publics" title="Vie publique · Rapports publics" xmlUrl="https://www.vie-publique.fr/rapports-feeds.xml" htmlUrl="https://www.vie-publique.fr" />
       <outline type="rss" text="Vie publique · Discours" title="Vie publique · Discours" xmlUrl="https://www.vie-publique.fr/discours-feeds.xml" htmlUrl="https://www.vie-publique.fr" />
       <outline type="rss" text="Sénat · Rapports d'information et de commissions d'enquête" title="Sénat · Rapports d'information et de commissions d'enquête" xmlUrl="https://www.senat.fr/rss/rapports.rss" htmlUrl="https://www.senat.fr" />
+      <outline type="rss" text="Assemblée nationale · Rapports d'information et d'enquête (publications parlementaires)" title="Assemblée nationale · Rapports d'information et d'enquête (publications parlementaires)" xmlUrl="https://www2.assemblee-nationale.fr/feeds/detail/documents-parlementaires" htmlUrl="https://www.assemblee-nationale.fr" />
+      <outline type="rss" text="Insee · Publications nationales" title="Insee · Publications nationales" xmlUrl="https://www.insee.fr/fr/flux/2" htmlUrl="https://www.insee.fr" />
     </outline>
   </body>
 </opml>

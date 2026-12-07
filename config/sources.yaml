@@ -11,6 +11,9 @@
 #   note     remarque libre (pourquoi il est désactivé, etc.)
 #   url_pattern  facultatif : expression régulière, seules les entrées dont l'adresse
 #            correspond sont gardées
+#   text_pattern facultatif : expression régulière cherchée dans le titre et le résumé
+#            (minuscules, sans accents) ; seules les entrées qui correspondent sont gardées.
+#            Un article repéré par un flux filtré est attribué à sa source.
 #
 # Priorités reprises de la note de cadrage (partie 5), à confirmer.
 # Vérification des flux : `python -m vaf.check_feeds` (aussi lancé sur chaque PR).
@@ -110,11 +113,24 @@ sources:
     priority: haute
     feeds:
       - id: cour-des-comptes-publications
-        title: Cour des comptes · Publications
+        title: Cour des comptes · Publications (avec les chambres régionales)
         url: https://www.ccomptes.fr/fr/rss/publications
         themes: [finances-publiques]
         kind: rapport
-        note: Inclut beaucoup de rapports des chambres régionales sur des communes.
+        enabled: false
+        note: >-
+          Désactivé le 7/12/2026 : surtout des contrôles de communes par les chambres régionales.
+          Remplacé par le flux « juridiction » qui ne contient que les publications de la Cour.
+      - id: cour-des-comptes-cour
+        title: Cour des comptes · Publications de la Cour (sans les chambres régionales)
+        url: https://www.ccomptes.fr/fr/rss/juridiction/98
+        themes: [finances-publiques]
+        kind: rapport
+      - id: cour-des-comptes-actualites
+        title: Cour des comptes · Actualités
+        url: https://www.ccomptes.fr/fr/rss/actualites
+        themes: [finances-publiques]
+        kind: actualite
 
   - id: hcsp
     name: Haut-commissariat à la Stratégie et au Plan (ex-France Stratégie)
@@ -273,3 +289,453 @@ sources:
         kind: actualite
         enabled: false
         note: Pas de flux RSS public. S'abonner à la newsletter gratuite.
+
+  # Repéré dans les flux de Vie publique (pas de flux propre) : voir text_pattern.
+  - id: hcfp
+    name: Haut Conseil des finances publiques (HCFP)
+    site: https://www.hcfp.fr
+    priority: haute
+    feeds:
+      - id: hcfp-vie-publique-rapports
+        title: Haut Conseil des finances publiques (HCFP) · via Vie publique (rapports)
+        url: https://www.vie-publique.fr/rapports-feeds.xml
+        themes: [finances-publiques]
+        kind: rapport
+        text_pattern: 'haut conseil des finances publiques|\bhcfp\b'
+      - id: hcfp-vie-publique-actualites
+        title: Haut Conseil des finances publiques (HCFP) · via Vie publique (actualités)
+        url: https://www.vie-publique.fr/actualites-feeds.xml
+        themes: [finances-publiques]
+        kind: actualite
+        text_pattern: 'haut conseil des finances publiques|\bhcfp\b'
+
+  # Repéré dans les flux de Vie publique (pas de flux propre) : voir text_pattern.
+  - id: cpo
+    name: Conseil des prélèvements obligatoires (CPO)
+    site: https://www.ccomptes.fr/fr/cpo
+    priority: haute
+    feeds:
+      - id: cpo-vie-publique-rapports
+        title: Conseil des prélèvements obligatoires (CPO) · via Vie publique (rapports)
+        url: https://www.vie-publique.fr/rapports-feeds.xml
+        themes: [finances-publiques]
+        kind: rapport
+        text_pattern: 'conseil des prelevements obligatoires'
+      - id: cpo-vie-publique-actualites
+        title: Conseil des prélèvements obligatoires (CPO) · via Vie publique (actualités)
+        url: https://www.vie-publique.fr/actualites-feeds.xml
+        themes: [finances-publiques]
+        kind: actualite
+        text_pattern: 'conseil des prelevements obligatoires'
+
+  # Repéré dans les flux de Vie publique (pas de flux propre) : voir text_pattern.
+  - id: cese
+    name: Conseil économique, social et environnemental (CESE)
+    site: https://www.lecese.fr
+    priority: haute
+    feeds:
+      - id: cese-vie-publique-rapports
+        title: Conseil économique, social et environnemental (CESE) · via Vie publique (rapports)
+        url: https://www.vie-publique.fr/rapports-feeds.xml
+        themes: [institutions]
+        kind: rapport
+        text_pattern: 'conseil economique,? social et environnemental|\bcese\b'
+      - id: cese-vie-publique-actualites
+        title: Conseil économique, social et environnemental (CESE) · via Vie publique (actualités)
+        url: https://www.vie-publique.fr/actualites-feeds.xml
+        themes: [institutions]
+        kind: actualite
+        text_pattern: 'conseil economique,? social et environnemental|\bcese\b'
+
+  # Repéré dans les flux de Vie publique (pas de flux propre) : voir text_pattern.
+  - id: inspections
+    name: Inspections générales (IGF, IGA, IGAS, IGESR, IGEDD…)
+    site: https://www.vie-publique.fr/rapports
+    priority: haute
+    feeds:
+      - id: inspections-vie-publique-rapports
+        title: Inspections générales (IGF, IGA, IGAS, IGESR, IGEDD…) · via Vie publique (rapports)
+        url: https://www.vie-publique.fr/rapports-feeds.xml
+        themes: [action-publique]
+        kind: rapport
+        text_pattern: 'inspection generale|\b(igf|iga|igas|igesr|igedd|igj)\b'
+      - id: inspections-vie-publique-actualites
+        title: Inspections générales (IGF, IGA, IGAS, IGESR, IGEDD…) · via Vie publique (actualités)
+        url: https://www.vie-publique.fr/actualites-feeds.xml
+        themes: [action-publique]
+        kind: actualite
+        text_pattern: 'inspection generale|\b(igf|iga|igas|igesr|igedd|igj)\b'
+
+  - id: conseil-constitutionnel
+    name: Conseil constitutionnel
+    site: https://www.conseil-constitutionnel.fr
+    priority: haute
+    feeds:
+      - id: conseil-constitutionnel-actualites
+        title: Conseil constitutionnel · Flux principal
+        url: https://www.conseil-constitutionnel.fr/flux/rss.xml
+        themes: [institutions]
+        kind: jurisprudence
+
+  # Pas de flux dédié aux rapports d'information : flux généraux filtrés sur l'adresse.
+  - id: assemblee-nationale
+    name: Assemblée nationale
+    site: https://www.assemblee-nationale.fr
+    priority: haute
+    feeds:
+      - id: assemblee-nationale-documents
+        title: Assemblée nationale · Rapports d'information et d'enquête (publications parlementaires)
+        url: https://www2.assemblee-nationale.fr/feeds/detail/documents-parlementaires
+        themes: [general]
+        kind: rapport
+        url_pattern: 'rap-info|rap-enq|rapport-information|rapport-enquete'
+      - id: assemblee-nationale-finances
+        title: Assemblée nationale · Commission des finances (rapports d'information)
+        url: https://www2.assemblee-nationale.fr/feeds/detail/ID_59048/(type)/instance
+        themes: [finances-publiques]
+        kind: rapport
+        url_pattern: 'rap-info|rap-enq|rapport-information|rapport-enquete'
+      - id: assemblee-nationale-cec
+        title: Assemblée nationale · Comité d'évaluation et de contrôle (rapports d'information)
+        url: https://www2.assemblee-nationale.fr/feeds/detail/ID_420375/(type)/instance
+        themes: [action-publique]
+        kind: rapport
+        url_pattern: 'rap-info|rap-enq|rapport-information|rapport-enquete'
+
+  - id: insee
+    name: Insee
+    site: https://www.insee.fr
+    priority: haute
+    feeds:
+      - id: insee-publications-nationales
+        title: Insee · Publications nationales
+        url: https://www.insee.fr/fr/flux/2
+        themes: [general]
+        kind: etude
+
+  - id: rfap
+    name: Revue française d'administration publique (RFAP)
+    site: https://www.cairn.info/revue-francaise-d-administration-publique.htm
+    priority: haute
+    feeds:
+      - id: rfap-cairn
+        title: RFAP · Articles (Cairn)
+        url: https://droit.cairn.info/rss/revue/E_RFAP
+        themes: [action-publique]
+        kind: etude
+
+  # Think tanks : ne reprendre que titre, résumé et lien.
+  - id: institut-montaigne
+    name: Institut Montaigne
+    site: https://www.institutmontaigne.org
+    priority: haute
+    feeds:
+      - id: institut-montaigne
+        title: Institut Montaigne
+        url: https://www.institutmontaigne.org/rss.xml
+        themes: [action-publique]
+        kind: etude
+
+  # ---------------------------------------------------------------------------
+  # Candidats à tester (7/12/2026) : adresses de flux supposées, désactivées.
+  # L'Action « Vérification » les lit tous (--all) : activer ceux qui répondent.
+  # ---------------------------------------------------------------------------
+
+  - id: terra-nova
+    name: "Terra Nova"
+    site: https://tnova.fr
+    priority: moyenne
+    feeds:
+      - id: terra-nova
+        title: "Terra Nova"
+        url: https://tnova.fr/feed/
+        themes: [action-publique]
+        kind: etude
+        enabled: false
+        note: Adresse supposée, à confirmer par l'Action « Vérification ».
+
+  - id: ifrap
+    name: "Fondation iFRAP"
+    site: https://www.ifrap.org
+    priority: moyenne
+    feeds:
+      - id: ifrap
+        title: "Fondation iFRAP"
+        url: https://www.ifrap.org/rss.xml
+        themes: [finances-publiques]
+        kind: etude
+        enabled: false
+        note: Adresse supposée, à confirmer par l'Action « Vérification ».
+
+  - id: fondation-jean-jaures
+    name: "Fondation Jean-Jaurès"
+    site: https://www.jean-jaures.org
+    priority: moyenne
+    feeds:
+      - id: fondation-jean-jaures
+        title: "Fondation Jean-Jaurès"
+        url: https://www.jean-jaures.org/feed/
+        themes: [action-publique]
+        kind: etude
+        enabled: false
+        note: Adresse supposée, à confirmer par l'Action « Vérification ».
+
+  - id: fondapol
+    name: "Fondapol"
+    site: https://www.fondapol.org
+    priority: moyenne
+    feeds:
+      - id: fondapol
+        title: "Fondapol"
+        url: https://www.fondapol.org/feed/
+        themes: [action-publique]
+        kind: etude
+        enabled: false
+        note: Adresse supposée, à confirmer par l'Action « Vérification ».
+
+  - id: ipp
+    name: "Institut des politiques publiques (IPP)"
+    site: https://www.ipp.eu
+    priority: moyenne
+    feeds:
+      - id: ipp
+        title: "Institut des politiques publiques (IPP)"
+        url: https://www.ipp.eu/feed/
+        themes: [finances-publiques]
+        kind: etude
+        enabled: false
+        note: Adresse supposée, à confirmer par l'Action « Vérification ».
+
+  - id: ofce
+    name: "OFCE (Sciences Po)"
+    site: https://www.ofce.sciences-po.fr
+    priority: moyenne
+    feeds:
+      - id: ofce
+        title: "OFCE (Sciences Po)"
+        url: https://www.ofce.sciences-po.fr/blog/feed/
+        themes: [finances-publiques]
+        kind: etude
+        enabled: false
+        note: Adresse supposée, à confirmer par l'Action « Vérification ».
+
+  - id: iddri
+    name: "IDDRI"
+    site: https://www.iddri.org
+    priority: moyenne
+    feeds:
+      - id: iddri
+        title: "IDDRI"
+        url: https://www.iddri.org/fr/rss.xml
+        themes: [action-publique]
+        kind: etude
+        enabled: false
+        note: Adresse supposée, à confirmer par l'Action « Vérification ».
+
+  - id: i4ce
+    name: "I4CE"
+    site: https://www.i4ce.org
+    priority: moyenne
+    feeds:
+      - id: i4ce
+        title: "I4CE"
+        url: https://www.i4ce.org/feed/
+        themes: [finances-publiques]
+        kind: etude
+        enabled: false
+        note: Adresse supposée, à confirmer par l'Action « Vérification ».
+
+  - id: institut-rousseau
+    name: "Institut Rousseau"
+    site: https://institut-rousseau.fr
+    priority: moyenne
+    feeds:
+      - id: institut-rousseau
+        title: "Institut Rousseau"
+        url: https://institut-rousseau.fr/feed/
+        themes: [action-publique]
+        kind: etude
+        enabled: false
+        note: Adresse supposée, à confirmer par l'Action « Vérification ».
+
+  - id: institut-delors
+    name: "Institut Jacques Delors"
+    site: https://institutdelors.eu
+    priority: moyenne
+    feeds:
+      - id: institut-delors
+        title: "Institut Jacques Delors"
+        url: https://institutdelors.eu/feed/
+        themes: [institutions]
+        kind: etude
+        enabled: false
+        note: Adresse supposée, à confirmer par l'Action « Vérification ».
+
+  - id: fondation-schuman
+    name: "Fondation Robert Schuman"
+    site: https://www.robert-schuman.eu
+    priority: moyenne
+    feeds:
+      - id: fondation-schuman
+        title: "Fondation Robert Schuman"
+        url: https://www.robert-schuman.eu/rss
+        themes: [institutions]
+        kind: etude
+        enabled: false
+        note: Adresse supposée, à confirmer par l'Action « Vérification ».
+
+  - id: ifri
+    name: "IFRI"
+    site: https://www.ifri.org
+    priority: moyenne
+    feeds:
+      - id: ifri
+        title: "IFRI"
+        url: https://www.ifri.org/fr/rss.xml
+        themes: [institutions]
+        kind: etude
+        enabled: false
+        note: Adresse supposée, à confirmer par l'Action « Vérification ».
+
+  - id: iris
+    name: "IRIS"
+    site: https://www.iris-france.org
+    priority: moyenne
+    feeds:
+      - id: iris
+        title: "IRIS"
+        url: https://www.iris-france.org/feed/
+        themes: [institutions]
+        kind: etude
+        enabled: false
+        note: Adresse supposée, à confirmer par l'Action « Vérification ».
+
+  - id: generation-libre
+    name: "GénérationLibre"
+    site: https://www.generationlibre.eu
+    priority: moyenne
+    feeds:
+      - id: generation-libre
+        title: "GénérationLibre"
+        url: https://www.generationlibre.eu/feed/
+        themes: [action-publique]
+        kind: etude
+        enabled: false
+        note: Adresse supposée, à confirmer par l'Action « Vérification ».
+
+  - id: fondation-concorde
+    name: "Fondation Concorde"
+    site: https://www.fondationconcorde.com
+    priority: moyenne
+    feeds:
+      - id: fondation-concorde
+        title: "Fondation Concorde"
+        url: https://www.fondationconcorde.com/feed/
+        themes: [action-publique]
+        kind: etude
+        enabled: false
+        note: Adresse supposée, à confirmer par l'Action « Vérification ».
+
+  - id: hatvp
+    name: "HATVP"
+    site: https://www.hatvp.fr
+    priority: moyenne
+    feeds:
+      - id: hatvp
+        title: "HATVP"
+        url: https://www.hatvp.fr/feed/
+        themes: [institutions]
+        kind: actualite
+        enabled: false
+        note: Adresse supposée, à confirmer par l'Action « Vérification ».
+
+  - id: cnil
+    name: "CNIL"
+    site: https://www.cnil.fr
+    priority: moyenne
+    feeds:
+      - id: cnil
+        title: "CNIL"
+        url: https://www.cnil.fr/fr/rss.xml
+        themes: [institutions]
+        kind: actualite
+        enabled: false
+        note: Adresse supposée, à confirmer par l'Action « Vérification ».
+
+  - id: autorite-concurrence
+    name: "Autorité de la concurrence"
+    site: https://www.autoritedelaconcurrence.fr
+    priority: moyenne
+    feeds:
+      - id: autorite-concurrence
+        title: "Autorité de la concurrence"
+        url: https://www.autoritedelaconcurrence.fr/fr/rss.xml
+        themes: [institutions]
+        kind: actualite
+        enabled: false
+        note: Adresse supposée, à confirmer par l'Action « Vérification ».
+
+  - id: cglpl
+    name: "Contrôleur général des lieux de privation de liberté"
+    site: https://www.cglpl.fr
+    priority: moyenne
+    feeds:
+      - id: cglpl
+        title: "Contrôleur général des lieux de privation de liberté"
+        url: https://www.cglpl.fr/feed/
+        themes: [institutions]
+        kind: actualite
+        enabled: false
+        note: Adresse supposée, à confirmer par l'Action « Vérification ».
+
+  - id: dinum
+    name: "DINUM (numerique.gouv.fr)"
+    site: https://www.numerique.gouv.fr
+    priority: moyenne
+    feeds:
+      - id: dinum
+        title: "DINUM (numerique.gouv.fr)"
+        url: https://www.numerique.gouv.fr/rss.xml
+        themes: [action-publique]
+        kind: actualite
+        enabled: false
+        note: Adresse supposée, à confirmer par l'Action « Vérification ».
+
+  - id: cae
+    name: "Conseil d'analyse économique (CAE)"
+    site: https://www.cae-eco.fr
+    priority: moyenne
+    feeds:
+      - id: cae
+        title: "Conseil d'analyse économique (CAE)"
+        url: https://www.cae-eco.fr/feed
+        themes: [finances-publiques]
+        kind: etude
+        enabled: false
+        note: Adresse supposée, à confirmer par l'Action « Vérification ».
+
+  - id: haut-conseil-climat
+    name: "Haut Conseil pour le climat"
+    site: https://www.hautconseilclimat.fr
+    priority: moyenne
+    feeds:
+      - id: haut-conseil-climat
+        title: "Haut Conseil pour le climat"
+        url: https://www.hautconseilclimat.fr/feed/
+        themes: [action-publique]
+        kind: rapport
+        enabled: false
+        note: Adresse supposée, à confirmer par l'Action « Vérification ».
+
+  - id: drees
+    name: "DREES"
+    site: https://drees.solidarites-sante.gouv.fr
+    priority: moyenne
+    feeds:
+      - id: drees
+        title: "DREES"
+        url: https://drees.solidarites-sante.gouv.fr/rss.xml
+        themes: [politiques-sociales]
+        kind: etude
+        enabled: false
+        note: Adresse supposée, à confirmer par l'Action « Vérification ».
