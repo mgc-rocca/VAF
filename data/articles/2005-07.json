@@ -1,0 +1,21 @@
+[
+ {
+  "id": "ce7e4c61bddb8e1d",
+  "url": "http://www.conseil-etat.fr/publications-colloques/etudes/etudes-a-la-demande-du-gouvernement/le-cadre-juridique-de-l-action-exterieure-des-collectivites-locales",
+  "title": "Le cadre juridique de l'action extérieure des collectivités locales",
+  "summary": null,
+  "published_at": "2005-07-07T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "institutions",
+   "territoires"
+  ],
+  "feed_ids": [
+   "conseil-etat-etudes"
+  ]
+ }
+]

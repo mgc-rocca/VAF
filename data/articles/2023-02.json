@@ -1,0 +1,20 @@
+[
+ {
+  "id": "50da2190ead46b83",
+  "url": "http://www.conseil-etat.fr/publications-colloques/etudes/guides/recueils-de-jurisprudence-associations-et-fondations-arup-frup",
+  "title": "Recueils de jurisprudence associations et fondations (ARUP – FRUP)",
+  "summary": null,
+  "published_at": "2023-02-28T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-etudes"
+  ]
+ }
+]

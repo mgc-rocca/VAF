@@ -1,0 +1,20 @@
+[
+ {
+  "id": "e4e2ac9611a63b47",
+  "url": "http://www.conseil-etat.fr/publications-colloques/etudes/etudes-annuelles/etude-annuelle-sur-la-souverainete",
+  "title": "Étude annuelle sur la souveraineté",
+  "summary": null,
+  "published_at": "2024-09-11T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-etudes"
+  ]
+ }
+]

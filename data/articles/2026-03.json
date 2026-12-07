@@ -1,0 +1,87 @@
+[
+ {
+  "id": "d3037f944855200c",
+  "url": "http://www.conseil-etat.fr/decisions-de-justice/jurisprudence/analyses-de-jurisprudence/fiches-mensuelles-d-analyse-de-jurisprudence/analyses-du-conseil-d-etat-du-1er-au-15-mars-2026",
+  "title": "Analyses du Conseil d’État du 1er au 15 mars 2026",
+  "summary": null,
+  "published_at": "2026-03-27T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-jurisprudence"
+  ]
+ },
+ {
+  "id": "1aff3bddf0efc8b2",
+  "url": "http://www.conseil-etat.fr/publications-colloques/discours-et-contributions/dialogue-des-juridictions-un-engagement-commun-discours-de-didier-roland-tabuteau-a-l-occasion-du-colloque-cour-de-cassation-conseil-d-etat",
+  "title": "Dialogue des juridictions, un engagement commun : discours de Didier-Roland Tabuteau à l'occasion du colloque Cour de cassation / Conseil d’État",
+  "summary": null,
+  "published_at": "2026-03-16T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-discours"
+  ]
+ },
+ {
+  "id": "f08a49d3da0ead1b",
+  "url": "http://www.conseil-etat.fr/decisions-de-justice/jurisprudence/analyses-de-jurisprudence/fiches-mensuelles-d-analyse-de-jurisprudence/analyses-du-tribunal-des-conflits-de-fevrier-2026",
+  "title": "Analyses du Tribunal des conflits de février 2026",
+  "summary": null,
+  "published_at": "2026-03-14T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-jurisprudence"
+  ]
+ },
+ {
+  "id": "0ffb18643316285e",
+  "url": "https://www.fonction-publique.gouv.fr/toutes-les-publications/rapport-2024-sur-legalite-professionnelle-entre-les-femmes-et-les-hommes-dans-la-fonction-publique",
+  "title": "Rapport 2024 sur l’égalité professionnelle entre les femmes et les hommes dans la fonction publique",
+  "summary": "Rapport 2024 sur l’égalité professionnelle entre les femmes et les hommes dans la fonction publique olivier.migeon… mer 11/03/2026 - 11:42 Le Rapport annuel sur l’égalité professionnelle entre les femmes et les hommes dans la fonction publique – édition 2024, rédigé en application de l’article L. 132-11 du code général de la fonction publique, a été conçu par la DGAFP, en association étroite avec la DGCL, la DGOS, la DIESE ainsi que les employeurs publics. Ce rapport détaille les mesures et les …",
+  "published_at": "2026-03-11T10:42:59+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "dgafp",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "fonction-publique"
+  ],
+  "feed_ids": [
+   "dgafp-publications"
+  ]
+ },
+ {
+  "id": "ef191aff7a26833b",
+  "url": "https://www.fonction-publique.gouv.fr/toutes-les-publications/strategie-territoriale-rh-de-letat-actualisation-2026-2028",
+  "title": "Stratégie territoriale RH de l'État - Actualisation 2026-2028",
+  "summary": "Stratégie territoriale RH de l'État - Actualisation 2026-2028 olivier.migeon… mer 11/03/2026 - 11:17 Une stratégie pour une politique des ressources humaines (RH) de l’État renforcée et davantage incarnée dans les territoires. La stratégie territoriale RH de l’État, lancée par la direction générale de l’administration et de la fonction publique (DGAFP) au printemps 2022, vise à incarner de manière plus soutenue les politiques RH de l’État dans les territoires, et à accompagner concrètement la …",
+  "published_at": "2026-03-11T10:17:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "dgafp",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "fonction-publique"
+  ],
+  "feed_ids": [
+   "dgafp-publications"
+  ]
+ }
+]

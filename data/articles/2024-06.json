@@ -1,0 +1,38 @@
+[
+ {
+  "id": "729b6e9367bb9cb4",
+  "url": "http://www.conseil-etat.fr/publications-colloques/etudes/les-ateliers-de-la-simplification-du-conseil-d-etat/atelier-de-simplification-entreprises-en-difficulte",
+  "title": "[Atelier de simplification] Entreprises en difficulté",
+  "summary": null,
+  "published_at": "2024-06-20T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-etudes"
+  ]
+ },
+ {
+  "id": "4b24eefcff73f3eb",
+  "url": "https://www.defenseurdesdroits.fr/promotion-des-droits-aupres-des-enfants-et-des-jeunes-rapport-annuel-jade-2023-2024-658",
+  "title": "Promotion des droits auprès des enfants et des jeunes - Rapport annuel JADE 2023-2024",
+  "summary": "Promotion des droits auprès des enfants et des jeunes - Rapport annuel JADE 2023-2024 MDelaure mer 19/06/2024 - 11:45 Partager Facebook Partager sur Linkedin Partager sur X Courriel Copier l'adresse de la page (URL) dans le presse-papier 19 juin 2024 Accès aux droits Discrimination Droits de l'enfant Éducation Ce rapport vient conclure la mission de la 18ème promotion des Jeunes Ambassadeurs des droits (JADE) du Défenseur des droits. Promotion des droits auprès des enfants et des jeunes - …",
+  "published_at": "2024-06-19T09:45:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "defenseur-des-droits",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "institutions"
+  ],
+  "feed_ids": [
+   "defenseur-des-droits-actualites"
+  ]
+ }
+]

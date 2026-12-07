@@ -1,0 +1,36 @@
+[
+ {
+  "id": "7196e9d96bf6db16",
+  "url": "https://www.fonction-publique.gouv.fr/toutes-les-publications/rapport-annuel-sur-letat-de-la-fonction-publique-edition-2021",
+  "title": "Rapport annuel sur l’état de la fonction publique – édition 2021",
+  "summary": "Rapport annuel sur l’état de la fonction publique – édition 2021 ony.burie@fina… ven 18/11/2022 - 16:14 Le rapport annuel sur l'état de la fonction publique, édition 2021, présente le bilan en matière d’emploi, de mobilité, de recrutement, de retraite, de rémunérations et de temps de travail. Il propose un dossier inédit en deux parties sur la fonction publique et les services de l’État dans les territoires.",
+  "published_at": "2022-11-18T15:14:36+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "dgafp",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "fonction-publique"
+  ],
+  "feed_ids": [
+   "dgafp-rapport-annuel"
+  ]
+ },
+ {
+  "id": "42848c4ab06a96ab",
+  "url": "https://www.fonction-publique.gouv.fr/toutes-les-publications/rapport-annuel-sur-letat-de-la-fonction-publique-edition-2022",
+  "title": "Rapport annuel sur l’état de la fonction publique – édition 2022",
+  "summary": "Rapport annuel sur l’état de la fonction publique – édition 2022 ony.burie@fina… mer 09/11/2022 - 14:32 Le rapport annuel sur l’état de la fonction publique est destiné à partager le plus largement possible les données et les analyses sur les ressources humaines des trois versants de la fonction publique qui permettent d’alimenter le dialogue social et de nourrir le débat public.",
+  "published_at": "2022-11-09T13:32:31+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "dgafp",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "fonction-publique"
+  ],
+  "feed_ids": [
+   "dgafp-rapport-annuel"
+  ]
+ }
+]

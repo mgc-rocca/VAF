@@ -1,0 +1,20 @@
+[
+ {
+  "id": "a1186415e6053879",
+  "url": "http://www.conseil-etat.fr/publications-colloques/etudes/etudes-annuelles/securite-juridique-et-complexite-du-droit",
+  "title": "Sécurité juridique et complexité du droit",
+  "summary": null,
+  "published_at": "2006-02-02T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-etudes"
+  ]
+ }
+]

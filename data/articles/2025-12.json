@@ -1,0 +1,71 @@
+[
+ {
+  "id": "1718109d23dbf76d",
+  "url": "http://www.conseil-etat.fr/publications-colloques/discours-et-contributions/le-juge-et-la-hierarchie-des-normes-discours-de-didier-roland-tabuteau-vice-president-du-conseil-d-etat-a-l-occasion-des-entretiens-du-contentieux",
+  "title": "Le juge et la hiérarchie des normes : discours de Didier-Roland Tabuteau, vice-président du Conseil d’État, à l'occasion des entretiens du contentieux",
+  "summary": null,
+  "published_at": "2025-12-17T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-discours"
+  ]
+ },
+ {
+  "id": "dd8de28b4364439b",
+  "url": "http://www.conseil-etat.fr/publications-colloques/discours-et-contributions/le-juge-administratif-et-le-climat-article-de-didier-roland-tabuteau-vice-president-du-conseil-d-etat",
+  "title": "Le juge administratif et le climat : article de Didier-Roland Tabuteau, vice-président du Conseil d’État",
+  "summary": null,
+  "published_at": "2025-12-09T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-discours"
+  ]
+ },
+ {
+  "id": "2fbad81d1d5d896c",
+  "url": "http://www.conseil-etat.fr/publications-colloques/discours-et-contributions/l-intelligence-artificielle-et-le-raisonnement-du-juge-article-de-didier-roland-tabuteau-vice-president-du-conseil-d-etat",
+  "title": "L’intelligence artificielle et le raisonnement du juge : article de Didier-Roland Tabuteau, vice-président du Conseil d’État",
+  "summary": null,
+  "published_at": "2025-12-09T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-discours"
+  ]
+ },
+ {
+  "id": "f22b30004fb11b97",
+  "url": "http://www.conseil-etat.fr/publications-colloques/discours-et-contributions/20eme-anniversaire-du-statut-des-militaires-discours-de-didier-roland-tabuteau-vice-president-du-conseil-d-etat",
+  "title": "20ème anniversaire du statut des militaires : discours de Didier-Roland Tabuteau, vice-président du Conseil d’État",
+  "summary": null,
+  "published_at": "2025-12-03T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-discours"
+  ]
+ }
+]

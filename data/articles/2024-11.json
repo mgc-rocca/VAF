@@ -1,0 +1,37 @@
+[
+ {
+  "id": "00a8b4fdf9df003b",
+  "url": "http://www.conseil-etat.fr/publications-colloques/etudes/les-ateliers-de-la-simplification-du-conseil-d-etat/atelier-de-simplification-bilan-de-la-perennisation-des-mesures-de-simplification-prises-pendant-la-crise-sanitaire",
+  "title": "[Atelier de simplification] Bilan de la pérennisation des mesures de simplification prises pendant la crise sanitaire",
+  "summary": null,
+  "published_at": "2024-11-21T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-etudes"
+  ]
+ },
+ {
+  "id": "1744c75d787c9455",
+  "url": "https://www.fonction-publique.gouv.fr/toutes-les-publications/rapport-annuel-sur-letat-de-la-fonction-publique-edition-2024",
+  "title": "Rapport annuel sur l’état de la fonction publique – édition 2024",
+  "summary": "Rapport annuel sur l’état de la fonction publique – édition 2024 olivier.migeon… mar 05/11/2024 - 16:18 Le rapport annuel sur l'état de la fonction publique vise à diffuser le plus largement possible les données et analyses relatives aux ressources humaines des trois versants de la fonction publique. Il nourrit le dialogue social et contribue au débat public. Chaque année, les vues dressent un bilan de l'évolution de l'emploi public, des flux de personnels, des rémunérations, de la formation …",
+  "published_at": "2024-11-05T15:18:57+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "dgafp",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "fonction-publique"
+  ],
+  "feed_ids": [
+   "dgafp-rapport-annuel"
+  ]
+ }
+]

@@ -1,0 +1,36 @@
+[
+ {
+  "id": "706a88a779f4ab76",
+  "url": "http://www.conseil-etat.fr/publications-colloques/discours-et-contributions/souverainete-economique-discours-de-didier-roland-tabuteau-vice-president-du-conseil-d-etat-a-l-occasion-du-colloque-conseil-d-etat-cour-de-com",
+  "title": "Souveraineté économique : discours de Didier-Roland Tabuteau, vice-président du Conseil d’État, à l'occasion du colloque Conseil d'Etat/Cour de com...",
+  "summary": null,
+  "published_at": "2026-01-27T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-discours"
+  ]
+ },
+ {
+  "id": "95f05958feb1acc0",
+  "url": "http://www.conseil-etat.fr/publications-colloques/discours-et-contributions/la-souverainete-et-l-europe-discours-de-didier-roland-tabuteau-vice-president-du-conseil-d-etat-a-l-occasion-des-entretiens-europeens",
+  "title": "La souveraineté et l’Europe : discours de Didier-Roland Tabuteau, vice-président du Conseil d’État, à l'occasion des entretiens européens",
+  "summary": null,
+  "published_at": "2026-01-19T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-discours"
+  ]
+ }
+]

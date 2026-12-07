@@ -1,0 +1,38 @@
+[
+ {
+  "id": "c29724cb790dae12",
+  "url": "http://www.conseil-etat.fr/publications-colloques/etudes/les-ateliers-de-la-simplification-du-conseil-d-etat/atelier-de-simplification-encadrement-de-l-enseignement-superieur-prive",
+  "title": "[Atelier de simplification] Encadrement de l'enseignement supérieur privé",
+  "summary": null,
+  "published_at": "2024-03-13T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-etudes"
+  ]
+ },
+ {
+  "id": "671558484565316b",
+  "url": "http://www.conseil-etat.fr/publications-colloques/etudes/les-ateliers-de-la-simplification-du-conseil-d-etat/atelier-de-simplification-regime-des-nullites-en-droit-des-societes",
+  "title": "[Atelier de simplification] Régime des nullités en droit des sociétés",
+  "summary": null,
+  "published_at": "2024-03-01T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-etudes"
+  ]
+ }
+]

@@ -1,0 +1,36 @@
+[
+ {
+  "id": "b87f932a25028361",
+  "url": "http://www.conseil-etat.fr/publications-colloques/discours-et-contributions/rene-cassin-1887-1976-discours-de-didier-roland-tabuteau-a-l-occasion-de-la-journee-d-hommage-organisee-a-l-institut-de-france",
+  "title": "René Cassin (1887 - 1976) - Discours de Didier-Roland Tabuteau, à l'occasion de la journée d'hommage organisée à l'Institut de France",
+  "summary": null,
+  "published_at": "2026-02-23T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-discours"
+  ]
+ },
+ {
+  "id": "e768b58534e3c1e7",
+  "url": "http://www.conseil-etat.fr/publications-colloques/discours-et-contributions/l-effectivite-des-droits-discours-de-didier-roland-tabuteau-a-l-occasion-du-colloque-organise-avec-la-cour-de-cassation-et-le-defenseur-des-droits",
+  "title": "L’effectivité des droits : discours de Didier-Roland Tabuteau à l'occasion du colloque organisé avec la Cour de cassation et le Défenseur des droits",
+  "summary": null,
+  "published_at": "2026-02-06T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-discours"
+  ]
+ }
+]

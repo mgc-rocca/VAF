@@ -1,0 +1,745 @@
+[
+ {
+  "id": "96ccca403eb0b5f1",
+  "url": "https://www.vie-publique.fr/loi/302666-habilitation-de-la-martinique-energie-eau-assainissement-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Loi du 30 juin 2026 portant habilitation de l'assemblée de Martinique à fixer des règles applicables sur son territoire en application de l'article 73 de la Constitution en matière d'énergie, d'eau et d'assainissement",
+  "summary": "La loi habilite la Martinique à fixer elle-même des règles applicables sur son territoire en matière d'énergie, d'eau et d'assainissement, en réponse à 2 délibérations adoptées par l'assemblée de Martinique. Il crée une autorité unique de gestion de l'eau et de l'assainissement.",
+  "published_at": "2026-06-30T22:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "ffc8ec4aab979180",
+  "url": "https://www.vie-publique.fr/loi/301612-acces-au-logement-travailleurs-des-services-publics-loi-29-juin-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Loi du 29 juin 2026 visant à améliorer l'accès au logement des travailleurs des services publics",
+  "summary": "La loi vise à augmenter l'offre de logements sociaux à destination des agents publics : maintien dans un logement de fonction facilité, extension du droit de réservation de logements sociaux des employeurs publics, élargissement de la gestion \"en stock\" de logements, externalisation de la gestion locative…",
+  "published_at": "2026-06-29T22:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "fonction-publique",
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "d1462a94993bc708",
+  "url": "https://www.vie-publique.fr/loi/301971-hydroelectricite-barrages-centrales-hydrauliques-loi-29-juin-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Loi du 29 juin 2026 visant à relancer les investissements dans le secteur de l'hydroélectricité pour contribuer à la transition énergétique",
+  "summary": "Afin de relancer les investissements dans la filière hydroélectrique, le texte traduit un accord de principe trouvé avec la Commission européenne en août 2025. Il crée un régime d'autorisation pour l'exploitation de l'énergie hydraulique et ouvre 40% des capacités hydroélectriques françaises aux entreprises concurrentes d'EDF.",
+  "published_at": "2026-06-29T22:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "9d388b5c284ac68d",
+  "url": "https://www.vie-publique.fr/loi/301947-enfants-de-la-creuse-reunionnais-reparation-loi-29-juin-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Loi du 29 juin 2026 visant à réparer les préjudices causés par la transplantation de mineurs de La Réunion en France hexagonale de 1962 à 1984",
+  "summary": "La loi entend reconnaître et réparer les préjudices subis par plus de 2 000 enfants réunionnais déplacés de force dans l'Hexagone, en particulier dans la Creuse, de 1962 à 1984. Elle crée une commission pour la mémoire, une journée nationale d'hommage le 18 février, ainsi qu'une allocation forfaitaire valant réparation.",
+  "published_at": "2026-06-29T22:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "cb6529a01fc0a169",
+  "url": "http://www.conseil-etat.fr/actualites/seminaire-bilateral-entre-le-conseil-d-etat-francais-et-le-tribunal-supreme-espagnol",
+  "title": "Séminaire bilatéral entre le Conseil d’État français et le Tribunal suprême espagnol",
+  "summary": null,
+  "published_at": "2026-06-29T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-actualites"
+  ]
+ },
+ {
+  "id": "2a3202814408c23e",
+  "url": "http://www.conseil-etat.fr/decisions-de-justice/jurisprudence/analyses-de-jurisprudence/fiches-mensuelles-d-analyse-de-jurisprudence/analyses-du-conseil-d-etat-du-1er-au-15-juin-2026",
+  "title": "Analyses du Conseil d’État du 1er au 15 juin 2026",
+  "summary": null,
+  "published_at": "2026-06-29T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-jurisprudence"
+  ]
+ },
+ {
+  "id": "21c83e682a967bcf",
+  "url": "https://www.vie-publique.fr/loi/303245-restitution-de-restes-humains-kalinas-arawaks-guyane-loi-26-juin-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Loi du 26 juin 2026 relative à la sortie des collections publiques de restes humains kali'nas et arawaks en vue de funérailles sur le territoire de la Guyane",
+  "summary": "La loi vise à permettre la restitution à la Guyane de restes humains et moulages de parties du corps humain de Kali'nas et Arawaks. Victimes de la pratique des exhibitions dans le cadre d'expositions ethnographiques, leurs dépouilles sont actuellement conservées au Muséum national d'histoire naturelle.",
+  "published_at": "2026-06-28T22:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "9b78ab4bc116427f",
+  "url": "https://www.vie-publique.fr/loi/300456-lutte-contre-les-fraudes-sociales-et-fiscales-loi-du-25-juin-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Loi du 25 juin 2026 relative à la lutte contre les fraudes sociales et fiscales",
+  "summary": "La loi renforce les actions déjà engagées pour lutter contre les fraudes fiscales et sociales, avec un triple objectif : mieux prévenir et détecter, mieux lutter et sanctionner, mieux recouvrer. L'ambition du gouvernement est de récupérer plus de 1,5 milliard d'euros supplémentaires, chaque année, au profit des comptes publics.",
+  "published_at": "2026-06-25T22:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "e84036e2e0efa749",
+  "url": "http://www.conseil-etat.fr/avis-consultatifs/derniers-avis-rendus/au-gouvernement/avis-sur-une-lettre-rectificative-au-projet-de-loi-relatif-a-la-protection-des-enfants",
+  "title": "Avis sur une lettre rectificative au projet de loi relatif à la protection des enfants",
+  "summary": null,
+  "published_at": "2026-06-25T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-avis"
+  ]
+ },
+ {
+  "id": "52a747f3bd1724fd",
+  "url": "http://www.conseil-etat.fr/avis-consultatifs/derniers-avis-rendus/au-gouvernement/avis-relatif-a-un-projet-de-loi-de-cohesion-republicaine-de-lutte-contre-le-racisme-et-l-antisemitisme",
+  "title": "Avis relatif à un projet de loi de cohésion républicaine de lutte contre le racisme et l’antisémitisme",
+  "summary": null,
+  "published_at": "2026-06-25T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-avis"
+  ]
+ },
+ {
+  "id": "a3373eee5c12ff03",
+  "url": "https://www.vie-publique.fr/loi/302847-collectivites-territoriales-simplification-des-normes-projet-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Projet de loi portant simplification des normes applicables aux collectivités territoriales",
+  "summary": "Le projet de loi simplifie les normes applicables aux collectivités territoriales dans plusieurs domaines : fonctionnement des collectivités et de leurs groupements, ressources humaines, gestion budgétaire, urbanisme, services aux usagers...Il vient compléter d'autres textes d'allègement des normes locales.",
+  "published_at": "2026-06-24T22:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "institutions",
+   "territoires"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "5c7ac53cb331d91c",
+  "url": "https://www.fonction-publique.gouv.fr/toutes-les-publications/gerer-les-differentes-etapes-de-la-carriere-dans-une-logique-de-fidelisation-et-daccompagnement",
+  "title": "Gérer les différentes étapes de la carrière dans une logique de fidélisation et d'accompagnement",
+  "summary": "Gérer les différentes étapes de la carrière dans une logique de fidélisation et d'accompagnement olivier.migeon… mer 24/06/2026 - 11:38 Dans le cadre de ses activités de prospective RH, la DGAFP a travaillé avec le réseau interministériel de prospective RH (RPRH) afin de proposer des fiches pratiques, non prescriptives, constituant ainsi une « boîte à outils » à l’attention des administrations publiques qu’elles pourront s’approprier à leur rythme, en fonction de l’état d’avancement de leurs …",
+  "published_at": "2026-06-24T09:38:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "dgafp",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "fonction-publique"
+  ],
+  "feed_ids": [
+   "dgafp-publications"
+  ]
+ },
+ {
+  "id": "21118f2d08c5e344",
+  "url": "https://www.fonction-publique.gouv.fr/toutes-les-publications/developper-le-collectif-intergenerationnel",
+  "title": "Développer le collectif intergénérationnel",
+  "summary": "Développer le collectif intergénérationnel olivier.migeon… mer 24/06/2026 - 11:36 Dans le cadre de ses activités de prospective RH, la DGAFP a travaillé avec le réseau interministériel de prospective RH (RPRH) afin de proposer des fiches pratiques, non prescriptives, constituant ainsi une « boîte à outils » à l’attention des administrations publiques qu’elles pourront s’approprier à leur rythme, en fonction de l’état d’avancement de leurs démarches, et adapter autant que de besoin.",
+  "published_at": "2026-06-24T09:36:49+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "dgafp",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "fonction-publique"
+  ],
+  "feed_ids": [
+   "dgafp-publications"
+  ]
+ },
+ {
+  "id": "e635e2b737bd5c79",
+  "url": "https://www.fonction-publique.gouv.fr/toutes-les-publications/fiche-methodologique-de-la-boite-outils-pour-le-management-intergenerationnel-dans-les-politiques-rh-publiques",
+  "title": "Fiche méthodologique de la boite à outils pour le management intergénérationnel dans les politiques RH publiques",
+  "summary": "Fiche méthodologique de la boite à outils pour le management intergénérationnel dans les politiques RH publiques olivier.migeon… mer 24/06/2026 - 11:33 Dans le cadre de ses activités de prospective RH, la DGAFP a travaillé avec le réseau interministériel de prospective RH (RPRH) afin de proposer des fiches pratiques, non prescriptives, constituant ainsi une « boîte à outils » à l’attention des administrations publiques qu’elles pourront s’approprier à leur rythme, en fonction de l’état …",
+  "published_at": "2026-06-24T09:33:02+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "dgafp",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "fonction-publique"
+  ],
+  "feed_ids": [
+   "dgafp-publications"
+  ]
+ },
+ {
+  "id": "683161723beaf4b2",
+  "url": "https://www.fonction-publique.gouv.fr/toutes-les-publications/attirer-et-recruter-toutes-les-generations",
+  "title": "Attirer et recruter toutes les générations",
+  "summary": "Attirer et recruter toutes les générations olivier.migeon… mer 24/06/2026 - 11:08 Dans le cadre de ses activités de prospective RH, la DGAFP a travaillé avec le réseau interministériel de prospective RH (RPRH) afin de proposer des fiches pratiques, non prescriptives, constituant ainsi une « boîte à outils » à l’attention des administrations publiques qu’elles pourront s’approprier à leur rythme, en fonction de l’état d’avancement de leurs démarches, et adapter autant que de besoin.",
+  "published_at": "2026-06-24T09:08:58+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "dgafp",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "fonction-publique"
+  ],
+  "feed_ids": [
+   "dgafp-publications"
+  ]
+ },
+ {
+  "id": "ae4d1cdde0d13b74",
+  "url": "https://www.vie-publique.fr/loi/303384-projet-de-loi-approbation-comptes-de-la-securite-sociale-deficit-2025?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Projet de loi portant approbation des comptes de la sécurité sociale de l'année 2025",
+  "summary": "Le projet de loi permet de constater la situation des comptes sociaux. Pour 2025, le déficit de l'ensemble des branches s'élève à 21,6 milliards d'euros. Il est un peu moins important que celui annoncé dans le budget de la sécurité sociale pour 2026 qui prévoyait un déficit de 23 milliards d'euros.",
+  "published_at": "2026-06-23T22:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions",
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "02e39e16d3dcb24a",
+  "url": "https://www.vie-publique.fr/loi/302930-deficit-public-2025-projet-de-loi-resultats-gestion-approbation-comptes?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Projet de loi relatif aux résultats de la gestion et portant approbation des comptes de l'année 2025",
+  "summary": "Le projet de loi arrête le montant définitif des recettes et des dépenses du budget 2025, ainsi que le montant du déficit public. En 2025, le déficit de l’ensemble des administrations publiques a atteint 152,5 milliards d’euros, soit 5,1% du produit intérieur brut (PIB).",
+  "published_at": "2026-06-23T22:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques",
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "ef62bf775cdebb93",
+  "url": "http://www.conseil-etat.fr/avis-consultatifs/derniers-avis-rendus/au-gouvernement/avis-sur-un-projet-de-loi-ratifiant-l-ordonnance-n-2026-265-du-8-avril-2026-portant-partie-legislative-du-code-des-douanes",
+  "title": "Avis sur un projet de loi ratifiant l’ordonnance n° 2026-265 du 8 avril 2026 portant partie législative du code des douanes",
+  "summary": null,
+  "published_at": "2026-06-23T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-avis"
+  ]
+ },
+ {
+  "id": "2811bc7c3ea77234",
+  "url": "https://www.vie-publique.fr/loi/303724-dispositions-dadaptation-droit-des-outre-mer-proposition-de-loi-ddadom?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Proposition de loi portant diverses dispositions d'adaptation du droit des outre-mer",
+  "summary": "Politique du logement, urbanisme, agriculture, politique forestière, prévention des risques naturels... La proposition de loi procède à des adaptations de normes nationales aux caractéristiques et contraintes des territoires ultramarins dans plusieurs domaines.",
+  "published_at": "2026-06-17T22:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "d492566bacb2b3ef",
+  "url": "http://www.conseil-etat.fr/publications-colloques/discours-et-contributions/20-ans-du-code-du-sport-discours-de-marc-guillaume-a-l-occasion-du-colloque-organise-par-le-comite-national-olympique-et-sportif-francais-cnosf",
+  "title": "20 ans du code du sport : discours de Marc Guillaume à l'occasion du colloque organisé par le Comité national olympique et sportif français (CNOSF)",
+  "summary": null,
+  "published_at": "2026-06-17T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-discours"
+  ]
+ },
+ {
+  "id": "8e94d9768fb8c3b1",
+  "url": "https://www.vie-publique.fr/loi/303041-travail-le-1er-mai-boulangeries-fleuristes-projet-de-loi-du-gouvernement?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Projet de loi de sécurisation du travail le 1er mai des salariés volontaires des boulangers pâtissiers artisanaux et des artisans fleuristes grâce au dialogue social de branche",
+  "summary": "Le projet de loi, présenté par le gouvernement, vise à autoriser les artisans boulangers-pâtissiers et artisans fleuristes à faire travailler leurs salariés le 1er mai. Ces derniers devront être volontaires et payés double. Des accords de branche devront être conclus.",
+  "published_at": "2026-06-16T22:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "fonction-publique",
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "3e52eb1950ad7b89",
+  "url": "http://www.conseil-etat.fr/decisions-de-justice/jurisprudence/analyses-de-jurisprudence/fiches-mensuelles-d-analyse-de-jurisprudence/analyses-du-tribunal-des-conflits-de-mai-2026",
+  "title": "Analyses du Tribunal des conflits de mai 2026",
+  "summary": null,
+  "published_at": "2026-06-16T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-jurisprudence"
+  ]
+ },
+ {
+  "id": "1ddeca906f550ffb",
+  "url": "http://www.conseil-etat.fr/decisions-de-justice/jurisprudence/analyses-de-jurisprudence/fiches-mensuelles-d-analyse-de-jurisprudence/analyses-du-conseil-d-etat-du-16-au-31-mai-2026",
+  "title": "Analyses du Conseil d’État du 16 au 31 mai 2026",
+  "summary": null,
+  "published_at": "2026-06-15T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-jurisprudence"
+  ]
+ },
+ {
+  "id": "dd15794b42a8103d",
+  "url": "https://www.vie-publique.fr/loi/296460-protection-parents-enfants-atteints-maladies-graves-loi-du-12-juin-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Loi du 12 juin 2026 visant à améliorer la protection et l'accompagnement des parents d'enfants atteints d'un cancer, d'une maladie grave ou d'un handicap",
+  "summary": "La loi améliore le soutien aux parents d'enfants gravement malades ou handicapés dans plusieurs domaines. Entre 1,5 et 4 millions d’enfants en France vivent avec une maladie chronique, dont environ 2 500 nouveaux cas de cancers pédiatriques chaque année, et quelque 560 000 enfants en situation de handicap.",
+  "published_at": "2026-06-12T22:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "6e4a19b67ae8cae4",
+  "url": "https://www.vie-publique.fr/loi/293225-chlordecone-antilles-responsabilite-de-letat-loi-du-12-juin-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Loi du 12 juin 2026 visant à reconnaître la responsabilité de l'État et à indemniser les victimes du chlordécone",
+  "summary": "La loi reconnaît la part de responsabilité de l'État dans les préjudices causés par l'utilisation d'un pesticide agricole, le chlordécone, en Guadeloupe et en Martinique. Elle fixe aussi des objectifs de dépollution des terres et des eaux contaminées ainsi que d'indemnisation des victimes et des territoires.",
+  "published_at": "2026-06-12T22:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "fd66804e1e4ad65d",
+  "url": "https://www.vie-publique.fr/loi/302566-accord-assurance-chomage-rupture-conventionnelle-loi-du-11-juin-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Loi du 11 juin 2026 portant transposition de l'avenant n°3 du 25 février 2026 au protocole d'accord du 10 novembre 2023 relatif à l'assurance chômage",
+  "summary": "La loi transpose l'avenant conclu entre les organisations syndicales de patrons et de salariés dans le cadre de la négociation sur l'assurance chômage. Elle réduit la durée d'indemnisation des demandeurs d'emploi dont le contrat de travail a pris fin à la suite d'une rupture conventionnelle individuelle.",
+  "published_at": "2026-06-11T22:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions",
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "b040c91eefd09417",
+  "url": "https://www.vie-publique.fr/loi/303243-pacte-migration-et-asile-etranger-projet-de-loi-habilitation-ordonnances?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Projet de loi portant habilitation à prendre par ordonnances les adaptations rendues nécessaires par l'entrée en application des règlements (UE) n° s 2024/1347, 2024/1348, 2024/1349, 2024/1351, 2024/1356, 2024/1358, et les dispositions nécessaires à la t",
+  "summary": "L'objet du projet de loi est d'autoriser le gouvernement à prendre, par ordonnances, les mesures nécessaires à la mise en œuvre du pacte européen sur la migration et l'asile, qui se compose d'une directive et de 9 règlements. Ces textes européens entrent, pour la plupart, en application le 12 juin 2026.",
+  "published_at": "2026-06-11T22:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "729859cff38f3987",
+  "url": "https://www.vie-publique.fr/loi/303563-contrat-dedition-droit-dauteur-proposition-de-loi-darcos-robert?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Proposition de loi relative au contrat d'édition, visant à favoriser les meilleures pratiques entre les acteurs des filières du livre et de l'œuvre musicale et portant simplification de l'exception au droit d'auteur pour les personnes en situation de han",
+  "summary": "Généralisation du minimum garanti pour les écrivains, rémunération progressive en fonction des ventes...La proposition de loi transcrit les principales dispositions de l'accord interprofessionnel du 20 décembre 2022 entre éditeurs et auteurs. Elle renforce également l’accès aux œuvres pour tous et modifie le contrat d'édition d'une œuvre musicale.",
+  "published_at": "2026-06-11T22:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "333d801c983af271",
+  "url": "https://www.vie-publique.fr/loi/301119-proposition-de-loi-nationalisation-arcelormittal?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Proposition de loi visant à la nationalisation d'ArcelorMittal France afin de préserver la souveraineté industrielle de la France",
+  "summary": "La proposition de loi prévoit de nationaliser la société ArcelorMittal France. Cette nationalisation est réclamée par les salariés du groupe sidérurgique, qui compte une quarantaine de sites, dont les sites majeurs de Dunkerque (Nord) et Fos-sur-Mer (Bouches-du-Rhône).",
+  "published_at": "2026-06-11T22:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "f92ddb17f2159b3b",
+  "url": "https://www.fonction-publique.gouv.fr/toutes-les-publications/guide-methodologique-relatif-la-mise-en-place-des-dispositifs-de-logements-temporaires-edition-2023",
+  "title": "Guide méthodologique relatif à la mise en place des dispositifs de logements temporaires (édition 2023)",
+  "summary": "Guide méthodologique relatif à la mise en place des dispositifs de logements temporaires (édition 2023) matthis.simon@… jeu 11/06/2026 - 14:21 Le bureau de l’action sociale de la DGAFP accompagne les préfectures de région dans la mise en place de dispositifs de logements temporaires pour les agents de l’État. Ce guide accompagne les différents acteurs impliqués dans ces projets et leur apporter une meilleure compréhension des possibilités existantes et des démarches à mener. L’objectif est de …",
+  "published_at": "2026-06-11T12:21:49+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "dgafp",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "fonction-publique"
+  ],
+  "feed_ids": [
+   "dgafp-publications"
+  ]
+ },
+ {
+  "id": "8a568c4d4d62022d",
+  "url": "http://www.conseil-etat.fr/avis-consultatifs/derniers-avis-rendus/au-gouvernement/avis-sur-un-projet-de-loi-visant-la-relance-et-la-decentralisation-du-logement",
+  "title": "Avis sur un projet de loi visant la relance et la décentralisation du logement",
+  "summary": null,
+  "published_at": "2026-06-11T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions",
+   "territoires"
+  ],
+  "feed_ids": [
+   "conseil-etat-avis"
+  ]
+ },
+ {
+  "id": "9eafc9b3ab8ecc59",
+  "url": "https://www.vie-publique.fr/loi/303533-dons-dorganes-neutralite-financiere-frais-proposition-de-loi-mouiller?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Proposition de loi visant à garantir la neutralité financière du don d'organes et d'autres éléments et produits du corps humain par les vivants",
+  "summary": "Cette proposition de loi contient plusieurs mesures pour garantir une meilleure prise en charge financière pour les donneurs vivants d'organes, de moelle osseuse, de gamètes ou d'embryons. Elle institue par ailleurs un statut spécifique du donneur vivant et des autorisations d'absence pour tous les donneurs salariés.",
+  "published_at": "2026-06-10T22:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "2d04c16a34bcae00",
+  "url": "https://www.vie-publique.fr/loi/303615-aspa-retraites-pauvres-forfait-logement-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Proposition de loi visant à renforcer la solidarité envers les retraités pauvres",
+  "summary": "L'objet de la proposition de loi est d'améliorer le taux de recours à l'allocation de solidarité aux personnes âgées (ASPA), destinée aux retraités les plus modestes. Elle crée un forfait logement, qui remplacera le mécanisme de récupération sur succession des sommes servies au titre de l'ASPA.",
+  "published_at": "2026-06-10T22:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions",
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "295da28bec2da304",
+  "url": "https://www.vie-publique.fr/loi/303595-adaption-outre-mer-du-satut-de-lelu-local-ordonnance-du-10-juin-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Ordonnance du 10 juin 2026 portant extension et adaptation aux collectivités relevant de l'article 74 de la Constitution et à la Nouvelle-Calédonie des dispositions de la loi du 22 décembre 2025 portant création d'un statut de l'élu local",
+  "summary": "L'ordonnance étend les mesures améliorant les conditions d’exercice des mandats locaux et favorisant l’engagement local aux collectivités d'outre-mer (COM) et à la Nouvelle-Calédonie, dans le respect de leurs compétences.",
+  "published_at": "2026-06-10T22:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "150b723a8c83bedd",
+  "url": "https://www.vie-publique.fr/loi/301921-outre-mer-exploitation-des-hydrocarbures-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Proposition de loi visant à lever, dans les territoires d'outre-mer, l'interdiction de recherche, d'exploration et d'exploitation des hydrocarbures",
+  "summary": "La proposition de loi prévoit d'abroger les interdictions de recherche, d'exploration et d'exploitation des hydrocarbures dans les territoires d'outre-mer uniquement, à l'exception de Wallis-et-Futuna et des Terres australes et antarctiques françaises.",
+  "published_at": "2026-06-10T22:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "8910aab77bcccbae",
+  "url": "https://www.vie-publique.fr/loi/299363-contrat-de-professionnalisation-experimental-loi-du-4-juin-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Loi du 4 juin 2026 portant pérennisation du contrat de professionnalisation expérimental",
+  "summary": "La loi rétablit et pérennise le contrat de professionnalisation expérimental, mis en place à titre temporaire de 2018 à 2024. Ce contrat de travail permet aux personnes les plus éloignées de l'emploi d'être embauchées afin d'acquérir des compétences spécifiques, plutôt qu'une qualification professionnelle intégrale.",
+  "published_at": "2026-06-04T22:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "8315cd88a7c5273e",
+  "url": "https://www.vie-publique.fr/loi/302757-communes-petite-enfance-compensation-financiere-loi-du-4-juin-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Loi du 4 juin 2026 visant à étendre à toutes les communes la compensation financière prévue pour les communes de plus de 3 500 habitants pour l'exercice de l'ensemble des compétences du service public de la petite enfance",
+  "summary": "La loi étend la compensation financière pour l'exercice du service public de la petite enfance aux communes de moins de 3 500 habitants et aux établissements publics de coopération intercommunale (EPCI) ou syndicats mixtes qui se sont vu transférer ces compétences.",
+  "published_at": "2026-06-04T22:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "fafa14aa77a400fb",
+  "url": "https://www.vie-publique.fr/loi/303453-cadmium-limiter-les-risques-dans-lalimentation-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Proposition de loi visant à réduire les risques sanitaires liés aux contaminations au cadmium dans l'alimentation",
+  "summary": "La proposition de loi vise à limiter l'exposition de la population au cadmium. Elle prévoit une trajectoire rapide de réduction des taux autorisés de cadmium dans les engrais phosphatés. Ces fertilisants sont source d’accumulation de ce métal lourd dans les sols agricoles, qui contaminent ensuite les aliments (céréales, pain, riz...).",
+  "published_at": "2026-06-03T22:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "8d8868376a58ef24",
+  "url": "https://www.vie-publique.fr/loi/303461-adapation-du-cgct-la-polynesie-ordonnance-du-3-juin-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Ordonnance du 3 juin 2026 portant adaptation et modernisation des dispositions du code général des collectivités territoriales applicables en Polynésie française",
+  "summary": "L'ordonnance vient répondre à la volonté manifestée par de nombreux élus polynésiens de clarifier, d’adapter et de compléter les dispositions du code général des collectivités territoriales applicables localement. Elle facilitera le fonctionnement quotidien des communes et intercommunalités polynésiennes.",
+  "published_at": "2026-06-03T22:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions",
+   "territoires"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "4abfa5158bcfe1b1",
+  "url": "https://www.vie-publique.fr/loi/303475-fin-vaisselle-plastique-cantine-scolaire-et-creche-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Proposition de loi visant à garantir l'interdiction de la vaisselle en plastique dans la restauration collective accueillant du jeune public et liée à la petite enfance",
+  "summary": "Cette proposition de loi complète les règles actuelles sur l'interdiction de la vaisselle en plastique dans les cantines scolaires et autres services accueillant des enfants ou des nourrissons. Elle interdit explicitement les assiettes, gobelets, récipients et couverts en plastique dans ces lieux.",
+  "published_at": "2026-06-03T22:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "59ad0e684ed30c96",
+  "url": "https://www.vie-publique.fr/loi/301655-moyens-daction-de-lagrasc-et-expert-judiciaire-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire",
+  "summary": "Destruction ou revente anticipée des biens saisis (dont les véhicules et les crypto-actifs), renforcement des mécanismes de confiscation des avoirs criminels, meilleure restitution des sommes saisies aux victimes d'escroquerie... La proposition de loi entend simplifier et renforcer les saisies et confiscations pénales.",
+  "published_at": "2026-06-02T22:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "31d659be82a4e84d",
+  "url": "https://www.vie-publique.fr/loi/299713-reguler-lenseignement-superieur-prive-derives-projet-de-loi-baptiste?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Projet de loi relatif à la régulation de l'enseignement supérieur privé",
+  "summary": "Face à l'essor rapide du secteur privé de l'enseignement supérieur, le projet de loi prévoit de l'encadrer pour garantir la qualité des formations et mieux protéger les étudiants et les apprentis. Cet essor s'est en effet accompagné de dérives de la part de certains établissements. Des mesures sur l’enseignement supérieur public complètent le texte",
+  "published_at": "2026-06-02T22:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "bb97ba38fb6f1bf7",
+  "url": "https://www.vie-publique.fr/loi/303438-protection-des-enfants-violences-lecole-proposition-de-loi-betharram?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Proposition de loi visant à protéger les enfants et à lutter contre les violences en milieu scolaire",
+  "summary": "La proposition de loi renforce la lutte contre les violences commises sur les enfants en milieu scolaire et périscolaire : contrôle des établissements publics et privés et des personnels en contact avec les enfants, obligations de dénonciation... Le texte crée également une journée nationale d'hommage aux enfants victimes, le 19 novembre.",
+  "published_at": "2026-06-01T22:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ }
+]

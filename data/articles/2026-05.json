@@ -1,0 +1,379 @@
+[
+ {
+  "id": "7eec052e7da5e7c2",
+  "url": "https://www.vie-publique.fr/loi/303239-nouvelle-caledonie-natifs-elections-provinciales-loi-28-mai-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Loi organique du 28 mai 2026 portant régularisation des natifs dans le corps électoral pour les élections au congrès et aux assemblées de province de la Nouvelle-Calédonie",
+  "summary": "La loi organique prévoit d'élargir le corps électoral provincial aux personnes nées en Nouvelle-Calédonie, en vue des prochaines élections provinciales, qui se tiennent le 28 juin 2026. Ces natifs représentent quelque 10 500 électeurs.",
+  "published_at": "2026-05-28T22:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "79eb58a3562f3d34",
+  "url": "http://www.conseil-etat.fr/decisions-de-justice/jurisprudence/analyses-de-jurisprudence/fiches-mensuelles-d-analyse-de-jurisprudence/analyses-du-conseil-d-etat-du-1er-au-15-mai-2026",
+  "title": "Analyses du Conseil d’État du 1er au 15 mai 2026",
+  "summary": null,
+  "published_at": "2026-05-27T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-jurisprudence"
+  ]
+ },
+ {
+  "id": "6effd533baf5481d",
+  "url": "http://www.conseil-etat.fr/avis-consultatifs/derniers-avis-rendus/au-gouvernement/avis-sur-un-projet-de-loi-visant-a-renforcer-l-etat-local-articuler-son-action-avec-les-collectivites-territoriales-et-securiser-les-decideurs-pub",
+  "title": "Avis sur un projet de loi visant à renforcer l’Etat local, articuler son action avec les collectivités territoriales et sécuriser les décideurs pub...",
+  "summary": null,
+  "published_at": "2026-05-22T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions",
+   "territoires"
+  ],
+  "feed_ids": [
+   "conseil-etat-avis"
+  ]
+ },
+ {
+  "id": "4de316d80d2c722d",
+  "url": "http://www.conseil-etat.fr/publications-colloques/discours-et-contributions/discours-d-installation-de-marc-guillaume-vice-president-du-conseil-d-etat",
+  "title": "Discours d'installation de Marc Guillaume, vice-président du Conseil d’Etat",
+  "summary": null,
+  "published_at": "2026-05-21T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-discours"
+  ]
+ },
+ {
+  "id": "a20aae9239c80809",
+  "url": "http://www.conseil-etat.fr/publications-colloques/rapports-d-activite/rapport-public-2025-des-juridictions-administratives",
+  "title": "Rapport public 2025 des juridictions administratives",
+  "summary": null,
+  "published_at": "2026-05-19T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-rapports"
+  ]
+ },
+ {
+  "id": "9efa49492ccbf202",
+  "url": "http://www.conseil-etat.fr/avis-consultatifs/derniers-avis-rendus/au-gouvernement/avis-sur-un-projet-de-loi-relatif-a-la-protection-des-enfants2",
+  "title": "Avis sur un projet de loi relatif à la protection des enfants",
+  "summary": null,
+  "published_at": "2026-05-18T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-avis"
+  ]
+ },
+ {
+  "id": "b5a7e48363224ac6",
+  "url": "http://www.conseil-etat.fr/decisions-de-justice/jurisprudence/analyses-de-jurisprudence/fiches-mensuelles-d-analyse-de-jurisprudence/analyses-du-tribunal-des-conflits-d-avril-2026",
+  "title": "Analyses du Tribunal des conflits d'avril 2026",
+  "summary": null,
+  "published_at": "2026-05-08T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-jurisprudence"
+  ]
+ },
+ {
+  "id": "7d3d2f2c74257cf8",
+  "url": "http://www.conseil-etat.fr/avis-consultatifs/derniers-avis-rendus/au-gouvernement/avis-relatif-a-la-preparation-de-l-entree-en-vigueur-du-pacte-europeen-sur-la-migration-et-l-asile",
+  "title": "Avis relatif à la préparation de l’entrée en vigueur du Pacte européen sur la migration et l’asile",
+  "summary": null,
+  "published_at": "2026-05-07T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-avis"
+  ]
+ },
+ {
+  "id": "53f6d9c9a664f94f",
+  "url": "http://www.conseil-etat.fr/decisions-de-justice/jurisprudence/analyses-de-jurisprudence/fiches-mensuelles-d-analyse-de-jurisprudence/analyses-du-conseil-d-etat-du-16-au-30-avril-2026",
+  "title": "Analyses du Conseil d'État du 16 au 30 avril 2026",
+  "summary": null,
+  "published_at": "2026-05-07T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-jurisprudence"
+  ]
+ },
+ {
+  "id": "d655bbaf3f1feb07",
+  "url": "http://www.conseil-etat.fr/publications-colloques/rapports-d-activite/bilan-d-activite-2025/comment-inscrire-l-action-publique-dans-le-temps-long",
+  "title": "Comment inscrire l'action publique dans le temps long ?",
+  "summary": null,
+  "published_at": "2026-05-06T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-rapports"
+  ]
+ },
+ {
+  "id": "b74c459bfd1ae31d",
+  "url": "http://www.conseil-etat.fr/avis-consultatifs/derniers-avis-rendus/au-gouvernement/avis-portant-sur-le-financement-des-missions-de-certification-et-de-surveillance-en-matiere-de-surete-et-de-securite-exercees-par-la-direction-de-l",
+  "title": "Avis portant sur le financement des missions de certification et de surveillance en matière de sûreté et de sécurité exercées par la direction de l...",
+  "summary": null,
+  "published_at": "2026-05-06T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-avis"
+  ]
+ },
+ {
+  "id": "51043811469d01d8",
+  "url": "http://www.conseil-etat.fr/publications-colloques/rapports-d-activite/bilan-d-activite-2025/entretien-le-droit-est-la-pour-organiser-la-vie-en-societe.-a-defaut-c-est-le-regne-de-l-oppression.",
+  "title": "ENTRETIEN | « Le droit est là pour organiser la vie en société. À défaut, c’est le règne de l’oppression. »",
+  "summary": null,
+  "published_at": "2026-05-06T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-rapports"
+  ]
+ },
+ {
+  "id": "07545e0aae281baa",
+  "url": "http://www.conseil-etat.fr/publications-colloques/rapports-d-activite/bilan-d-activite-2025/1875-2025-le-juge-administratif-hier-et-aujourd-hui-rencontre-avec-christophe-chantepy",
+  "title": "[1875-2025] Le juge administratif hier et aujourd’hui : rencontre avec Christophe Chantepy",
+  "summary": null,
+  "published_at": "2026-05-06T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-rapports"
+  ]
+ },
+ {
+  "id": "ceaf46261cc4fb37",
+  "url": "http://www.conseil-etat.fr/publications-colloques/rapports-d-activite/bilan-d-activite-2025/securite-un-imperatif-a-concilier-avec-les-libertes",
+  "title": "Sécurité : un impératif à concilier avec les libertés",
+  "summary": null,
+  "published_at": "2026-05-05T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-rapports"
+  ]
+ },
+ {
+  "id": "acbaeb58760ad8d6",
+  "url": "http://www.conseil-etat.fr/publications-colloques/rapports-d-activite/bilan-d-activite-2025/education-la-question-de-la-transmission-des-savoirs",
+  "title": "Éducation, la question de la transmission des savoirs",
+  "summary": null,
+  "published_at": "2026-05-05T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-rapports"
+  ]
+ },
+ {
+  "id": "a3b39d8f27e1d22e",
+  "url": "http://www.conseil-etat.fr/publications-colloques/rapports-d-activite/bilan-d-activite-2025/fiscalite-l-egalite-de-tous-face-a-l-impot",
+  "title": "Fiscalité : l'égalité de tous face à l'impôt",
+  "summary": null,
+  "published_at": "2026-05-05T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques",
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-rapports"
+  ]
+ },
+ {
+  "id": "6d08d31b3e71179f",
+  "url": "http://www.conseil-etat.fr/publications-colloques/rapports-d-activite/bilan-d-activite-2025/travail-des-enjeux-de-sante-de-securite-et-d-egalite",
+  "title": "Travail : des enjeux de santé, de sécurité et d'égalité",
+  "summary": null,
+  "published_at": "2026-05-05T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-rapports"
+  ]
+ },
+ {
+  "id": "5ba4463c29c5764a",
+  "url": "http://www.conseil-etat.fr/publications-colloques/rapports-d-activite/bilan-d-activite-2025/environnement-des-equilibres-a-garantir",
+  "title": "Environnement , des équilibres à garantir",
+  "summary": null,
+  "published_at": "2026-05-05T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-rapports"
+  ]
+ },
+ {
+  "id": "3e1224122525a15b",
+  "url": "http://www.conseil-etat.fr/publications-colloques/rapports-d-activite/bilan-d-activite-2025/vie-democratique-un-cadre-essentiel-a-respecter",
+  "title": "Vie démocratique, un cadre essentiel à respecter",
+  "summary": null,
+  "published_at": "2026-05-05T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-rapports"
+  ]
+ },
+ {
+  "id": "306f7958352308ea",
+  "url": "http://www.conseil-etat.fr/publications-colloques/rapports-d-activite/bilan-d-activite-2025/des-libertes-fondamentales-a-proteger-et-a-concilier",
+  "title": "Des libertés fondamentales à protéger et à concilier",
+  "summary": null,
+  "published_at": "2026-05-05T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-rapports"
+  ]
+ },
+ {
+  "id": "20ea2e0dad26eaa3",
+  "url": "http://www.conseil-etat.fr/publications-colloques/rapports-d-activite/bilan-d-activite-2025/droit-des-etrangers-l-application-de-la-loi-et-des-accords-internationaux",
+  "title": "Droit des étrangers : l'application de la loi et des accords internationaux",
+  "summary": null,
+  "published_at": "2026-05-05T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-rapports"
+  ]
+ },
+ {
+  "id": "176dd7a6f63abc50",
+  "url": "http://www.conseil-etat.fr/publications-colloques/rapports-d-activite/bilan-d-activite-2025/sante-publique-de-la-prevention-aux-soins",
+  "title": "Santé publique : de la prévention aux soins",
+  "summary": null,
+  "published_at": "2026-05-05T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "institutions",
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "conseil-etat-rapports"
+  ]
+ }
+]

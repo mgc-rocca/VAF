@@ -1,0 +1,89 @@
+[
+ {
+  "id": "41fded7b547d443c",
+  "url": "http://www.conseil-etat.fr/publications-colloques/discours-et-contributions/jean-paul-costa-1941-2023-discours-de-didier-roland-tabuteau-a-l-occasion-du-colloque-du-comite-d-histoire-du-conseil-d-etat-et-de-la-juridicti",
+  "title": "Jean-Paul Costa (1941-2023) : discours de Didier-Roland Tabuteau à l'occasion du colloque du comité d’histoire du Conseil d’Etat et de la juridicti...",
+  "summary": null,
+  "published_at": "2025-10-24T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-discours"
+  ]
+ },
+ {
+  "id": "327910f5a12741b4",
+  "url": "http://www.conseil-etat.fr/publications-colloques/discours-et-contributions/la-securite-sociale-et-le-juge-discours-de-didier-roland-tabuteau-a-l-occasion-des-80-ans-de-la-securite-sociale",
+  "title": "« La sécurité sociale et le juge » : discours de Didier-Roland Tabuteau à l'occasion des 80 ans de la Sécurité sociale",
+  "summary": null,
+  "published_at": "2025-10-24T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "institutions",
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "conseil-etat-discours"
+  ]
+ },
+ {
+  "id": "ee76a227a5248861",
+  "url": "http://www.conseil-etat.fr/publications-colloques/discours-et-contributions/la-mer-et-les-politiques-publiques-discours-de-didier-roland-tabuteau-a-l-occasion-de-la-conference-inaugurale-de-l-etude-annuelle",
+  "title": "La mer et les politiques publiques : discours de Didier-Roland Tabuteau à l'occasion de la conférence inaugurale de l'étude annuelle",
+  "summary": null,
+  "published_at": "2025-10-21T09:52:03+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-discours"
+  ]
+ },
+ {
+  "id": "2e03c61e6b452231",
+  "url": "http://www.conseil-etat.fr/publications-colloques/etudes/les-ateliers-de-la-simplification-du-conseil-d-etat/atelier-de-simplification-contentieux-environnemental-autorisations-des-projets-strategiques",
+  "title": "[Atelier de simplification] Contentieux environnemental : autorisations des projets stratégiques",
+  "summary": null,
+  "published_at": "2025-10-16T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-etudes"
+  ]
+ },
+ {
+  "id": "8ab6e9b325638134",
+  "url": "https://www.fonction-publique.gouv.fr/toutes-les-publications/rapport-annuel-sur-letat-de-la-fonction-publique-edition-2025",
+  "title": "Rapport annuel sur l’état de la fonction publique – édition 2025",
+  "summary": "Rapport annuel sur l’état de la fonction publique – édition 2025 olivier.migeon… mar 14/10/2025 - 09:26 Le rapport annuel sur l'état de la fonction publique vise à diffuser le plus largement possible les données et analyses relatives aux ressources humaines des trois versants de la fonction publique. Il nourrit le dialogue social et contribue au débat public. Chaque année, les vues dressent un bilan de l'évolution de l’emploi public, des flux de personnels, des rémunérations, de la formation …",
+  "published_at": "2025-10-14T07:26:05+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "dgafp",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "fonction-publique"
+  ],
+  "feed_ids": [
+   "dgafp-rapport-annuel"
+  ]
+ }
+]

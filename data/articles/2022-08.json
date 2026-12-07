@@ -1,0 +1,20 @@
+[
+ {
+  "id": "6e96b9db023800f1",
+  "url": "http://www.conseil-etat.fr/publications-colloques/etudes/etudes-a-la-demande-du-gouvernement/intelligence-artificielle-et-action-publique-construire-la-confiance-servir-la-performance",
+  "title": "Intelligence artificielle et action publique : construire la confiance, servir la performance",
+  "summary": null,
+  "published_at": "2022-08-31T00:00:00+00:00",
+  "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "conseil-etat",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-etudes"
+  ]
+ }
+]
