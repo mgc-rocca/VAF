@@ -114,3 +114,23 @@ def test_render_builds_site(tmp_path):
     assert 'data-source="test"' in archive
     assert "HTTP 403" in (out / "sources.html").read_text(encoding="utf-8")
     assert (out / "vaf.opml").exists() and (out / "data" / "articles.json").exists()
+
+
+def test_url_pattern_keeps_only_matching_entries():
+    feed = cfg.Feed(id="t", title="T", url="https://exemple.gouv.fr/rss", source_id="t", source_name="T",
+                    themes=("general",), kind="rapport", url_pattern=r"/a$")
+    rss = (b'<?xml version="1.0"?><rss version="2.0"><channel><title>T</title>'
+           b'<item><title>Gard\xc3\xa9</title><link>https://exemple.gouv.fr/a</link></item>'
+           b'<item><title>Ecart\xc3\xa9</title><link>https://exemple.gouv.fr/b</link></item>'
+           b'</channel></rss>')
+    _, articles, _ = parse_feed(rss, feed, CONF.themes, NOW)
+    assert [a.url for a in articles] == ["https://exemple.gouv.fr/a"]
+
+
+def test_senat_keeps_only_information_reports():
+    feed = next(f for f in CONF.feeds() if f.id == "senat-rapports")
+    keep = __import__("re").compile(feed.url_pattern)
+    assert keep.search("http://www.senat.fr/notice-rapport/2026/r26-149-notice.html")
+    assert keep.search("https://www.senat.fr/rap/r25-851/r25-851.html")
+    assert not keep.search("http://www.senat.fr/rap/l26-219/l26-219.html")
+    assert not keep.search("http://www.senat.fr/rap/a26-158-6/a26-158-6.html")

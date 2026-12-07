@@ -9,6 +9,8 @@
 #            | jurisprudence | concours | communique
 #   enabled  false pour garder le flux dans la liste sans le collecter
 #   note     remarque libre (pourquoi il est désactivé, etc.)
+#   url_pattern  facultatif : expression régulière, seules les entrées dont l'adresse
+#            correspond sont gardées
 #
 # Priorités reprises de la note de cadrage (partie 5), à confirmer.
 # Vérification des flux : `python -m vaf.check_feeds` (aussi lancé sur chaque PR).
@@ -153,40 +155,55 @@ sources:
     priority: moyenne
     feeds:
       - id: senat-rapports
-        title: Sénat · Derniers rapports
+        title: Sénat · Rapports d'information et de commissions d'enquête
         url: https://www.senat.fr/rss/rapports.rss
         themes: [general]
         kind: rapport
+        # Ne garde que les rapports de la série « r » (information, commissions d'enquête),
+        # pas les rapports législatifs (l…) ni les avis budgétaires (a…).
+        url_pattern: 'senat\.fr/(rap|notice-rapport/\d{4})/r\d{2}-'
       - id: senat-fonction-publique
         title: Sénat · Fonction publique
         url: https://www.senat.fr/themes/rss/therss19.rss
         themes: [fonction-publique]
         kind: actualite
+        enabled: false
+        note: Flux thématique désactivé le 7/12/2026 (trop de textes de loi et d'avis budgétaires pour un oral).
       - id: senat-budget
         title: Sénat · Budget
         url: https://www.senat.fr/themes/rss/therss10.rss
         themes: [finances-publiques]
         kind: actualite
+        enabled: false
+        note: Flux thématique désactivé le 7/12/2026 (trop de textes de loi et d'avis budgétaires pour un oral).
       - id: senat-economie-finances
         title: Sénat · Économie et finances, fiscalité
         url: https://www.senat.fr/themes/rss/therss17.rss
         themes: [finances-publiques]
         kind: actualite
+        enabled: false
+        note: Flux thématique désactivé le 7/12/2026 (trop de textes de loi et d'avis budgétaires pour un oral).
       - id: senat-collectivites
         title: Sénat · Collectivités territoriales
         url: https://www.senat.fr/themes/rss/therss1.rss
         themes: [territoires]
         kind: actualite
+        enabled: false
+        note: Flux thématique désactivé le 7/12/2026 (trop de textes de loi et d'avis budgétaires pour un oral).
       - id: senat-pouvoirs-publics
         title: Sénat · Pouvoirs publics et Constitution
         url: https://www.senat.fr/themes/rss/therss9.rss
         themes: [institutions]
         kind: actualite
+        enabled: false
+        note: Flux thématique désactivé le 7/12/2026 (trop de textes de loi et d'avis budgétaires pour un oral).
       - id: senat-securite-sociale
         title: Sénat · Sécurité sociale
         url: https://www.senat.fr/themes/rss/therss25.rss
         themes: [politiques-sociales, finances-publiques]
         kind: actualite
+        enabled: false
+        note: Flux thématique désactivé le 7/12/2026 (trop de textes de loi et d'avis budgétaires pour un oral).
 
   - id: economie-gouv
     name: Ministères économiques et financiers
