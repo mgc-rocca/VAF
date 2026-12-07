@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -41,6 +42,8 @@ class Feed:
     kind: str
     enabled: bool = True
     note: str | None = None
+    # Expression régulière : seules les entrées dont l'adresse correspond sont gardées.
+    url_pattern: str | None = None
 
 
 @dataclass(frozen=True)
@@ -101,6 +104,12 @@ def load(config_dir: Path = CONFIG_DIR) -> Config:
             kind = f.get("kind", "actualite")
             if kind not in KINDS:
                 raise ValueError(f"Flux {f['id']} : nature inconnue « {kind} »")
+            url_pattern = f.get("url_pattern")
+            if url_pattern:
+                try:
+                    re.compile(url_pattern)
+                except re.error as exc:
+                    raise ValueError(f"Flux {f['id']} : url_pattern invalide ({exc})") from exc
             feeds.append(
                 Feed(
                     id=f["id"],
@@ -112,6 +121,7 @@ def load(config_dir: Path = CONFIG_DIR) -> Config:
                     kind=kind,
                     enabled=f.get("enabled", True),
                     note=f.get("note"),
+                    url_pattern=url_pattern,
                 )
             )
         sources.append(

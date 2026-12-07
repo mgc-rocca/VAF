@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import calendar
+import re
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
 
@@ -53,10 +54,13 @@ def parse_feed(content: bytes, feed: Feed, themes: tuple[Theme, ...], collected_
 
     articles = []
     now = datetime.now(timezone.utc)
+    keep = re.compile(feed.url_pattern) if feed.url_pattern else None
     for entry in parsed.entries:
         url = entry.get("link") or entry.get("id")
         title = clean_text(entry.get("title"))
         if not url or not url.startswith(("http://", "https://")) or not title:
+            continue
+        if keep and not keep.search(url):
             continue
         summary = clean_text(entry.get("summary") or entry.get("description"), SUMMARY_MAX_CHARS)
         if summary and summary.rstrip(" …") == title:
