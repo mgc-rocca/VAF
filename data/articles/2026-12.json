@@ -1,5 +1,56 @@
 [
  {
+  "id": "0e257b2e00d829cf",
+  "url": "https://www.iris-france.org/la-georgie-et-son-avenir/",
+  "title": "La Géorgie et son avenir",
+  "summary": "La Géorgie occupe aujourd’hui une position singulière dans le paysage géopolitique du Caucase du Sud. Candidate officielle à l’adhésion à l’Union européenne (UE) depuis décembre 2023, elle fait l’objet, depuis juin 2024, d’un gel de son processus d’intégration décidé par Bruxelles en réponse à l’adoption d’une loi sur les « agents étrangers » directement inspirée de la législation russe. Ce paradoxe — un pays dont la Constitution inscrit l’aspiration européenne, gouverné par un parti qui en …",
+  "published_at": "2026-12-07T17:22:43+00:00",
+  "collected_at": "2026-12-08T00:30:23+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
+  "id": "e966ca76e7b3204f",
+  "url": "https://www.iris-france.org/vers-une-reconfiguration-du-moyen-orient/",
+  "title": "Vers une reconfiguration du Moyen-Orient ?",
+  "summary": "Guerre israélo-états-unienne contre l’Iran, Gaza, Liban ou encore monarchies du Golfe ciblées à la fois par les houthis et par les représailles iraniennes : le Moyen-Orient connait, depuis plusieurs mois, une conflictualité renouvelée, dont les conséquences dépassent désormais largement l’échelle régionale. Qu’il s’agisse des retombées économiques et commerciales du blocage des détroits d’Ormuz et de Bab El-Mandeb ou des nouvelles dynamiques sécuritaires à l’oeuvre, cette séquence témoigne …",
+  "published_at": "2026-12-07T15:10:44+00:00",
+  "collected_at": "2026-12-08T00:30:23+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
+  "id": "f01d7fa16e5b7efe",
+  "url": "https://www.institutmontaigne.org/publications/presidentielle-2027-le-compromis-regagne-du-terrain",
+  "title": "Présidentielle 2027 : le compromis regagne du terrain",
+  "summary": null,
+  "published_at": "2026-12-07T14:13:04+00:00",
+  "collected_at": "2026-12-08T00:30:23+00:00",
+  "source_id": "institut-montaigne",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-montaigne"
+  ]
+ },
+ {
   "id": "f91e05aa03444d55",
   "url": "https://institutdelors.eu/evenements/mettre-lepargne-europeenne-au-service-de-la-croissance/",
   "title": "Conférence Crédit Agricole x Institut Jacques Delors | Mettre l’épargne européenne au service de la croissance",
@@ -1680,6 +1731,23 @@
   ]
  },
  {
+  "id": "d7eb5fe9f599354d",
+  "url": "https://www.vie-publique.fr/en-bref/305638-reunion-de-lotan-du-2-decembre-2026-soutien-reaffirme-lukraine?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Réunion de l'OTAN du 2 décembre 2026 : un soutien réaffirmé à l'Ukraine",
+  "summary": "Le 2 décembre 2026, les pays membres de l'Organisation du traité de l'Atlantique Nord (OTAN) se sont retrouvés à Bruxelles pour évoquer les questions de sécurité euro-atlantique et de soutien à l'Ukraine.",
+  "published_at": "2026-12-06T23:00:00+00:00",
+  "collected_at": "2026-12-08T00:30:23+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
   "id": "c60ebb03db03a803",
   "url": "https://www.vie-publique.fr/loi/303379-protection-des-enfants-projet-de-loi-2026-ase-controle-periscolaire?egn-publisher=dila_vp&egn-name=informer_rss_lois",
   "title": "Projet de loi relatif à la protection des enfants",
@@ -1697,6 +1765,23 @@
   ]
  },
  {
+  "id": "be7c6b3a8a157613",
+  "url": "https://www.vie-publique.fr/en-bref/305599-surpopulation-carcerale-quels-leviers-daction?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Surpopulation carcérale : quels leviers pour améliorer le système pénitentiaire ?",
+  "summary": "En septembre 2026, 90 020 personnes majeures sont incarcérées en France pour 63 348 places. Dans une note sur l'exécution des sanctions pénales, la Cour des comptes souligne les effets de cette surpopulation carcérale sur l'efficacité de la peine de prison.",
+  "published_at": "2026-12-06T23:00:00+00:00",
+  "collected_at": "2026-12-08T00:30:23+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
   "id": "b3cf40d5eb5aea29",
   "url": "https://www.vie-publique.fr/en-bref/305650-premier-et-second-degres-baisse-des-effectifs-la-rentree-2026?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
   "title": "Écoles, collèges et lycées : baisse du nombre d'élèves à la rentrée 2026",
@@ -1711,6 +1796,23 @@
   ],
   "feed_ids": [
    "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "2267b1cfc072e970",
+  "url": "https://www.vie-publique.fr/discours/305671-minisere-de-leurope-et-des-affaires-etrangeres-06122026-ukraine?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Déclaration conjointe de la France, de l'Estonie, de la Lettonie et de la Lituanie sur le soutien à l'Ukraine, le 6 décembre 2026.",
+  "summary": null,
+  "published_at": "2026-12-05T23:00:00+00:00",
+  "collected_at": "2026-12-08T00:30:23+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
   ]
  },
  {
@@ -1882,6 +1984,23 @@
   ],
   "feed_ids": [
    "institut-montaigne"
+  ]
+ },
+ {
+  "id": "dcd4a40afde22290",
+  "url": "https://drees.solidarites-sante.gouv.fr/communique-de-presse-jeux-de-donnees/jeux-de-donnees/261207-la-redistribution-diminue-dun-tiers-le-taux-de-pauvret%C3%A9-des-jeunes-de-moins-de-20-ans",
+  "title": "La redistribution diminue d’un tiers le taux de pauvreté des jeunes de moins de 20 ans",
+  "summary": "Ces données portent sur la pauvreté avant et après redistribution, le niveau de vie et la composition des revenus des ménages en 2024. Les séries longues couvrant la période 2012-2024 sont également disponibles. Elles sont issues de l’enquête Revenus fiscaux et sociaux (ERFS) de l’Insee.",
+  "published_at": "2026-12-04T10:16:42+00:00",
+  "collected_at": "2026-12-08T00:30:23+00:00",
+  "source_id": "drees",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "drees"
   ]
  },
  {
@@ -2229,6 +2348,57 @@
   ]
  },
  {
+  "id": "d2338347221086b7",
+  "url": "https://www.vie-publique.fr/discours/305666-david-amiel-04122026-france-info-budget-2027?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Interview de M. David Amiel, ministre de l'action et des comptes publics, à France Info le 4 décembre 2026, sur la violence dans la vie politique, l'hommage au Invalides pour la victime de l' attentat raciste à Trappes, le budget pour 2027 et l'élection",
+  "summary": null,
+  "published_at": "2026-12-03T23:00:00+00:00",
+  "collected_at": "2026-12-08T00:30:23+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
+  "id": "c323745ebf834285",
+  "url": "https://www.vie-publique.fr/discours/305669-presidence-de-la-republique-04122026-conflit-en-ukraine?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Déclaration conjointe de Downing Street et du Palais de l'Élysée sur le conflit en Ukraine, le 4 décembre 2026.",
+  "summary": null,
+  "published_at": "2026-12-03T23:00:00+00:00",
+  "collected_at": "2026-12-08T00:30:23+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
+  "id": "a7c87e8e59433171",
+  "url": "https://www.vie-publique.fr/discours/305670-ministere-de-leurope-et-des-affaires-etrangeres-04122026-russie?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Déclaration conjointe franco-britannique avec le soutien de l'Albanie, l'Allemagne, l'Australie, l'Autriche, la Belgique, le Canada, la Croatie, le Danemark, l'Espagne, l'Estonie, la Finlande, l'Irlande, l'Islande, l'Italie, la Lettonie, la Lituanie, la",
+  "summary": null,
+  "published_at": "2026-12-03T23:00:00+00:00",
+  "collected_at": "2026-12-08T00:30:23+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
   "id": "9c0bae689bd21ccf",
   "url": "https://www.vie-publique.fr/loi/305632-proposition-de-loi-reparation-des-prejudices-traite-esclavage?egn-publisher=dila_vp&egn-name=informer_rss_lois",
   "title": "Proposition de loi visant à la réparation des préjudices résultant de la traite et de l'esclavage",
@@ -2243,6 +2413,23 @@
   ],
   "feed_ids": [
    "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "9044ee8d82681b08",
+  "url": "https://www.vie-publique.fr/discours/305667-sebastien-martin-04122026-ressources-minerales?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Déclaration de M. Sébastien Martin, ministre délégué, chargé de l'industrie, sur les terres rares lourdes et l'inventaire des ressources minérales en France, à Paris le 4 décembre 2026.",
+  "summary": null,
+  "published_at": "2026-12-03T23:00:00+00:00",
+  "collected_at": "2026-12-08T00:30:23+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
   ]
  },
  {
@@ -3810,6 +3997,23 @@
   "summary": null,
   "published_at": "2026-12-01T17:59:32+00:00",
   "collected_at": "2026-12-07T13:42:00+00:00",
+  "source_id": "institut-delors",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "institut-delors"
+  ]
+ },
+ {
+  "id": "7fa57e3184a9c0cf",
+  "url": "https://institutdelors.eu/medias/bruxelles-recherche-et-innovation-la-cinquieme-liberte-permettra-t-elle-a-leurope-de-transformer-son-excellence-scientifique-en-puissance/",
+  "title": "Bruxelles. Recherche et innovation. La cinquième liberté permettra-t-elle à l’Europe de transformer son excellence scientifique en puissance ?",
+  "summary": null,
+  "published_at": "2026-12-01T17:58:22+00:00",
+  "collected_at": "2026-12-08T00:30:23+00:00",
   "source_id": "institut-delors",
   "kind": "etude",
   "origin": "feed",
