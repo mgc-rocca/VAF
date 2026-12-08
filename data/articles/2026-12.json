@@ -1,5 +1,298 @@
 [
  {
+  "id": "76dd80199550e835",
+  "url": "https://www.insee.fr/fr/statistiques/9186284",
+  "title": "Au sein des grandes villes, un meilleur accès aux crèches dans les quartiers centraux, et aux assistantes maternelles dans les périphéries",
+  "summary": "L’accessibilité aux modes d’accueil des jeunes enfants est légèrement plus faible dans les grands centres urbains que sur le reste du territoire, à 52 places pour 100 enfants, contre 55. Les situations diffèrent entre ces grandes villes, d’une accessibilité faible de 39 places et inégale à Marseille à une accessibilité forte et mieux répartie à Caen par exemple, à 93 places pour 100 enfants.Au sein de ces grands centres urbains, des disparités plus ou moins grandes sont présentes entre les …",
+  "published_at": "2026-12-08T16:00:00+00:00",
+  "collected_at": "2026-12-08T16:40:25+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "910ab9da03bdf146",
+  "url": "https://www.iris-france.org/geopolitique-des-mers-et-des-oceans-espace-ressources-et-rivalites-de-puissance/",
+  "title": "Géopolitique des mers et des océans : espace, ressources et rivalités de puissance",
+  "summary": "Longtemps considérés comme des espaces d’échanges et de circulation, les mers et les océans sont redevenus des théâtres majeurs de rivalité entre puissances. Routes commerciales, câbles sous-marins, ressources énergétiques, minerais offshore, pêche, détroits stratégiques et bases navales constituent autant d’enjeux au coeur des rapports de force contemporains. De la mer de Chine méridionale à l’Arctique, de la mer Noire à la mer Rouge, les tensions se multiplient autour du contrôle des espaces …",
+  "published_at": "2026-12-08T14:43:49+00:00",
+  "collected_at": "2026-12-08T16:40:25+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
+  "id": "1f455093b329c307",
+  "url": "https://www.institutmontaigne.org/expressions/le-genre-clivage-sous-estime-de-la-presidentielle-2027",
+  "title": "Le genre, clivage sous-estimé de la présidentielle 2027 ?",
+  "summary": "La nouvelle vague de sondages Ipsos bva Cesi pour l'Institut Montaigne, Le Monde , le Cevipof et la Fondation Jean Jaurès nous fournit de nouveaux éléments afin d’appréhender l’état d’esprit des électeurs à moins de cinq mois de l’élection présidentielle. Parmi tous les angles mis en avant dans l'enquête, c’est celui du genre qui a retenu l’attention de Blanche Leridon. Analyse originellement parue dans Le Monde .",
+  "published_at": "2026-12-08T14:01:51+00:00",
+  "collected_at": "2026-12-08T16:40:25+00:00",
+  "source_id": "institut-montaigne",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-montaigne"
+  ]
+ },
+ {
+  "id": "6c642eea328d2a86",
+  "url": "https://www.modernisation.gouv.fr/presse/les-futures-ariane-et-ditsp-sassocient-inria-pour-accelerer-le-deploiement-dune-ia-sure-et",
+  "title": "Les futures Ariane et DITSP s’associent à Inria pour accélérer le déploiement d’une IA sûre et souveraine dans les services publics",
+  "summary": "Conseil de la simplification pour les entreprises Le Conseil de la simplification pour les entreprises (COSPE) examine l’impact des nouvelles normes sur les entreprises et peut s’appuyer sur leur expérience du terrain dans le cadre du « test entreprises ». Vous êtes une entreprise ? Participez dès maintenant à ses consultations. virginie.bodin jeu 03/12/2026 - 17:03 Présentation du Conseil Le Conseil de la simplification pour les entreprises, institué par la loi du 26 mai 2026 de simplification …",
+  "published_at": "2026-12-08T13:17:23+00:00",
+  "collected_at": "2026-12-08T16:40:25+00:00",
+  "source_id": "ditp",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "ditp-actualites"
+  ]
+ },
+ {
+  "id": "18f6393a6102b781",
+  "url": "https://www.cnil.fr/fr/paname",
+  "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
+  "summary": "À l’occasion de la journée Evaluation et sécurité de l’IA de l’INESIA du 7&nbsp;décembre 2026, la CNIL, Inria, le PEReN et l’ANSSI annoncent la publication de la première version de PANAME, un outil standardisé d’audit des risques de mémorisation de données personnelles pour les chercheurs, industriels et régulateurs.",
+  "published_at": "2026-12-08T12:00:00+00:00",
+  "collected_at": "2026-12-08T16:40:25+00:00",
+  "source_id": "cnil",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "cnil"
+  ]
+ },
+ {
+  "id": "877492529b3cd000",
+  "url": "https://www.iris-france.org/la-cpi-peut-elle-survivre-aux-attaques-americaines-les-mardis-de-liris/",
+  "title": "La CPI peut-elle survivre aux attaques américaines ? | Les mardis de l’IRIS",
+  "summary": "Chaque mardi, Pascal Boniface reçoit un membre de l’équipe de recherche de l’‪IRIS pour décrypter un fait d’actualité internationale. Aujourd’hui, échange avec Victor Pelpel, directeur adjoint de l’IRIS, autour de la Cour pénale internationale (CPI), menacée de démantèlement par l’administration Trump. Initialement prévue à New York, l’Assemblée des 125 États parties de la CPI s’est finalement tenue à La Haye, en raison des restrictions américaines. Les Etats-Unis menacent d’activer en avril …",
+  "published_at": "2026-12-08T11:50:38+00:00",
+  "collected_at": "2026-12-08T16:40:25+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
+  "id": "dd86c057c5b1824d",
+  "url": "https://www.iris-france.org/la-cour-penale-internationale-face-a-lultimatum-americain/",
+  "title": "La Cour pénale internationale face à l’ultimatum américain",
+  "summary": "Du 30 novembre au 7 décembre 2026 s’est tenue à La Haye la 25e Assemblée des États parties au statut de Rome dans un climat inédit : jamais la Cour pénale internationale (CPI) n’a été exposée à un tel risque d’entrave à son action, voire à son existence, du fait d’une offensive protéiforme menée par les États-Unis de Donald Trump. Les États-Unis, l’hostilité originelle L’assaut de l’administration Trump s’inscrit dans une tradition d’ambiguïté et d’hostilité états-uniennes à l’encontre de la …",
+  "published_at": "2026-12-08T11:04:02+00:00",
+  "collected_at": "2026-12-08T16:40:25+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
+  "id": "002ecdd3070eddfb",
+  "url": "https://institutdelors.eu/publications/en-a-two-way-agenda-for-competitiveness-rethinking-romanias-role-in-the-eu/",
+  "title": "[EN] A two-way agenda for competitiveness: Rethinking Romania’s role in the EU",
+  "summary": "Romania’s economic convergence over the past two decades has been strongly supported by European integration. However, the growth model based on low labour costs, foreign direct investment and substantial EU funding is increasinglyreaching its limits. To sustain economic convergence and strengthen its competitiveness, Romania needs to move towards a more innovation-driven growth model. This requires…",
+  "published_at": "2026-12-08T10:00:09+00:00",
+  "collected_at": "2026-12-08T16:40:25+00:00",
+  "source_id": "institut-delors",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "institut-delors"
+  ]
+ },
+ {
+  "id": "d3e89c1c2e8323c6",
+  "url": "http://www.maire-info.com/article.php?param=31371",
+  "title": "La transmission des compétences et la continuité du service public : le futur défi des employeurs territoriaux",
+  "summary": "Les effectifs de la fonction publique territoriale vieillissent, mais pas à la même vitesse. Selon l'étude publiée par le CNFPT (Centre national de la fonction publique territoriale) baptisée « La grande transition démographique des métiers territoriaux » (1), cette réalité va devenir un des enjeux principaux en matière ... ...",
+  "published_at": "2026-12-08T00:00:00+00:00",
+  "collected_at": "2026-12-08T16:40:25+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "fonction-publique",
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "c68485f8cf11ab48",
+  "url": "http://www.maire-info.com/article.php?param=31372",
+  "title": "Budget 2027 : Sébastien Lecornu dégaine un premier 49.3",
+  "summary": "« Si personne, à la fin, ne veut prendre sa responsabilité au Parlement, s’il faut que moi je la prenne, je la prendrai. » Sébastien Lecornu a dégainé, dès cet après-midi, le premier d'une longue série de 49.3. Il avait laissé entrevoir cette option, hier, lors d’une conférence de presse consacrée ... ...",
+  "published_at": "2026-12-08T00:00:00+00:00",
+  "collected_at": "2026-12-08T16:40:25+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions",
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "95ae5cca5415c280",
+  "url": "http://www.maire-info.com/article.php?param=31369",
+  "title": "Lycées et enseignement supérieur : ce qu'il faut retenir des annonces du Premier ministre pour la jeunesse",
+  "summary": "Les chantiers lancés en octobre 2026 pour répondre à la mobilisation lycéenne ont trouvé leur traduction concrète lors du point presse du 8 décembre à Matignon, où le Premier ministre Sébastien Lecornu a annoncé les mesures qui vont être appliquées. Ces annonces, rappelle le Premier ministre, se font ... ...",
+  "published_at": "2026-12-08T00:00:00+00:00",
+  "collected_at": "2026-12-08T16:40:25+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "950663d8ef151d37",
+  "url": "http://www.maire-info.com/article.php?param=31373",
+  "title": "Services publics : une carte des mobilisations locales avec plus de 300 actions recensées",
+  "summary": "Fermeture d'un bloc opératoire dans le Jura, d'un centre d'impôt dans le Lot-et-Garonne, d'une école dans le Vaucluse, ou mobilisation de soignants pour demander davantage de moyens dans le Tarn... L'outil permet en quelques clics de recueillir les informations disponibles à propos de plusieurs centaines de mobilisations en cours pour défendre un ... ...",
+  "published_at": "2026-12-08T00:00:00+00:00",
+  "collected_at": "2026-12-08T16:40:25+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "56e8950d7d1dde81",
+  "url": "http://www.maire-info.com/article.php?param=31370",
+  "title": "Changement climatique : la proposition de loi donnant force législative à la politique nationale d'adaptation est définitivement adoptée",
+  "summary": "Intégration au Code de l’environnement des documents nationaux de référence pour l’adaptation au changement climatique (plan national et trajectoire de réchauffement), fin du principe de reconstruction à l’identique post-catastrophe, surprime CatNat, fonds Barnier… En dix articles, la proposition de loi portée par le député ... ...",
+  "published_at": "2026-12-08T00:00:00+00:00",
+  "collected_at": "2026-12-08T16:40:25+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "de76ee9720f38ec0",
+  "url": "https://www.vie-publique.fr/loi/301951-communes-nouvelles-creation-et-fonctionnement-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles",
+  "summary": "La proposition de loi entend inciter à la création de communes nouvelles, en simplifiant les procédures de fusion et en facilitant leur fonctionnement.",
+  "published_at": "2026-12-07T23:00:00+00:00",
+  "collected_at": "2026-12-08T16:40:25+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "a2a5dbed0466b756",
+  "url": "https://www.vie-publique.fr/en-bref/305646-recherche-des-signes-de-decrochage-estime-la-cour-des-comptes?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Recherche et innovation : des signes de décrochage estime la Cour des comptes",
+  "summary": "La Cour des comptes a publié une note sur la politique pour la recherche et l'innovation en France. Constatant un \"recul\" d'un pays appartenant pourtant aux grandes nations scientifiques comme en témoignent certains prix obtenus, la Cour préconise une transformation structurelle de la politique menée pour retrouver la voie de l'excellence.",
+  "published_at": "2026-12-07T23:00:00+00:00",
+  "collected_at": "2026-12-08T16:40:25+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "8ea8f126097b06ab",
+  "url": "https://www.vie-publique.fr/en-bref/305635-accelerer-lelectrification-pour-atteindre-la-neutralite-carbone-en-2050?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Des besoins d'électrification en hausse pour atteindre la neutralité carbone en 2050",
+  "summary": "Le réseau de transport d'électricité (RTE) a mis à jour son étude prospective \"Futurs énergétiques 2050\" réalisée en 2021. Ce point d'étape présente des perspectives d'évolution de la consommation d'énergie et d'électricité ainsi que des trajectoires possibles de développement des moyens de production d'électricité d'ici à 2050.",
+  "published_at": "2026-12-07T23:00:00+00:00",
+  "collected_at": "2026-12-08T16:40:25+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "3d275a8b365341a8",
+  "url": "https://www.vie-publique.fr/en-bref/305657-investissement-financier-12-de-detenteurs-de-crypto-actifs-en-2026?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Investissement financier : 12% de détenteurs de crypto-actifs en 2026",
+  "summary": "Bitcoin, stablecoins, altcoins... En 2026, 12% des Français détiennent des crypto-actifs et 9% en ont détenus dans le passé, soit environ 22% des Français. Parmi les 78% de Français qui n'en possèdent pas, 26% envisagent d'en acquérir un jour selon les chiffres publiés par l'Autorité des marchés financiers le 2 décembre 2026.",
+  "published_at": "2026-12-07T23:00:00+00:00",
+  "collected_at": "2026-12-08T16:40:25+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
   "id": "0e257b2e00d829cf",
   "url": "https://www.iris-france.org/la-georgie-et-son-avenir/",
   "title": "La Géorgie et son avenir",
@@ -1799,12 +2092,80 @@
   ]
  },
  {
+  "id": "aa44696a9a241593",
+  "url": "https://www.vie-publique.fr/discours/305690-annie-genevard-07122026-sud-radio-politique-agricole?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Interview de Mme Annie Genevard, ministre de l'agriculture, de l'agroalimentaire et de la souveraineté alimentaire, à Sud Radio le 7 décembre 2026, sur la contestation des agriculteurs, la loi Egalim, le budget pour 2027 et la PAC.",
+  "summary": null,
+  "published_at": "2026-12-06T23:00:00+00:00",
+  "collected_at": "2026-12-08T16:40:25+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
+  "id": "4be1944458adf92f",
+  "url": "https://www.vie-publique.fr/discours/305691-alice-rufo-07122026-france-inter-politique-etrangere?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Interview de Mme Alice Rufo, ministre déléguée auprès de la ministre des armées et des anciens combattants, à France Inter le 7 décembre 2026, sur le conflit en Ukraine, le nouveau gouvernement en Israël et l'avenir de l'Union européenne.",
+  "summary": null,
+  "published_at": "2026-12-06T23:00:00+00:00",
+  "collected_at": "2026-12-08T16:40:25+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
+  "id": "3577d6b2c65e244f",
+  "url": "https://www.vie-publique.fr/discours/305686-sebastien-lecornu-07122026-mesures-pour-les-lyceens-et-les-etudiants?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Conférence de presse de M. Sébastien Lecornu, Premier ministre, sur les mesures en faveur des lycéens et des étudiants dans le cadre du budget 2027 : nouvelles places dans le supérieur, élargissement des bourses, amélioration des conditions d'enseignemen",
+  "summary": null,
+  "published_at": "2026-12-06T23:00:00+00:00",
+  "collected_at": "2026-12-08T16:40:25+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
   "id": "2267b1cfc072e970",
   "url": "https://www.vie-publique.fr/discours/305671-minisere-de-leurope-et-des-affaires-etrangeres-06122026-ukraine?egn-publisher=dila_vp&egn-name=informer_rss_discours",
   "title": "Déclaration conjointe de la France, de l'Estonie, de la Lettonie et de la Lituanie sur le soutien à l'Ukraine, le 6 décembre 2026.",
   "summary": null,
   "published_at": "2026-12-05T23:00:00+00:00",
   "collected_at": "2026-12-08T00:30:23+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
+  "id": "b163f2617477892c",
+  "url": "https://www.vie-publique.fr/discours/305664-sebastien-lecornu-05122026-centenaire-de-la-mort-de-monet?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Déclaration de M. Sébastien Lecornu, Premier ministre, sur le centenaire de la mort de Monet, Giverny (Eure) le 5 décembre 2026.",
+  "summary": null,
+  "published_at": "2026-12-04T23:00:00+00:00",
+  "collected_at": "2026-12-08T16:40:25+00:00",
   "source_id": "vie-publique",
   "kind": "discours",
   "origin": "feed",
@@ -2484,6 +2845,23 @@
   ]
  },
  {
+  "id": "61d1e828d45eef63",
+  "url": "https://www.vie-publique.fr/discours/305663-04122026-hommage-aux-victimes-de-lattentat-de-trappes-et-la-verriere?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Déclaration de M. Sébastien Lecornu, Premier ministre, en hommage aux victimes de l'attentat terroriste de Trappes et La Verrière, Paris le 4 décembre 2026.",
+  "summary": null,
+  "published_at": "2026-12-03T23:00:00+00:00",
+  "collected_at": "2026-12-08T16:40:25+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
   "id": "1ea3dc0e72d0fee7",
   "url": "https://www.vie-publique.fr/loi/288664-fraudes-artistiques-proposition-de-loi-fialaire?egn-publisher=dila_vp&egn-name=informer_rss_lois",
   "title": "Proposition de loi portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique",
@@ -2755,6 +3133,23 @@
   ],
   "feed_ids": [
    "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "4f30a5dcd821ab0f",
+  "url": "https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse/etudes-et-resultats/261208-allocation-adultes-handicapes-de-fortes-limitations-cognitives-beneficiaires-moins-de-35-ans",
+  "title": "Allocation aux adultes handicapés : de fortes limitations cognitives chez les bénéficiaires de moins de 35 ans",
+  "summary": "À partir des données du dispositif Autonomie réalisé par la Drees en 2021 et 2022, cette étude différencie le type de restrictions et de limitations fonctionnelles selon le fait de bénéficier ou non de l’allocation aux adultes handicapées (AAH), le taux d’incapacité, l’âge et le sexe des bénéficiaires.",
+  "published_at": "2026-12-03T13:28:11+00:00",
+  "collected_at": "2026-12-08T16:40:25+00:00",
+  "source_id": "drees",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "drees"
   ]
  },
  {
