@@ -1,5 +1,279 @@
 [
  {
+  "id": "796235314ee2cc7d",
+  "url": "https://www.fonction-publique.gouv.fr/toutes-les-actualites/laicite-dans-la-fonction-publique-principes-formation-et-ressources",
+  "title": "Laïcité dans la fonction publique : principes, formation et ressources",
+  "summary": "Le 9 décembre 2026, Journée nationale de la laïcité, marque le 121ᵉ anniversaire de la loi de 1905 concernant la séparation des Églises et de l’État. Cette journée est l’occasion de rappeler la place fondamentale qu’occupe ce principe constitutionnel dans le fonctionnement des services publics et de faire le point sur les actions menées en faveur de son appropriation par tous les agents publics. C’est l’occasion pour chacune et chacun de réviser ce principe et de réfléchir à sa bonne …",
+  "published_at": "2026-12-09T18:56:48+00:00",
+  "collected_at": "2026-12-09T18:56:48+00:00",
+  "source_id": "dgafp",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "fonction-publique"
+  ],
+  "feed_ids": [
+   "dgafp-actualites"
+  ]
+ },
+ {
+  "id": "16cb31e478919497",
+  "url": "http://www.senat.fr/notice-rapport/2026/r26-218-notice.html",
+  "title": "La résilience et la défense opérationnelle du territoire - rapport d'information n° 218",
+  "summary": "Rapport d'information n° 218 de M. Hugues SAURY et Mme Marie-Arlette CARLOTTI, fait au nom de la commission des affaires étrangères, de la défense et des forces armées : La résilience et la défense opérationnelle du territoire (2 décembre 2026)",
+  "published_at": "2026-12-09T18:56:48+00:00",
+  "collected_at": "2026-12-09T18:56:48+00:00",
+  "source_id": "senat",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "senat-rapports"
+  ]
+ },
+ {
+  "id": "d5c1d78c6cd8f442",
+  "url": "https://www.iris-france.org/chine-les-failles-dune-superpuissance-avec-valerie-niquet/",
+  "title": "Chine : les failles d’une superpuissance. Avec Valérie Niquet",
+  "summary": "Lors du sommet trilatéral de Shenzhen qui s’est tenu le 19 novembre 2026, le président chinois Xi Jinping, encadré de ses homologues russe et états-unien, a projeté sur la scène internationale l’image d’une Chine devenue puissance centrale et incontournable. Grâce à sa puissance industrielle, le développement de technologies numériques de pointe, des énergies renouvelables et de l’intelligence artificielle, elle s’est affirmée à la fois comme un partenaire commercial essentiel auprès de …",
+  "published_at": "2026-12-09T16:41:07+00:00",
+  "collected_at": "2026-12-09T18:56:48+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
+  "id": "7fba621ae684673e",
+  "url": "https://www.insee.fr/fr/statistiques/9186060",
+  "title": "Les mesures sociofiscales de 2025",
+  "summary": "Une fois pleinement montée en charge, la modification du calcul de la prime d’activité mise en œuvre en 2025 n’a que peu d’effet sur le niveau de vie moyen des personnes résidant en France métropolitaine : l’impact est de -0,1 % par rapport à une situation où cette mesure n’aurait pas été mise en œuvre. En se restreignant aux 5,2 millions de ménages bénéficiaires de la prime (soit un peu plus d’un ménage sur six), le niveau de vie baisse cependant de 0,5 %, soit une perte moyenne annuelle de …",
+  "published_at": "2026-12-09T16:00:00+00:00",
+  "collected_at": "2026-12-09T18:56:48+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "7a5d17ae0d4f4579",
+  "url": "https://www.ipp.eu/lipp-laureat-du-label-centre-dexcellence/",
+  "title": "L’IPP, lauréat du label « Centre d’excellence »",
+  "summary": "L’IPP, porté par le consortium Paris School of Economics et le Groupe ENSAE-ENSAI, est très heureux de figurer parmi les (...) L’article L’IPP, lauréat du label « Centre d’excellence » est apparu en premier sur Institut des politiques publiques .",
+  "published_at": "2026-12-09T14:45:18+00:00",
+  "collected_at": "2026-12-09T18:56:48+00:00",
+  "source_id": "ipp",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "ipp"
+  ]
+ },
+ {
+  "id": "b49adbaf0483cf91",
+  "url": "https://www.institutmontaigne.org/expressions/jeunesses-en-espagne-une-jeunesse-plurielle-aux-aspirations-conflictuelles",
+  "title": "[Jeunesses !] - En Espagne, une jeunesse plurielle aux aspirations conflictuelles",
+  "summary": "En septembre, l'expulsion d'une femme de 87 ans a déclenché un mouvement de protestation en Espagne. Cette tragédie a trouvé un écho auprès de la jeunesse du pays, qui a occupé en retour les places des grandes villes pour exprimer sa colère. Ce faisant, les jeunes Espagnols ont rejoint une liste de pays marqués par les manifestations tout au long de l'automne. Notre série [Jeunesses !] met en lumière ces mouvements.",
+  "published_at": "2026-12-09T11:27:54+00:00",
+  "collected_at": "2026-12-09T18:56:48+00:00",
+  "source_id": "institut-montaigne",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-montaigne"
+  ]
+ },
+ {
+  "id": "da374a32b5a6a5e2",
+  "url": "https://drees.solidarites-sante.gouv.fr/communique-de-presse-actualites-evenements/communique-de-presse/ouverture-du-portail",
+  "title": "Ouverture du portail « solidarités.data.gouv.fr » un nouvel accès aux données ouvertes des solidarités",
+  "summary": "Dans le cadre des travaux du réseau des producteurs de données de solidarités, l’Administrateur ministériel des données, algorithmes et codes sources des ministères santé-solidarités (AMDAC MSS) annonce l'ouverture de solidarités.data.gouv.fr, un nouvel espace dédié à la diffusion et à la valorisation des données publiques relatives aux solidarités.",
+  "published_at": "2026-12-09T11:00:13+00:00",
+  "collected_at": "2026-12-09T18:56:48+00:00",
+  "source_id": "drees",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "drees"
+  ]
+ },
+ {
+  "id": "6176ad43e475dc91",
+  "url": "https://drees.solidarites-sante.gouv.fr/communique-de-presse-jeux-de-donnees/jeux-de-donnees/261209-minimum-vieillesse-donnees-2025",
+  "title": "Minimum vieillesse : données 2025",
+  "summary": "Publication d'une mise à jour des données sur le minimum vieillesse pour l’année 2025 et sur le profil des bénéficiaires par sexe, âge et statut matrimonial. Ces résultats seront analysés de façon plus détaillée dans la prochaine édition du Panorama Les retraités et les retraites, à paraître au printemps 2027.",
+  "published_at": "2026-12-09T10:29:57+00:00",
+  "collected_at": "2026-12-09T18:56:48+00:00",
+  "source_id": "drees",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "drees"
+  ]
+ },
+ {
+  "id": "c8f157d39a67275c",
+  "url": "https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse/261209_modification-du-calcul-de-la-prime-dactivite-et-augmentation-revenus-apprentis",
+  "title": "La modification du calcul de la prime d’activité et l’augmentation des cotisations sur les revenus des apprentis pèsent sur le niveau de vie des ménages concernés",
+  "summary": "Quelles sont les conséquences budgétaires et les effets sur le niveau de vie et le revenu disponible des ménages des principales réformes du système sociofiscal mises en œuvre en 2025 ? La Drees, l’Insee et la Caisse nationale d’allocations familiales (Cnaf) évaluent ces effets à l’aide du modèle de microsimulation Ines développé conjointement par les 3 organismes.",
+  "published_at": "2026-12-09T09:21:05+00:00",
+  "collected_at": "2026-12-09T18:56:48+00:00",
+  "source_id": "drees",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "drees"
+  ]
+ },
+ {
+  "id": "9ca88f051efb1b78",
+  "url": "https://institutdelors.eu/publications/en-reforming-the-eu-ets-betting-on-the-future-not-against-it-operationalising-conditionalities-frontloading-revenues-and-building-political-majorities/",
+  "title": "[EN] Reforming the EU ETS: Betting on the Future, not against it – Operationalising conditionalities, frontloading revenues and building political majorities",
+  "summary": "When the Commission presented the previous revision of the European Union Emissions Trading System (EU ETS) on 14 July 2021, it did so as part of the Fit for 55 package. At the time it had broad political backing, and the 2019 European elections had given the Green Deal a clear democratic mandate. Five years…",
+  "published_at": "2026-12-09T05:00:24+00:00",
+  "collected_at": "2026-12-09T18:56:48+00:00",
+  "source_id": "institut-delors",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "institut-delors"
+  ]
+ },
+ {
+  "id": "eb93ab1d19feea64",
+  "url": "http://www.conseil-etat.fr/decisions-de-justice/jurisprudence/analyses-de-jurisprudence/fiches-mensuelles-d-analyse-de-jurisprudence/analyses-du-tribunal-des-conflits-de-novembre-2026",
+  "title": "Analyses du Tribunal des conflits de novembre 2026",
+  "summary": null,
+  "published_at": "2026-12-09T00:00:00+00:00",
+  "collected_at": "2026-12-09T18:56:48+00:00",
+  "source_id": "conseil-etat",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-jurisprudence"
+  ]
+ },
+ {
+  "id": "8bfeec98523dbf36",
+  "url": "http://www.maire-info.com/article.php?param=31378",
+  "title": "Budget 2027 : le SÃ©nat approuve un Â« plan d'urgence Â» d'accÃ¨s Ã l'eau potable en Outre-mer de 500 millions d'eurosÂ",
+  "summary": "« Choisissez le véhicule que vous voulez, madame la ministre. […] Mais faites un geste ! » Si le sénateur LFI du Rhône, Gabriel Amard, n’est pas parvenu à amadouer la ministre des Outre-mer, Naïma Moutchou, il a en revanche réussi à faire adopter, ce week-end dans le cadre de l’examen du projet de budget pour 2027, le déblocage ... ...",
+  "published_at": "2026-12-09T00:00:00+00:00",
+  "collected_at": "2026-12-09T18:56:48+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "8a31cb878bd51723",
+  "url": "http://www.maire-info.com/article.php?param=31375",
+  "title": "Versement mobilité : le Sénat adopte une disposition pénalisant les réseaux ayant opté pour la gratuité",
+  "summary": "Le versement mobilité est un éternel sujet de débats, depuis des décennies maintenant. Outil indispensable du financement des transports collectifs, il est pourtant régulièrement décrié notamment par les représentants des entreprises qui estiment qu’il s’agit d’un impôt de production, trop lourd. Pour mémoire, ... ...",
+  "published_at": "2026-12-09T00:00:00+00:00",
+  "collected_at": "2026-12-09T18:56:48+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "5ecea8776a6ba651",
+  "url": "http://www.maire-info.com/article.php?param=31376",
+  "title": "Les députés adoptent un texte visant à faciliter la création de communes nouvelles",
+  "summary": "« Plus de quinze ans après la création de ce dispositif, nous avons suffisamment de recul pour apprécier les réussites, mais aussi pour identifier ce qui mérite d’être adapté. » C’est avec ces mots que la ministre Françoise Gatel a engagé le débat à l’Assemblée nationale sur la proposition ... ...",
+  "published_at": "2026-12-09T00:00:00+00:00",
+  "collected_at": "2026-12-09T18:56:48+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "2c4ea60d53644e6d",
+  "url": "http://www.maire-info.com/article.php?param=31374",
+  "title": "Projet de loi de protection des enfants : ce que contient le texte de la CMP pour les communes",
+  "summary": "C’est la dernière ligne droite pour le projet de loi relatif à la protection des enfants. Ce texte qui avait été présenté en mai 2026 en Conseil des ministres (lire Maire info du 28 mai) a été adopté en juillet à l’Assemblée nationale puis au Sénat (lire Maire info du 4 novembre) en novembre dernier. Le ... ...",
+  "published_at": "2026-12-09T00:00:00+00:00",
+  "collected_at": "2026-12-09T18:56:48+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "18e020399c9f4c70",
+  "url": "http://www.maire-info.com/article.php?param=31377",
+  "title": "Plastique à usage unique: les ONG sévères sur le bilan des années Macron",
+  "summary": "Ils devaient se raréfier, ils prolifèrent : les emballages en plastique à usage unique sont aujourd'hui « beaucoup plus nombreux » qu'au début des deux mandats d'Emmanuel Macron, selon des ONG qui y voient un échec politique et l'incapacité des géants de la consommation à se réformer. Les associations de défense ... ...",
+  "published_at": "2026-12-09T00:00:00+00:00",
+  "collected_at": "2026-12-09T18:56:48+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
   "id": "76dd80199550e835",
   "url": "https://www.insee.fr/fr/statistiques/9186284",
   "title": "Au sein des grandes villes, un meilleur accès aux crèches dans les quartiers centraux, et aux assistantes maternelles dans les périphéries",
@@ -202,6 +476,40 @@
   ],
   "feed_ids": [
    "institut-delors"
+  ]
+ },
+ {
+  "id": "944922a92afdafd4",
+  "url": "https://www.iris-france.org/la-strategie-energetique-des-big-tech-etats-uniennes/",
+  "title": "La stratégie énergétique des big tech états-uniennes",
+  "summary": "Rapport réalisé par les pôles énergie et numérique de l’IRIS co-financé par l’ADEME, l’Agence de la transition énergétique. La révolution de l’IA est en train de modifier profondément les équilibres entre numérique et énergie. Longtemps considérées comme de simples consommatrices d’électricité, les grandes entreprises technologiques états-uniennes (Google, Microsoft, Amazon, Meta, xAI ou encore OpenAI) font désormais face à une contrainte stratégique nouvelle : garantir l’accès à des volumes …",
+  "published_at": "2026-12-08T09:32:55+00:00",
+  "collected_at": "2026-12-09T18:56:48+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
+  "id": "d4c19dd78fb7ae46",
+  "url": "http://www.conseil-etat.fr/decisions-de-justice/jurisprudence/analyses-de-jurisprudence/fiches-mensuelles-d-analyse-de-jurisprudence/analyses-du-conseil-d-etat-du-16-au-30-novembre-2026",
+  "title": "Analyses du Conseil d'État du 16 au 30 novembre 2026",
+  "summary": null,
+  "published_at": "2026-12-08T00:00:00+00:00",
+  "collected_at": "2026-12-09T18:56:48+00:00",
+  "source_id": "conseil-etat",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-jurisprudence"
   ]
  },
  {
