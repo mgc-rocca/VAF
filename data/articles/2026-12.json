@@ -34,6 +34,24 @@
   ]
  },
  {
+  "id": "81f2f3d7d7c893ff",
+  "url": "https://www.defenseurdesdroits.fr/retour-sur-le-colloque-lutter-contre-les-discriminations-fondees-sur-le-handicap-20-ans-apres-la",
+  "title": "Retour sur le colloque : « Lutter contre les discriminations fondées sur le handicap : 20 ans après la CIDPH, où en sommes-nous ? »",
+  "summary": "Retour sur le colloque : « Lutter contre les discriminations fondées sur le handicap : 20 ans après la CIDPH, où en sommes-nous ? » Handicap Accès aux droits Discrimination Éducation JBRAMI mar 08/12/2026 - 15:38 À l’occasion de la Journée internationale des personnes handicapées et du 20ᵉ anniversaire de la Convention internationale relative aux droits des personnes handicapées (CIDPH), le Défenseur des droits a organisé une rencontre réunissant près de 400 participants, parmi lesquels des …",
+  "published_at": "2026-12-08T14:38:18+00:00",
+  "collected_at": "2026-12-09T02:35:33+00:00",
+  "source_id": "defenseur-des-droits",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "institutions"
+  ],
+  "feed_ids": [
+   "defenseur-des-droits-actualites"
+  ]
+ },
+ {
   "id": "1f455093b329c307",
   "url": "https://www.institutmontaigne.org/expressions/le-genre-clivage-sous-estime-de-la-presidentielle-2027",
   "title": "Le genre, clivage sous-estimé de la présidentielle 2027 ?",
@@ -65,6 +83,23 @@
   ],
   "feed_ids": [
    "ditp-actualites"
+  ]
+ },
+ {
+  "id": "19bc813ef0d8a23b",
+  "url": "https://www.ccomptes.fr/fr/actualites/la-crc-bourgogne-franche-comte-accueille-une-nouvelle-magistrate",
+  "title": "La CRC Bourgogne-Franche-Comté accueille une nouvelle magistrate",
+  "summary": null,
+  "published_at": "2026-12-08T12:40:51+00:00",
+  "collected_at": "2026-12-09T02:35:33+00:00",
+  "source_id": "cour-des-comptes",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "cour-des-comptes-actualites"
   ]
  },
  {
@@ -102,6 +137,23 @@
   ]
  },
  {
+  "id": "546d1a45bd1279ba",
+  "url": "https://www.ccomptes.fr/fr/publications/la-situation-financiere-de-luniversite-de-lille",
+  "title": "La situation financière de l’université de Lille",
+  "summary": "Issue de la fusion de trois universités en 2018 et engagée dans une transformation institutionnelle importante en devenant en 2022 établissement public expérimental (EPE), l’université de Lille est aujourd’hui la plus grande université de France par le nombre d’étudiants (près de 80 000). Déjà fragile à sa création, sa situation financière s’est dégradée depuis 2022, sous l’effet d’une progression de ses dépenses plus rapide que celle de ses recettes. Après un résultat négatif de 18,5 M€ en …",
+  "published_at": "2026-12-08T11:22:41+00:00",
+  "collected_at": "2026-12-09T02:35:33+00:00",
+  "source_id": "cour-des-comptes",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "cour-des-comptes-cour"
+  ]
+ },
+ {
   "id": "dd86c057c5b1824d",
   "url": "https://www.iris-france.org/la-cour-penale-internationale-face-a-lultimatum-americain/",
   "title": "La Cour pénale internationale face à l’ultimatum américain",
@@ -116,6 +168,23 @@
   ],
   "feed_ids": [
    "iris"
+  ]
+ },
+ {
+  "id": "b0b79894d5555113",
+  "url": "https://www.ccomptes.fr/fr/actualites/les-infractions-financieres-decryptees-7-lentrave-au-droit-de-communication-de-la-cour-0",
+  "title": "Les infractions financières décryptées (7) : l’entrave au droit de communication de la Cour et des chambres régionales et territoriales des comptes",
+  "summary": null,
+  "published_at": "2026-12-08T10:52:57+00:00",
+  "collected_at": "2026-12-09T02:35:33+00:00",
+  "source_id": "cour-des-comptes",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "cour-des-comptes-actualites"
   ]
  },
  {
