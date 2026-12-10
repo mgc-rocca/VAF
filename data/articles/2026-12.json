@@ -1,5 +1,347 @@
 [
  {
+  "id": "86f269189b0de530",
+  "url": "http://www.senat.fr/notice-rapport/2025/r25-788-notice.html",
+  "title": "Argentine et Chili : dans un contexte de bouleversements politiques, quelles perspectives de coopération avec la France ? - rapport d'information n° 788",
+  "summary": "Rapport d'information n° 788 de M. Cédric PERRIN, Mmes Marie-Arlette CARLOTTI, Catherine DUMAS, Gisèle JOURDA, MM. Édouard COURTIAL et Pierre MÉDEVIELLE, fait au nom de la commission des affaires étrangères, de la défense et des forces armées : Argentine et Chili : dans un contexte de bouleversements politiques, quelles perspectives de coopération avec la France ? (24 juin 2026)",
+  "published_at": "2026-12-10T20:51:30+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "senat",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "senat-rapports"
+  ]
+ },
+ {
+  "id": "04c2035ad92a02de",
+  "url": "https://institutdelors.eu/publications/greatly-shaken-restoring-a-rules-based-and-open-trading-order-through-eu-cptpp-cooperation/",
+  "title": "[EN] Greatly Shaken: Restoring a Rules-Based and Open Trading Order through EU-CPTPP Cooperation",
+  "summary": "Dans un contexte de fragmentation croissante du commerce international, de tensions géopolitiques et d’affaiblissement du système commercial multilatéral, cette publication explore comment l’Union européenne et les membres du CPTPP (Accord de partenariat transpacifique global et progressiste) peuvent contribuer à préserver un ordre commercial ouvert et fondé sur des règles. Réunissant des contributions d’experts européens et…",
+  "published_at": "2026-12-10T17:00:48+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "institut-delors",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "institut-delors"
+  ]
+ },
+ {
+  "id": "07346297904932bc",
+  "url": "https://www.iris-france.org/haiti-que-cherche-m-bukele-le-president-du-salvador/",
+  "title": "Haïti : que cherche M. Bukele, le président du Salvador ?",
+  "summary": "Haïti n’a plus organisé d’élections depuis 2016 et son État, fragilisé par le séisme de 2010 et par une crise politique permanente, n’arrive plus à remplir ses fonctions. Les gangs contrôlent aujourd’hui 80 à 85 % de Port-au-Prince. Face à l’échec de la mission onusienne de 2023, le Conseil de sécurité des Nations unies a autorisé en 2025 une nouvelle force multinationale. Parmi les pays engagés : le Salvador de Nayib Bukele, qui intervient aujourd’hui directement et militairement contre les …",
+  "published_at": "2026-12-10T16:17:55+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
+  "id": "825ff3c934405c6b",
+  "url": "https://www.insee.fr/fr/statistiques/9182850",
+  "title": "En centre d’hébergement, à l’hôtel ou sans abri : 343 000 personnes sans domicile au printemps 2025",
+  "summary": "Au printemps 2025, 343 000 personnes sont sans domicile en France métropolitaine. L’enquête auprès des personnes fréquentant des services d’aide, dite « Sans Domicile », permet de mieux connaître la situation de celles vivant dans les agglomérations de 5 000 habitants ou plus. Au total, 332 000 personnes, dont 110 000 mineurs, sont sans domicile au sein de ces agglomérations. Parmi ces personnes, 38 % sont hébergées par un centre d’hébergement hors dispositif national d’accueil des demandeurs …",
+  "published_at": "2026-12-10T16:00:00+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "b0e40cf5f873fc15",
+  "url": "https://www.iris-france.org/ebola-en-rdc-soigner-au-coeur-dune-guerre-de-trente-ans/",
+  "title": "Ebola en RDC : soigner au cœur d’une guerre de trente ans",
+  "summary": "Depuis mai 2026, l’Est de la République démocratique du Congo (RDC) affronte la plus grave épidémie d’Ebola de son histoire, due à une souche contre laquelle il n’existe ni vaccin, ni traitement homologués. Elle frappe une région en guerre depuis trois décennies, où l’État est absent, où les accords de paix se succèdent sans effet et où l’aide internationale recule. Le virus suit les lignes de fracture : il se diffuse par les failles d’un État défaillant, de la guerre, de la défiance et du …",
+  "published_at": "2026-12-10T14:25:29+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
+  "id": "fc897af6d3281ea3",
+  "url": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
+  "title": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)",
+  "summary": "Faisant suite à ses investigations sur les violations de données du service des impôts et du cadastre, la CNIL met publiquement en demeure le ministère de l’action et des comptes publics d’assurer la sécurité de ses fichiers.",
+  "published_at": "2026-12-10T12:00:00+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "cnil",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques",
+   "institutions"
+  ],
+  "feed_ids": [
+   "cnil"
+  ]
+ },
+ {
+  "id": "e2e34349e868a319",
+  "url": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-10-decembre-2026",
+  "title": "Ordre du jour de la séance plénière du 10 décembre 2026",
+  "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 10 décembre 2026 à 9&nbsp;h&nbsp;30 avec l’ordre du jour suivant&nbsp;:",
+  "published_at": "2026-12-10T12:00:00+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "cnil",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "cnil"
+  ]
+ },
+ {
+  "id": "f88b1e46dafc29f0",
+  "url": "https://www.hautconseilclimat.fr/actualites/le-haut-conseil-pour-le-climat-annonce-le-renouvellement-de-trois-de-ses-membres/",
+  "title": "Le Haut conseil pour le climat annonce le renouvellement de trois de ses membres",
+  "summary": "Le Haut Conseil pour le climat (HCC) renouvelle partiellement sa composition à la suite des départs de Laurence Tubiana, Michel Colombier et Jean-Marc Jancovici qu’il remercie pour le travail accompli depuis 2019. Il a le plaisir d’accueillir trois nouveaux membres : Nadia Maizi, Vincent Viguié et Philippe Zaouati. Ils rejoignent le HCC pour contribuer à […] L’article Le Haut conseil pour le climat annonce le renouvellement de trois de ses membres est apparu en premier sur Haut Conseil pour le …",
+  "published_at": "2026-12-10T08:48:39+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "haut-conseil-climat",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "haut-conseil-climat"
+  ]
+ },
+ {
+  "id": "bf2ba8999a18ad85",
+  "url": "https://www.conseil-constitutionnel.fr/decision/2026/20261239QPC.htm",
+  "title": "Décision n° 2026-1239 QPC du 10 décembre 2026",
+  "summary": null,
+  "published_at": "2026-12-10T08:21:57+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "30cb1e7893acb222",
+  "url": "https://www.conseil-constitutionnel.fr/decision/2026/20261240QPC.htm",
+  "title": "Décision n° 2026-1240 QPC du 10 décembre 2026",
+  "summary": null,
+  "published_at": "2026-12-10T08:01:39+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "c083f21b67fd4902",
+  "url": "https://tnova.fr/democratie/nouvelles-pratiques-democratiques/lia-sinvite-dans-la-presidentielle/",
+  "title": "L’IA s’invite dans la présidentielle",
+  "summary": "25 % des Français envisagent d’utiliser l’IA pour trancher une hésitation ou trouver un candidat à la présidentielle. L’IA s’invite dans la présidentielle 2027 mais ne se substitue pas aux autres outils.",
+  "published_at": "2026-12-10T04:00:00+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "terra-nova",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "terra-nova"
+  ]
+ },
+ {
+  "id": "7b50f343aaccba52",
+  "url": "http://www.maire-info.com/article.php?param=31381",
+  "title": "Budget 2027 : Sébastien Lecornu « prêt » à des concessions aux collectivités, pour obtenir un « bon compromis » et éviter la censure",
+  "summary": "« Evidemment, je suis prêt à avancer [sur] les collectivités locales. » Quelques instants avant le vote solennel des sénateurs sur leur version du projet de loi de finances (PLF) pour 2027 (qu’ils ont largement amendé), Sébastien Lecornu a salué les « compromis » trouvés par la Chambre haute et assuré qu’il ... ...",
+  "published_at": "2026-12-10T00:00:00+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques",
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "6823a7c8209b42d3",
+  "url": "http://www.maire-info.com/article.php?param=31379",
+  "title": "Présence postale : les discussions sur le nouveau contrat se prolongeront en 2027",
+  "summary": "« La présence postale dans les territoires est en danger à cause de l’insuffisance de son financement », a alerté Bernard Delcros, sénateur du Cantal, le 9 décembre, en présentant un rapport d’information inquiétant sur la mission d’« aménagement du territoire » de La Poste, l’une des quatre missions ... ...",
+  "published_at": "2026-12-10T00:00:00+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "0e13030b3f509fd9",
+  "url": "http://www.maire-info.com/article.php?param=31383",
+  "title": "Parrainages, date butoir pour demander une procuration : en 2027, les règles changent",
+  "summary": "Maire info l’annonçait le 24 novembre dernier : la parution d’un décret modifiant les règles en matière d’envoi des formulaires de parrainage était imminente. C’est chose faite depuis ce matin : le décret « relatif à l'élection du président de la République et au vote par procuration » , présenté ... ...",
+  "published_at": "2026-12-10T00:00:00+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "0d63b42fb9508796",
+  "url": "http://www.maire-info.com/article.php?param=31380",
+  "title": "Crèches dans les centres-villes, assistantes maternelles en périphérie : les inégalités d'accueil des jeunes enfants dans les grandes villes",
+  "summary": "Selon une étude de l'Insee publiée le 8 décembre, l'accès à une place en crèche ou chez une assistante maternelle varie fortement d'un quartier à l'autre dans les grandes villes, avec un net désavantage pour les quartiers pauvres et les très grandes villes. Explications. Contexte de crise et écarts Les ... ...",
+  "published_at": "2026-12-10T00:00:00+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "0070ea9c22d94203",
+  "url": "http://www.maire-info.com/article.php?param=31382",
+  "title": "La présidente de l'Assemblée nationale souhaite la suppression du « 49.3 »",
+  "summary": "À quatre mois de l’élection présidentielle, c’est une contribution à laquelle on ne s’attendait pas forcément, sous la forme de 25 propositions « pour écouter les citoyens et construire avec eux les décisions qui les engagent ». La présidente de l’Assemblée nationale, Yaël Braun-Pivet, a rendu public ... ...",
+  "published_at": "2026-12-10T00:00:00+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "e755312c7c67ce2a",
+  "url": "https://www.vie-publique.fr/en-bref/305688-pratiques-numeriques-dans-les-pays-de-locde-etat-des-lieux-en-2026?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Pratiques numériques dans les pays de l'OCDE : état des lieux en 2026",
+  "summary": "Une étude de l'Organisation de coopération et de développement économiques (OCDE) évalue la pénétration des technologies du numérique dans l'ensemble des pays membres, à travers leur appropriation par les populations, leur développement dans les entreprises ou encore leur prise en compte dans les politiques publiques.",
+  "published_at": "2026-12-09T23:00:00+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "244b5eb58894befd",
+  "url": "https://www.vie-publique.fr/en-bref/305687-lue-verse-94-millions-deuros-daides-au-soudan-du-sud-en-2026?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Crise humanitaire au Soudan du Sud : une aide de l'UE de 94 millions d'euros",
+  "summary": "En 2026, l'Union européenne (UE) a alloué plus de 94 millions d'euros d'aides humanitaires au Soudan du Sud. Ce pays est fortement touché par l'insécurité alimentaire mais aussi par la guerre civile qui touche le Soudan dont découle la \"pire crise humanitaire au monde\" d'après l'Organisation des Nations unies (ONU).",
+  "published_at": "2026-12-09T23:00:00+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "230b95d281925d95",
+  "url": "https://www.vie-publique.fr/en-bref/305719-nucleaire-construction-de-8-reacteurs-epr2-supplementaires?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Nucléaire : annonce de la construction de huit nouveaux réacteurs EPR2",
+  "summary": "Le président de la République a annoncé, le 8 décembre 2026, la construction de huit réacteurs nucléaires EPR2 supplémentaires. Quatre sites ont été choisis pour accueillir ces quatre paires : Chinon, Nogent-sur-Seine, Creys-Mépieu et Le Blayais.",
+  "published_at": "2026-12-09T23:00:00+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "58ceb32fc558f5e1",
+  "url": "https://www.ccomptes.fr/fr/actualites/commune-de-canala-2eme-avis-budgetaire-budget-annexe-de-leau-vote-en-desequilibre",
+  "title": "Commune de Canala (2ème Avis budgétaire - budget annexe de l'eau, vote en déséquilibre) (Nouvelle-Calédonie)",
+  "summary": null,
+  "published_at": "2026-12-09T21:57:17+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "cour-des-comptes",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "cour-des-comptes-actualites"
+  ]
+ },
+ {
   "id": "796235314ee2cc7d",
   "url": "https://www.fonction-publique.gouv.fr/toutes-les-actualites/laicite-dans-la-fonction-publique-principes-formation-et-ressources",
   "title": "Laïcité dans la fonction publique : principes, formation et ressources",
@@ -84,6 +426,23 @@
   ],
   "feed_ids": [
    "ipp"
+  ]
+ },
+ {
+  "id": "0309185cdab80038",
+  "url": "https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse/en-centre-dhebergement-lhotel-ou-sans-abri-343-000-personnes-sans",
+  "title": "En centre d’hébergement, à l’hôtel ou sans abri : 343 000 personnes sans domicile au printemps 2025",
+  "summary": "La Drees et l’Insee publient les premiers résultats de l’enquête Sans Domicile, réalisée en 2025 auprès de plus de 16 000 personnes fréquentant les services d’aide aux plus démunis. Cette enquête d’ampleur, réalisée avec l’aide des structures et associations d’accompagnement de ces personnes, permet de connaître les profils, les conditions de vie et les parcours des personnes sans domicile fréquentant les services d’aide aux plus démunis.",
+  "published_at": "2026-12-09T13:55:34+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "drees",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "drees"
   ]
  },
  {
@@ -274,6 +633,125 @@
   ]
  },
  {
+  "id": "8a37791f72b731c4",
+  "url": "https://www.vie-publique.fr/discours/305713-election-du-president-de-la-republique-et-vote-conseil-9-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Conseil des ministres du 9 décembre 2026. Élection du Président de la République et vote par procuration.",
+  "summary": null,
+  "published_at": "2026-12-08T23:00:00+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
+  "id": "563a726316572b11",
+  "url": "https://www.vie-publique.fr/discours/305724-mathieu-lefevre-09122026-election-presidentielle-budget-2027?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Conférence de presse de M. Mathieu Lefèvre, porte-parole du Gouvernement par intérim, ministre délégué chargé de la transition écologique, sur les modifications techniques relatives à l'élection présidentielle, le budget 2027, le retour en Suède d'un uni",
+  "summary": null,
+  "published_at": "2026-12-08T23:00:00+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
+  "id": "39c91ed108ae0c92",
+  "url": "https://www.vie-publique.fr/eclairage/23872-parrainage-des-candidats-la-presidentielle-les-500-signatures?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Élection présidentielle : les règles pour les parrainages des candidats",
+  "summary": "Le dispositif de parrainage (les \"500 signatures\") existe depuis l'élection du président de la République au suffrage universel direct. L'étape des parrainages détermine la capacité d’un candidat à se présenter à l'élection présidentielle. Pour la présidentielle 2027, la période de recueil des parrainages s'achève le vendredi 12 mars 2027.",
+  "published_at": "2026-12-08T23:00:00+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "2abcd4dac17ab384",
+  "url": "https://www.vie-publique.fr/discours/305714-mesures-dordre-individuel-conseil-des-ministres-9-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Conseil des ministres du 9 décembre 2026. Mesures d'ordre individuel.",
+  "summary": null,
+  "published_at": "2026-12-08T23:00:00+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
+  "id": "1f2fc0c6c01b2452",
+  "url": "https://www.vie-publique.fr/questions-reponses/271170-six-questions-sur-lacces-aux-origines-personnelles?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Six questions sur l'accès aux origines personnelles",
+  "summary": "L'accès aux origines personnelles des enfants adoptés et pupilles de l'État est facilité depuis la loi du 22 janvier 2002. La loi de bioéthique du 2 août 2021 élargit ce droit aux enfants nés par procréation médicalement assistée (PMA). Depuis septembre 2022, les enfants nés d'une PMA peuvent connaître l'identité de leur donneur.",
+  "published_at": "2026-12-08T23:00:00+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "1accd5b65b7c6122",
+  "url": "https://www.vie-publique.fr/en-bref/305661-aliments-ultra-transformes-quelles-consequences-sur-lenvironnement?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Aliments ultra-transformés : quelles conséquences sur l'environnement ?",
+  "summary": "Plats préparés, nouilles instantanées, charcuterie industrielle, snacks, yaourts aromatisés, sodas... Une mission d'information de l'Assemblée nationale a publié ses conclusions sur l'impact environnemental des aliments ultra-transformés (AUT). Selon les auteurs, les AUT sont \"intrinsèquement incompatibles avec la transition écologique\".",
+  "published_at": "2026-12-08T23:00:00+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "0fef2ad1f21dfbac",
+  "url": "https://www.vie-publique.fr/discours/305723-stephanie-rist-09122026-formation-assistant-de-regulation-medicale-plfss?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Interview de Mme Stéphanie Rist, ministre de la santé, des familles, de l'autonomie et des personnes handicapées, à France Info le 9 décembre 2026, sur la formation des assistants de régulation médicale et le budget de la sécurité sociale pour 2027.",
+  "summary": null,
+  "published_at": "2026-12-08T23:00:00+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
   "id": "76dd80199550e835",
   "url": "https://www.insee.fr/fr/statistiques/9186284",
   "title": "Au sein des grandes villes, un meilleur accès aux crèches dans les quartiers centraux, et aux assistantes maternelles dans les périphéries",
@@ -297,6 +775,23 @@
   "summary": "Longtemps considérés comme des espaces d’échanges et de circulation, les mers et les océans sont redevenus des théâtres majeurs de rivalité entre puissances. Routes commerciales, câbles sous-marins, ressources énergétiques, minerais offshore, pêche, détroits stratégiques et bases navales constituent autant d’enjeux au coeur des rapports de force contemporains. De la mer de Chine méridionale à l’Arctique, de la mer Noire à la mer Rouge, les tensions se multiplient autour du contrôle des espaces …",
   "published_at": "2026-12-08T14:43:49+00:00",
   "collected_at": "2026-12-08T16:40:25+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
+  "id": "eede2e750b19b397",
+  "url": "https://www.iris-france.org/le-prix-de-la-construction-dune-europe-de-la-defense/",
+  "title": "Le prix de la construction d’une Europe de la défense",
+  "summary": "Un budget de défense européen conséquent devrait permettre de développer la coopération entre les pays européens et renforcera la crédibilité de l’Europe en tant qu’acteur international face à la Russie. Le budget européen de la défense est un complément indispensable aux budgets nationaux. Un budget européen trop limité entraînerait une renationalisation des politiques de défense, une perte de crédibilité internationale et une efficacité réduite des forces armées équipées de matériel non …",
+  "published_at": "2026-12-08T14:40:43+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
   "source_id": "iris",
   "kind": "etude",
   "origin": "feed",
@@ -408,6 +903,24 @@
   ],
   "feed_ids": [
    "iris"
+  ]
+ },
+ {
+  "id": "526f3c58a524ceef",
+  "url": "https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse-documents-de-reference/rapports/261210-rapport-2026-organismes-complementaires",
+  "title": "En 2025, les complémentaires santé enregistrent de nouveau un résultat positif de leur activité en santé",
+  "summary": "La Drees publie le rapport annuel au Parlement sur la situation financière des organismes d’assurance complémentaire en santé qui ont acquitté la taxe de solidarité additionnelle aux cotisations d’assurance (TSA). Ce rapport présente les principaux aspects de l’activité d’assurance santé de ces organismes pour l’année 2025 à partir des données de l’Autorité de contrôle prudentiel et de résolution (ACPR) et de l’Urssaf Caisse nationale : cotisations collectées, prestations reversées, charges de …",
+  "published_at": "2026-12-08T11:32:42+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "drees",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions",
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "drees"
   ]
  },
  {
@@ -602,6 +1115,23 @@
   ]
  },
  {
+  "id": "e66bab409b655b5d",
+  "url": "https://www.vie-publique.fr/discours/305708-ministere-de-leurope-et-des-affaires-etrangeres-08122026?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Communiqué du ministère de l'Europe et des affaires étrangères, en date du 8 décembre 2026, sur la Conférence de haut niveau pour la préservation de l'humanité en temps de guerre, la situation au Proche-Orient et les relations avec la Jordanie.",
+  "summary": null,
+  "published_at": "2026-12-07T23:00:00+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
   "id": "de76ee9720f38ec0",
   "url": "https://www.vie-publique.fr/loi/301951-communes-nouvelles-creation-et-fonctionnement-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
   "title": "Proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles",
@@ -616,6 +1146,23 @@
   ],
   "feed_ids": [
    "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "a54d978124de1d29",
+  "url": "https://www.vie-publique.fr/discours/305704-emmanuel-macron-08122026-energie-nucleaire?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Déclaration de M. Emmanuel Macron, président de la République, sur l'énergie nucléaire en France, à Paris le 8 décembre 2026.",
+  "summary": null,
+  "published_at": "2026-12-07T23:00:00+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
   ]
  },
  {
@@ -653,6 +1200,40 @@
   ]
  },
  {
+  "id": "6980c48ddba0cd0e",
+  "url": "https://www.vie-publique.fr/discours/305703-jean-noel-barrot-08122026-situation-en-palestine?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Déclaration de M. Jean-Noël Barrot, ministre de l'Europe et des affaires étrangères, en réponse à une question au gouvernement sur la situation en Palestine, à l'Assemblée nationale le 8 décembre 2026.",
+  "summary": null,
+  "published_at": "2026-12-07T23:00:00+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
+  "id": "51d3238b41832251",
+  "url": "https://www.vie-publique.fr/discours/305705-emmanuel-macron-08122026-monnaie-de-paris?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Déclaration de M. Emmanuel Macron, président de la République, sur la Monnaie de Paris, à Paris le 8 décembre 2026.",
+  "summary": null,
+  "published_at": "2026-12-07T23:00:00+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
   "id": "3d275a8b365341a8",
   "url": "https://www.vie-publique.fr/en-bref/305657-investissement-financier-12-de-detenteurs-de-crypto-actifs-en-2026?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
   "title": "Investissement financier : 12% de détenteurs de crypto-actifs en 2026",
@@ -667,6 +1248,23 @@
   ],
   "feed_ids": [
    "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "1e959911ba3798ff",
+  "url": "https://www.vie-publique.fr/discours/305732-laurent-nunez-08122026-compagnies-republicaines-de-securite?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Déclaration de M. Laurent Nuñez, ministre de l'intérieur, sur les compagnies républicaines de sécurité, à Vélizy le 8 décembre 2026.",
+  "summary": null,
+  "published_at": "2026-12-07T23:00:00+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
   ]
  },
  {
@@ -2509,6 +3107,23 @@
   "summary": null,
   "published_at": "2026-12-06T23:00:00+00:00",
   "collected_at": "2026-12-08T16:40:25+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
+  "id": "110d8777c8160e57",
+  "url": "https://www.vie-publique.fr/discours/305702-jean-noel-barrot-07122026-droit-international-humanitaire?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Déclarations à la presse de M. Jean-Noël Barrot, ministre de l'Europe et des affaires étrangères, sur le droit international humanitaire et la situation à Gaza et en Cisjordanie, en Jordanie le 7 décembre 2026.",
+  "summary": null,
+  "published_at": "2026-12-06T23:00:00+00:00",
+  "collected_at": "2026-12-10T20:51:30+00:00",
   "source_id": "vie-publique",
   "kind": "discours",
   "origin": "feed",
