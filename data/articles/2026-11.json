@@ -17,6 +17,23 @@
   ]
  },
  {
+  "id": "ae7f7cacf8b9807f",
+  "url": "https://www.vie-publique.fr/rapport/305693-faire-de-la-cop-haute-mer-un-outil-de-gouvernance-de-l-ocean-cese?egn-publisher=dila_vp&egn-name=informer_rss_rapports",
+  "title": "Faire de la première COP dédiée à la haute mer un outil de gouvernance durable et inclusive de l'Océan",
+  "summary": "L'Océan recouvre 71 % de la surface de la planète. La France, présente sur les trois océans grâce aux Outre-mer, dispose d'un espace maritime de plus de dix millions de km2 qui en font la deuxième puissance maritime au monde. L'accord sur la conservation et l'utilisation durable de la biodiversité marine dans les zones ne relevant pas des juridictions nationales (BBNJ), entré en vigueur le 17 janvier 2026, ouvre pour la première fois la possibilité de créer des aires marines protégées en haute …",
+  "published_at": "2026-11-30T23:00:00+00:00",
+  "collected_at": "2026-12-11T21:56:21+00:00",
+  "source_id": "vie-publique",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-rapports"
+  ]
+ },
+ {
   "id": "926e2801a6ceb8cf",
   "url": "https://www.vie-publique.fr/rapport/305591-prevenir-et-combattre-la-serophobie?egn-publisher=dila_vp&egn-name=informer_rss_rapports",
   "title": "Prévenir et combattre la sérophobie",
@@ -1023,6 +1040,25 @@
   ],
   "feed_ids": [
    "institut-montaigne"
+  ]
+ },
+ {
+  "id": "255d29b2506aece9",
+  "url": "https://www.vie-publique.fr/rapport/305631-dependance-aux-matieres-premieres-strategique-cese?egn-publisher=dila_vp&egn-name=informer_rss_rapports",
+  "title": "Dépendance aux matières premières stratégiques : reprendre en main notre avenir",
+  "summary": "Comment réduire les dépendances de la France en matières premières pour répondre aux besoins de la population et mener la transition écologique, tout en préservant l'environnement et les droits des populations concernées ? Afin de répondre à cette question, le Conseil économique, social et environnemental (CESE) formule des recommandations articulées autour de 3 axes :Identifier les matières premières dont dépendent la France et sécuriser les approvisionnements ;Consommer moins de matières et …",
+  "published_at": "2026-11-24T23:00:00+00:00",
+  "collected_at": "2026-12-11T21:56:21+00:00",
+  "source_id": "cese",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "institutions",
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "cese-vie-publique-rapports",
+   "vie-publique-rapports"
   ]
  },
  {

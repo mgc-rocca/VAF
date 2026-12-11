@@ -1,5 +1,351 @@
 [
  {
+  "id": "c471b44afa35d203",
+  "url": "http://www.senat.fr/notice-rapport/2025/r25-733-notice.html",
+  "title": "Quelles valeurs en 2050 ? Les valeurs dans le champ social - rapport d'information n° 733",
+  "summary": "Rapport d'information n° 733 de MM. Pierre BARROS, Bernard FIALAIRE et Khalifé KHALIFÉ, fait au nom de la Délégation sénatoriale à la prospective : Quelles valeurs en 2050 ? Les valeurs dans le champ social (11 juin 2026)",
+  "published_at": "2026-12-11T21:56:21+00:00",
+  "collected_at": "2026-12-11T21:56:21+00:00",
+  "source_id": "senat",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "senat-rapports"
+  ]
+ },
+ {
+  "id": "1478a947d7415d20",
+  "url": "https://www.iris-france.org/les-manifestations-du-hezbollah-mettent-a-lepreuve-letat-libanais/",
+  "title": "Les manifestations du Hezbollah mettent à l’épreuve l’État libanais",
+  "summary": "La décision des autorités libanaises de renvoyer devant la Cour de justice treize personnes soupçonnées d’avoir acheminé clandestinement des explosifs pour le compte du Hezbollah a provoqué une vague de contestation de la part de ses partisans, marquée par des manifestations et des blocages routiers à Beyrouth. Cette crise intervient dans un contexte d’affaiblissement du mouvement chiite et de pressions accrues en faveur de son désarmement. Comment expliquer la réaction du Hezbollah et la …",
+  "published_at": "2026-12-11T17:41:27+00:00",
+  "collected_at": "2026-12-11T21:56:21+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
+  "id": "00ae8070d0635707",
+  "url": "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles",
+  "title": "Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s’appliquent ?",
+  "summary": "Vous utilisez un logiciel pour trier des candidatures, attribuer des aides ou orienter des usagers ? Le RGPD encadre les décisions prises sans intervention humaine significative lorsqu’elles ont des conséquences importantes pour une personne. Cette FAQ vous aide à déterminer si l’article 22 du RGPD s’applique à votre situation.",
+  "published_at": "2026-12-11T12:00:00+00:00",
+  "collected_at": "2026-12-11T21:56:21+00:00",
+  "source_id": "cnil",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "institutions"
+  ],
+  "feed_ids": [
+   "cnil"
+  ]
+ },
+ {
+  "id": "8b6e5cd326f65c36",
+  "url": "https://drees.solidarites-sante.gouv.fr/communique-de-presse-jeux-de-donnees/jeux-de-donnees/261211-le-nombre-dallocataires-de-minima-sociaux-poursuit-sa-croissance-en-2025",
+  "title": "Le nombre d’allocataires de minima sociaux poursuit sa croissance en 2025",
+  "summary": "Le jeux de données sur les effectifs nationaux et départementaux d’allocataires de la prime d’activité et de chacun des minima sociaux est mis à jour pour l'année 2025. Il actualise aussi les séries historiques sur les dépenses par minimum social et pour la prime d’activité, ainsi que les barèmes des minima sociaux.",
+  "published_at": "2026-12-11T11:15:52+00:00",
+  "collected_at": "2026-12-11T21:56:21+00:00",
+  "source_id": "drees",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "drees"
+  ]
+ },
+ {
+  "id": "6487a016b933f053",
+  "url": "https://www.ccomptes.fr/fr/publications/etablissement-dhebergement-pour-personnes-agees-dependantes-ehpad-les-jardins-1",
+  "title": "Établissement d’hébergement pour personnes âgées dépendantes (Ehpad) « Les jardins d’Iroise de Mansle » (Charente)",
+  "summary": "La procureure générale près la Cour des comptes avait renvoyé devant la chambre du contentieux le dirigeant de l’actionnaire unique de la société gérant la SARL « Les jardins d’Iroise de Mansle » qui exploitait l’Ehpad privé à but lucratif du même nom. Elle estimait qu’il avait notamment commis les infractions prévues par le code des juridictions financières (CJF) concernant la méconnaissance des règles relatives à l’exécution des dépenses, à l’origine d’une faute grave ayant causé un préjudice …",
+  "published_at": "2026-12-11T09:53:38+00:00",
+  "collected_at": "2026-12-11T21:56:21+00:00",
+  "source_id": "cour-des-comptes",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "cour-des-comptes-cour"
+  ]
+ },
+ {
+  "id": "4f1c1d31cbcbea3e",
+  "url": "https://www.i4ce.org/dynamique-adaptation-engagee-acceleration-a-demontrer/",
+  "title": "Une dynamique d’adaptation engagée, une accélération à démontrer",
+  "summary": "Au prix fort, l’été 2026 a fait monter une vraie attente pour l’adaptation au changement climatique. Confrontés à des conséquences humaines et des pertes économiques considérables, les collectivités locales, les bailleurs sociaux ou encore les acteurs de la santé ont contribué à préciser les besoins et à les faire gagner en visibilité. Cette dynamique commence à trouver des réponses très concrètes, notamment dans le travail parlementaire. L’article Une dynamique d’adaptation engagée, une …",
+  "published_at": "2026-12-11T09:40:32+00:00",
+  "collected_at": "2026-12-11T21:56:21+00:00",
+  "source_id": "i4ce",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques",
+   "territoires"
+  ],
+  "feed_ids": [
+   "i4ce"
+  ]
+ },
+ {
+  "id": "78cea541eace6af5",
+  "url": "https://www.fonction-publique.gouv.fr/toutes-les-publications/mieux-valoriser-les-carrieres-europeennes-la-boite-outils",
+  "title": "Mieux valoriser les carrières européennes : la boîte à outils",
+  "summary": "Mieux valoriser les carrières européennes : la boîte à outils brice.gonzales… ven 11/12/2026 - 10:38 Dans le cadre d’un chantier global de valorisation des carrières européennes, la DGAFP et le Secrétariat général des affaires européennes (SGAE), en lien avec la Représentation permanente de la France auprès de l’Union européenne (RPUE) et le comité de liaison des experts nationaux détachés (CLENAD), ont élaboré une boîte à outils à destination des experts nationaux détachés (END) et des …",
+  "published_at": "2026-12-11T09:38:20+00:00",
+  "collected_at": "2026-12-11T21:56:21+00:00",
+  "source_id": "dgafp",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "fonction-publique"
+  ],
+  "feed_ids": [
+   "dgafp-publications"
+  ]
+ },
+ {
+  "id": "2e6044e7641c63d4",
+  "url": "https://www.strategie-plan.gouv.fr/conference-la-sobriete-ce-nest-pas-quune-question-de-volonte",
+  "title": "Conférence | La sobriété, ce n’est pas qu’une question de volonté !",
+  "summary": "Conférence | La sobriété, ce n’est pas qu’une question de volonté ! Blocage du détroit d’Ormuz, flambée des prix : comme en 2022, la crise remet la sobriété au premier plan. Mais la sobriété ne peut pas reposer sur la seule responsabilité de chacun : nous n’avons pas tous les mêmes marges pour changer de mode de vie et le cadre collectif (infrastructures, offre, prix) pèse sur chaque choix individuel. Exemple : une voiture n’est utilisée en moyenne que 5 % du temps ! nicolas.dumont ven …",
+  "published_at": "2026-12-11T09:09:43+00:00",
+  "collected_at": "2026-12-11T21:56:21+00:00",
+  "source_id": "hcsp",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "hcsp-publications"
+  ]
+ },
+ {
+  "id": "0ea705ed401434d5",
+  "url": "https://www.ipp.eu/instaurer-un-age-dequilibre-nouveaute-du-systeme-ou-retour-au-droit-commun/",
+  "title": "Instaurer un « âge d’équilibre » : nouveauté du système ou retour au droit commun ?",
+  "summary": "Le rapport des garants de la conférence « Travail, emploi, retraites » (TER), rendu public le 17 septembre dernier, avance plusieurs pistes (...) L’article Instaurer un « âge d’équilibre » : nouveauté du système ou retour au droit commun ? est apparu en premier sur Institut des politiques publiques .",
+  "published_at": "2026-12-11T04:27:00+00:00",
+  "collected_at": "2026-12-11T21:56:21+00:00",
+  "source_id": "ipp",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques",
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "ipp"
+  ]
+ },
+ {
+  "id": "d8d241b1bb3e7a83",
+  "url": "http://www.maire-info.com/article.php?param=31386",
+  "title": "« Les maires ont une responsabilité particulière dans le bon déroulement » de l'élection présidentielle, rappelle le Conseil constitutionnel",
+  "summary": "Le premier tour de l’élection présidentielle est prévu, pour l’instant, le 18 avril 2027 et le second tour le 2 mai. Ces dates soulèvent des interrogations et plusieurs voix s’élèvent pour demander qu’elles soient avancées. Le Conseil constitutionnel a-t-il une appréciation sur ce sujet et peut-il modifier la date, qui ... ...",
+  "published_at": "2026-12-11T00:00:00+00:00",
+  "collected_at": "2026-12-11T21:56:21+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions",
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "7e0de8eb48f7071e",
+  "url": "http://www.maire-info.com/article.php?param=31384",
+  "title": "Le Sénat rejette un texte permettant aux maires d'exiger la présence d'un distributeur de billets dans leur commune",
+  "summary": "Le nombre de distributeurs automatiques de billets (DAB) a diminué de 12 % en France entre 2022 et 2025, et 19 000 communes ne disposent plus d’aucun point de retrait. C’est en partant de ce constat que le groupe communiste du Sénat a élaboré une proposition de loi disposant que « chaque commune bénéficie d’un droit opposable à ... ...",
+  "published_at": "2026-12-11T00:00:00+00:00",
+  "collected_at": "2026-12-11T21:56:21+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "590d4438f48b228c",
+  "url": "http://www.maire-info.com/article.php?param=31388",
+  "title": "Comment les coupes budgétaires des deux dernières années ont mis à mal les finances des collectivités",
+  "summary": "À quels territoires les coupes budgétaires des deux dernières années ont fait payer le plus lourd tribut ? En plein examen du projet de loi de finances (PLF) pour 2027, qui prévoit un nouvel effort important des collectivités, la question des conséquences concrètes des décisions gouvernementales tombe à point nommé. Alors ... ...",
+  "published_at": "2026-12-11T00:00:00+00:00",
+  "collected_at": "2026-12-11T21:56:21+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques",
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "5605f1b203174cb2",
+  "url": "http://www.maire-info.com/article.php?param=31387",
+  "title": "L'Insee alerte sur l'augmentation très préoccupante du sans-abrisme",
+  "summary": "« En centre d’hébergement, à l’hôtel ou sans abri : 342 700 personnes sans domicile au printemps 2025 ». C’est le constat dressé par l’enquête de l’Insee publiée jeudi 10 décembre. La dernière enquête, publiée en 2012, évaluait le nombre de personnes sans domicile à 141 500. L’institut ... ...",
+  "published_at": "2026-12-11T00:00:00+00:00",
+  "collected_at": "2026-12-11T21:56:21+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "3a2557ede3031f84",
+  "url": "http://www.maire-info.com/article.php?param=31385",
+  "title": "Les « entrepreneurs municipaux » restent bien inéligibles au conseil municipal, tranche le Conseil constitutionnel",
+  "summary": "C’est une mauvaise nouvelle pour le maire de Val-d’Isère, dont l’annulation de l’élection est donc définitivement confirmée. Mais la réponse à cette question prioritaire de constitutionnalité (QPC) devait être attendue bien au-delà de la commune, car elle touchait à un point important du Code électoral. Rappel ... ...",
+  "published_at": "2026-12-11T00:00:00+00:00",
+  "collected_at": "2026-12-11T21:56:21+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions",
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "cb60d519c8e70895",
+  "url": "https://www.vie-publique.fr/en-bref/305749-les-150-ans-de-lecole-de-guerre?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Les 150 ans de l'École de guerre",
+  "summary": "En décembre 2026, l'École de guerre célèbre ses 150 ans. Qu'est-ce que l'École de guerre ? Quelle est son histoire ?",
+  "published_at": "2026-12-10T23:00:00+00:00",
+  "collected_at": "2026-12-11T21:56:21+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "88738fcc7e154e0c",
+  "url": "https://www.vie-publique.fr/loi/305744-eco-pret-taux-zero-eco-ptz-renovation-energetique-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d'énergie",
+  "summary": "La proposition de loi instaure une modalité de remboursement dérogatoire au sein de l'éco-prêt à taux zéro (éco-PTZ), dans l'objectif d'inciter les ménages à réaliser des travaux de rénovation énergétique (travaux d'isolation, installation de pompes à chaleur...).",
+  "published_at": "2026-12-10T23:00:00+00:00",
+  "collected_at": "2026-12-11T21:56:21+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "56045651b79f7117",
+  "url": "https://www.vie-publique.fr/en-bref/305721-ldds-quelles-evolutions-pour-ce-livret-depargne?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Livret de développement durable : quelles évolutions proposées par la Cour des comptes ?",
+  "summary": "Après le livret A et le plan d'épargne logement (PEL), le livret de développement durable et solidaire (LDDS) est le troisième support en volume pour l'épargne réglementée. Un rapport de la Cour des comptes publié le 4 décembre 2026 examine plusieurs scénarios d'évolution du LDDS.",
+  "published_at": "2026-12-10T23:00:00+00:00",
+  "collected_at": "2026-12-11T21:56:21+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "39733dde3f885476",
+  "url": "https://www.vie-publique.fr/loi/292986-filiere-du-cinema-proposition-de-loi-2024?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Proposition de loi visant à conforter la filière cinématographique en France",
+  "summary": "La proposition de loi modifie le code du cinéma et de l'image animée (CCIA) pour permettre au cinéma de s'adapter aux nouveaux modes de consommation des produits culturels tout en conservant un ancrage territorial. Elle prévoit également le retrait des subventions du CNC aux producteurs en cas de violences sexuelles lors d'un tournage.",
+  "published_at": "2026-12-10T23:00:00+00:00",
+  "collected_at": "2026-12-11T21:56:21+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "078a8020f221e1ab",
+  "url": "https://www.vie-publique.fr/questions-reponses/302670-pacte-de-lunion-europeenne-sur-la-migration-et-lasile-en-7-questions?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Qu'est-ce que le Pacte européen sur la migration et l'asile entré en vigueur le 12 juin 2026 ?",
+  "summary": "Le pacte de l'Union européenne (UE) sur la migration et l'asile, adopté en mai 2024, est entré en vigueur pour l'essentiel le 12 juin 2026. Composé de 10 textes, le pacte met en place une nouvelle politique commune d'asile. C'est dans ce cadre que, le 3 décembre 2026, un accord a été trouvé sur les contributions de solidarité pour 2027.",
+  "published_at": "2026-12-10T23:00:00+00:00",
+  "collected_at": "2026-12-11T21:56:21+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "046af83fbab3c3a3",
+  "url": "https://www.vie-publique.fr/eclairage/18636-gestation-pour-autrui-gpa-quelles-sont-les-evolutions-du-droit?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Gestation pour autrui (GPA) : quelles sont les évolutions du droit ?",
+  "summary": "La gestation pour autrui (GPA) est interdite en France. La loi sur la bioéthique de 2021 n'a pas remis en cause cette interdiction. Dans son rapport de décembre 2026, le CCNE maintient son opposition aux GPA commerciales. En revanche, la question de la reconnaissance dans le droit français des enfants nés à l'étranger par une GPA a évolué.",
+  "published_at": "2026-12-10T23:00:00+00:00",
+  "collected_at": "2026-12-11T21:56:21+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
   "id": "86f269189b0de530",
   "url": "http://www.senat.fr/notice-rapport/2025/r25-788-notice.html",
   "title": "Argentine et Chili : dans un contexte de bouleversements politiques, quelles perspectives de coopération avec la France ? - rapport d'information n° 788",
@@ -291,6 +637,40 @@
   ]
  },
  {
+  "id": "baf3b3927015f36f",
+  "url": "https://www.vie-publique.fr/discours/305748-declaration-demmanuel-macron-sur-la-transformation-des-armees-10122026?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Déclaration de M. Emmanuel Macron, Président de la République, sur la politique de la défense et la transformation des armées en raison de la généralisation de l'usage de l'intelligence artificielle et de la robotisation, à l'occasion du 150e anniversair",
+  "summary": null,
+  "published_at": "2026-12-09T23:00:00+00:00",
+  "collected_at": "2026-12-11T21:56:21+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
+  "id": "53ff0f4a30757c6f",
+  "url": "https://www.vie-publique.fr/rapport/305747-formation-emploi-comment-ameliorer-la-situation-des-jeunes-hcsp?egn-publisher=dila_vp&egn-name=informer_rss_rapports",
+  "title": "De la formation à l'emploi : comment améliorer la situation des jeunes ?",
+  "summary": "En 2025, environ un jeune de 15 à 29 ans sur deux occupe un emploi en France, et plus d'un sur huit n'est ni en emploi, ni en études, ni en formation (NEET).Après un premier volet consacré à l'emploi des seniors, ce nouveau rapport analyse, à la lumière des comparaisons européennes, les parcours des jeunes et les transitions entre formation et emploi. Les auteurs formulent également des orientations et identifient deux priorités pour l'action publique :Adapter les réponses à la diversité des …",
+  "published_at": "2026-12-09T23:00:00+00:00",
+  "collected_at": "2026-12-11T21:56:21+00:00",
+  "source_id": "vie-publique",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-rapports"
+  ]
+ },
+ {
   "id": "244b5eb58894befd",
   "url": "https://www.vie-publique.fr/en-bref/305687-lue-verse-94-millions-deuros-daides-au-soudan-du-sud-en-2026?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
   "title": "Crise humanitaire au Soudan du Sud : une aide de l'UE de 94 millions d'euros",
@@ -322,6 +702,23 @@
   ],
   "feed_ids": [
    "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "dbc0f3209bd05641",
+  "url": "https://www.ccomptes.fr/fr/actualites/commune-de-canala-2e-avis-budgetaire-budget-annexe-de-leau-vote-en-desequilibre-nouvelle",
+  "title": "Commune de Canala (2e avis budgétaire - budget annexe de l'eau, vote en déséquilibre) (Nouvelle-Calédonie)",
+  "summary": null,
+  "published_at": "2026-12-09T21:57:17+00:00",
+  "collected_at": "2026-12-11T21:56:21+00:00",
+  "source_id": "cour-des-comptes",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "cour-des-comptes-actualites"
   ]
  },
  {
@@ -497,6 +894,23 @@
   ]
  },
  {
+  "id": "40be705288393981",
+  "url": "https://www.ccomptes.fr/fr/actualites/les-enseignements-des-rapports-2026-de-la-crc-grand-est-1/10-comment-savoir-si-une",
+  "title": "Les enseignements des rapports 2026 de la CRC Grand Est - 1/10 : Comment savoir si une action publique atteint son objectif ?",
+  "summary": null,
+  "published_at": "2026-12-09T09:54:23+00:00",
+  "collected_at": "2026-12-11T21:56:21+00:00",
+  "source_id": "cour-des-comptes",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "cour-des-comptes-actualites"
+  ]
+ },
+ {
   "id": "c8f157d39a67275c",
   "url": "https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse/261209_modification-du-calcul-de-la-prime-dactivite-et-augmentation-revenus-apprentis",
   "title": "La modification du calcul de la prime d’activité et l’augmentation des cotisations sur les revenus des apprentis pèsent sur le niveau de vie des ménages concernés",
@@ -633,6 +1047,40 @@
   ]
  },
  {
+  "id": "f6a96a07bdbb7c27",
+  "url": "https://www.vie-publique.fr/discours/305731-roland-lescure-09122026-france-inter-budget-2027?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Interview de M. Roland Lescure, ministre de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique, à France Inter le 9 décembre 2026, sur le budget pour 2027.",
+  "summary": null,
+  "published_at": "2026-12-08T23:00:00+00:00",
+  "collected_at": "2026-12-11T21:56:21+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
+  "id": "c7f401ea950daf20",
+  "url": "https://www.vie-publique.fr/discours/305725-emmanuel-macron-09122026-police?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Déclaration de M. Emmanuel Macron, président de la République, sur la police, à Paris le 9 décembre 2026.",
+  "summary": null,
+  "published_at": "2026-12-08T23:00:00+00:00",
+  "collected_at": "2026-12-11T21:56:21+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
   "id": "8a37791f72b731c4",
   "url": "https://www.vie-publique.fr/discours/305713-election-du-president-de-la-republique-et-vote-conseil-9-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_discours",
   "title": "Conseil des ministres du 9 décembre 2026. Élection du Président de la République et vote par procuration.",
@@ -667,6 +1115,23 @@
   ]
  },
  {
+  "id": "48b83f13308f75be",
+  "url": "https://www.vie-publique.fr/discours/305727-david-amiel-09122026-rtl-budget-2027?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Interview de M. David Amiel, ministre de l'action et des comptes publics, à RTL le 9 décembre 2026, sur le budget pour 2027.",
+  "summary": null,
+  "published_at": "2026-12-08T23:00:00+00:00",
+  "collected_at": "2026-12-11T21:56:21+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
   "id": "39c91ed108ae0c92",
   "url": "https://www.vie-publique.fr/eclairage/23872-parrainage-des-candidats-la-presidentielle-les-500-signatures?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
   "title": "Élection présidentielle : les règles pour les parrainages des candidats",
@@ -690,6 +1155,23 @@
   "summary": null,
   "published_at": "2026-12-08T23:00:00+00:00",
   "collected_at": "2026-12-10T20:51:30+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
+  "id": "287ce560a61a9c74",
+  "url": "https://www.vie-publique.fr/discours/305736-ministere-de-leurope-et-des-affaires-etrangeres-09122026-afghanes?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Communiqué du ministère de l'Europe et des affaires étrangères, en date du 9 décembre 2026, sur la situation des droits de l'Homme en Afghanistan, et singulièrement les droits des femmes et des filles.",
+  "summary": null,
+  "published_at": "2026-12-08T23:00:00+00:00",
+  "collected_at": "2026-12-11T21:56:21+00:00",
   "source_id": "vie-publique",
   "kind": "discours",
   "origin": "feed",
@@ -746,6 +1228,23 @@
   "origin": "feed",
   "themes": [
    "politiques-sociales"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
+  "id": "071ccea2387b632e",
+  "url": "https://www.vie-publique.fr/discours/305729-vincent-jeanbrun-09122026-rmc-info-politique-du-logement?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Interview de M. Vincent Jeanbrun, ministre de la ville et du logement, à RMC Info le 9 décembre 2026, sur le projet de loi de relance du logement.",
+  "summary": null,
+  "published_at": "2026-12-08T23:00:00+00:00",
+  "collected_at": "2026-12-11T21:56:21+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
   ],
   "feed_ids": [
    "vie-publique-discours"
@@ -3817,6 +4316,23 @@
   ],
   "feed_ids": [
    "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "6629671978f14f04",
+  "url": "https://www.vie-publique.fr/rapport/305637-le-livret-de-developpement-durable-rapport-de-la-cour-des-comptes?egn-publisher=dila_vp&egn-name=informer_rss_rapports",
+  "title": "Le livret de développement durable et solidaire - Un produit d'épargne à rapprocher de son appellation",
+  "summary": "Produit d'épargne réglementée, le régime juridique du livret de développement durable et solidaire (LDDS) est quasiment identique à celui du livret A, il ne s'en différencie que par le montant du plafond individuel d'épargne (inférieur) et sa fermeture aux personnes mineures ainsi qu'aux personnes morales. Considéré d'abord comme un instrument d'épargne de précaution par ses détenteurs, sa vocation initiale, tournée vers le financement du développement durable et solidaire, apparaît peu dans …",
+  "published_at": "2026-12-03T23:00:00+00:00",
+  "collected_at": "2026-12-11T21:56:21+00:00",
+  "source_id": "vie-publique",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-rapports"
   ]
  },
  {
