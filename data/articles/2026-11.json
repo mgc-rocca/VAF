@@ -376,6 +376,23 @@
   ]
  },
  {
+  "id": "7a2983508076c4b3",
+  "url": "https://www.modernisation.gouv.fr/presse/acces-aux-services-publics-intelligence-artificielle-et-simplification-les-priorites-de-la-future",
+  "title": "Accès aux services publics, Intelligence artificielle et Simplification : les priorités de la future DITSP",
+  "summary": "Les futures Ariane et DITSP s’associent à Inria pour accélérer le déploiement d’une IA sûre et souveraine dans les services publics Communiqué de presse virginie.bodin mar 08/12/2026 - 14:17 À l’occasion du salon Adopt AI, Walter Arnaud, directeur interministériel du numérique (DINUM, future autorité de référence de l’IA et du numérique de l’État, ARIANE), Pierre Bouillon, délégué interministériel à la transformation publique (DITP, future direction interministérielle de la transformation et …",
+  "published_at": "2026-11-27T10:10:54+00:00",
+  "collected_at": "2026-12-14T22:32:59+00:00",
+  "source_id": "ditp",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "ditp-actualites"
+  ]
+ },
+ {
   "id": "a35e4ffb9ce1b141",
   "url": "https://www.conseil-constitutionnel.fr/actualites/le-conseil-constitutionnel-a-tenu-sa-14e-audience-publique-hors-les-murs-au-tribunal-judiciaire-de",
   "title": "Le Conseil constitutionnel a tenu sa 14e audience publique hors-les-murs au tribunal judiciaire de Bobigny",
@@ -655,6 +672,23 @@
   "summary": "Conseil de la simplification pour les entreprises Le Conseil de la simplification pour les entreprises (COSPE) examine l’impact des nouvelles normes sur les entreprises et peut s’appuyer sur leur expérience du terrain dans le cadre du « test entreprises ». Vous êtes une entreprise ? Participez dès maintenant à ses consultations. virginie.bodin jeu 03/12/2026 - 17:03 Présentation du Conseil Le Conseil de la simplification pour les entreprises, institué par la loi du 26 mai 2026 de simplification …",
   "published_at": "2026-11-26T14:27:03+00:00",
   "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "ditp",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "ditp-actualites"
+  ]
+ },
+ {
+  "id": "21f592eec0f064c0",
+  "url": "https://www.modernisation.gouv.fr/presse/acces-aux-services-publics-la-ditp-met-disposition-des-acteurs-locaux-un-outil-de-cartographie",
+  "title": "Accès aux services publics : la DITP met à disposition des acteurs locaux un outil de cartographie",
+  "summary": "Les futures Ariane et DITSP s’associent à Inria pour accélérer le déploiement d’une IA sûre et souveraine dans les services publics Communiqué de presse virginie.bodin mar 08/12/2026 - 14:17 À l’occasion du salon Adopt AI, Walter Arnaud, directeur interministériel du numérique (DINUM, future autorité de référence de l’IA et du numérique de l’État, ARIANE), Pierre Bouillon, délégué interministériel à la transformation publique (DITP, future direction interministérielle de la transformation et …",
+  "published_at": "2026-11-26T14:27:03+00:00",
+  "collected_at": "2026-12-14T22:32:59+00:00",
   "source_id": "ditp",
   "kind": "actualite",
   "origin": "feed",

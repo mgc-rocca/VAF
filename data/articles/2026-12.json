@@ -1,5 +1,192 @@
 [
  {
+  "id": "51967984664a540d",
+  "url": "https://www.insee.fr/fr/statistiques/9187761",
+  "title": "Projections de population 2026 pour la France - Méthode et hypothèses",
+  "summary": null,
+  "published_at": "2026-12-14T16:00:00+00:00",
+  "collected_at": "2026-12-14T22:32:59+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "5c2d321e3d1a3e99",
+  "url": "https://www.iris-france.org/coree-du-nord-une-succession-a-trois-vitesses-vers-la-quatrieme-generation-ou-en-est-kim-ju-ae/",
+  "title": "Corée du Nord : une succession à trois vitesses vers la quatrième génération. Où en est Kim Ju-ae ?",
+  "summary": "Le présent texte est une version fortement abrégée, révisée et adaptée au lectorat français de l’étude de l’auteur consacrée aux activités publiques de Kim Ju-ae et aux perspectives de succession en Corée du Nord, publiée en novembre 2026 dans la série Sejong Policy Studies de l’Institut Sejong (n° 2026-09). Le 18 novembre 2022, lorsque la Corée du Nord a procédé à l’essai du missile balistique intercontinental (ICBM) Hwasong-17, l’attention du monde s’est naturellement portée sur le missile …",
+  "published_at": "2026-12-14T12:56:22+00:00",
+  "collected_at": "2026-12-14T22:32:59+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
+  "id": "0b2fa3dfb9f1e5a1",
+  "url": "https://www.cnil.fr/fr/conseils-risques-manipulation",
+  "title": "8 conseils de la CNIL et VIGINUM pour sensibiliser aux risques de manipulation en ligne",
+  "summary": "Sur Internet, nos traces, nos habitudes et même nos émotions peuvent être utilisées pour tenter de nous manipuler. Avant de croire, cliquer ou partager, prenons le temps de vérifier. La CNIL et VIGINUM publient 8 conseils pratiques pour faire face à cet enjeu de société.",
+  "published_at": "2026-12-14T12:00:00+00:00",
+  "collected_at": "2026-12-14T22:32:59+00:00",
+  "source_id": "cnil",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "cnil"
+  ]
+ },
+ {
+  "id": "ae5288e814251306",
+  "url": "https://institutdelors.eu/publications/repondre-en-europeens-aux-defis-industriels-du-new-defence/",
+  "title": "Répondre en Européens aux défis industriels du ‘‘New Defence’’",
+  "summary": "Plus personne ne conteste aujourd’hui l’impact transformationnel de la guerre en Ukraine sur l’industrie de défense européenne (que nous pronostiquions ici en mai 2025[1]). L’ampleur des ruptures que les opérations menées sur le théâtre ukrainien imposent à l’art de la guerre est considérable. Nos chefs militaires et nos responsables politiques s’efforcent de tirer les leçons…",
+  "published_at": "2026-12-14T11:14:13+00:00",
+  "collected_at": "2026-12-14T22:32:59+00:00",
+  "source_id": "institut-delors",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "institut-delors"
+  ]
+ },
+ {
+  "id": "fd0511630dbb6397",
+  "url": "https://www.iris-france.org/israel-le-nouveau-premier-ministre-nest-pas-un-homme-de-paix/",
+  "title": "Israël : le nouveau Premier ministre n’est pas un homme de paix",
+  "summary": "Après plusieurs semaines de tractations secrètes, de débauchages et de reniements multiples, Gadi Eisenkot a été intronisé Premier ministre de l’État d’Israël le 10 décembre 2026, par 58 voix de députés pour, 50 contre. Alors qu’aucune majorité nette ne s’était dégagée des élections législatives du 27 octobre, ce type de situation politique n’est pas exceptionnelle à Tel-Aviv pour procéder à la nomination d’un Premier ministre. La première remarque qu’il convient alors de souligner, c’est que …",
+  "published_at": "2026-12-14T11:10:00+00:00",
+  "collected_at": "2026-12-14T22:32:59+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
+  "id": "90a595a3963d37f4",
+  "url": "https://www.iris-france.org/le-multilateralisme-est-en-etat-de-mort-cerebrale/",
+  "title": "Le multilatéralisme est en état de mort cérébrale",
+  "summary": "À l’heure où les défis mondiaux se multiplient, le multilatéralisme est en net recul. Les guerres se multiplient, y compris à l’initiative de deux membres permanents du Conseil de sécurité. Leur persistance révèle moins un échec de la diplomatie qu’un échec de la force : celle-ci ne produit pas de solutions durables, mais continue pourtant d’être privilégiée. L’ONU, héritage essentiel des deux guerres mondiales et bien commun de la communauté internationale, est attaquée de toutes parts …",
+  "published_at": "2026-12-14T09:05:47+00:00",
+  "collected_at": "2026-12-14T22:32:59+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
+  "id": "c9083df7902b20d1",
+  "url": "http://www.maire-info.com/article.php?param=31389",
+  "title": "Nouveaux Contrats de territoire : des contrats moins prescriptifs que les CRTE ?",
+  "summary": "Exit les CRTE, place aux Contrats de territoire. Dans une circulaire diffusée vendredi 11 décembre, le Premier ministre détaille la philosophie de cette « nouvelle génération de contrats entre l’État et les collectivités locales » visant à faire face aux « transitions démographique, écologique et économique ... ...",
+  "published_at": "2026-12-14T00:00:00+00:00",
+  "collected_at": "2026-12-14T22:32:59+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "b4e7607710247d04",
+  "url": "http://www.maire-info.com/article.php?param=31392",
+  "title": "Violences en marge des manifestations : les aides aux entreprises prolongées",
+  "summary": "Une étude établie par le SSMSI (service de la statistique publique du ministère de l’Intérieur) vient d’être publiée et permet d’objectiver les violences commises en marge du « mouvement social et lycéen de l’automne 2026 ». Multiplication par 7 des cambriolages le 17 octobre Le ministère établit ... ...",
+  "published_at": "2026-12-14T00:00:00+00:00",
+  "collected_at": "2026-12-14T22:32:59+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "a5874f2b49b1a367",
+  "url": "http://www.maire-info.com/article.php?param=31393",
+  "title": "Budget 2027 : Sébastien Lecornu rétablit l'essentiel de l'effort réclamé aux collectivités, au grand dam des élus locaux",
+  "summary": "Les premiers arbitrages de Sébastien Lecornu sur le budget ont été dévoilés vendredi et n’ont pas de quoi réjouir les collectivités. Après avoir survécu à deux premières motions de censure, le Premier ministre a ainsi engagé en fin de semaine dernière la responsabilité de son gouvernement sur la ... ...",
+  "published_at": "2026-12-14T00:00:00+00:00",
+  "collected_at": "2026-12-14T22:32:59+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "9bc348cd39e505bf",
+  "url": "http://www.maire-info.com/article.php?param=31391",
+  "title": "Les réformes du DPE auront permis de supprimer 1,15 million de passoires thermiques d'ici 2027",
+  "summary": "Le DPE donne une note de A - pour les logements les plus performants - à G - pour les plus énergivores - en prenant en compte les caractéristiques du bâtiment, son isolation et son mode de chauffage. Sont considérés comme des passoires thermiques les logements classés F ou G. 800 000 logements énergivores de moins qu'au 1er janvier ... ...",
+  "published_at": "2026-12-14T00:00:00+00:00",
+  "collected_at": "2026-12-14T22:32:59+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "2d4a9cd70c13323b",
+  "url": "http://www.maire-info.com/article.php?param=31390",
+  "title": "Directive NIS 2 sur la cybersécurité : députés et sénateurs s'accordent sur une version finale",
+  "summary": "Le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité arrive enfin au terme d’un parcours législatif long et laborieux. Adopté au Sénat il y a plus d’un an (lire Maire info du 13 mars 2025), ce projet de loi qui transpose notamment la directive européenne « NIS ... ...",
+  "published_at": "2026-12-14T00:00:00+00:00",
+  "collected_at": "2026-12-14T22:32:59+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
   "id": "c471b44afa35d203",
   "url": "http://www.senat.fr/notice-rapport/2025/r25-733-notice.html",
   "title": "Quelles valeurs en 2050 ? Les valeurs dans le champ social - rapport d'information n° 733",
@@ -49,6 +236,24 @@
   ],
   "feed_ids": [
    "cnil"
+  ]
+ },
+ {
+  "id": "200d9b871f691379",
+  "url": "https://www.institutmontaigne.org/expressions/une-regle-budgetaire-constitutionnelle-pourquoi-pas-finalement-mais-pas-nimporte-laquelle",
+  "title": "Une règle budgétaire constitutionnelle : pourquoi pas finalement, mais pas n’importe laquelle",
+  "summary": "Emmanuel Macron a remis sur la table une idée de longue date portant la rigueur budgétaire au cœur de la Constitution. Cette \"règle d’or\" pourrait bien contraindre les prochains gouvernements au sérieux dans leur gestion des comptes publics, mais il faudra avant toute chose exiger des conditions précises à sa mise en application. Olivier Garnier revient sur cette proposition dans un texte initialement paru dans…",
+  "published_at": "2026-12-11T11:24:56+00:00",
+  "collected_at": "2026-12-14T22:32:59+00:00",
+  "source_id": "institut-montaigne",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "institutions"
+  ],
+  "feed_ids": [
+   "institut-montaigne"
   ]
  },
  {
@@ -466,6 +671,23 @@
   ]
  },
  {
+  "id": "4d4db69e3235543e",
+  "url": "https://www.institutmontaigne.org/expressions/allemagne-le-moment-illiberal",
+  "title": "Allemagne : le moment illibéral",
+  "summary": "Le candidat de l'AfD, Ulrich Siegmund, a été élu ministre-président de Saxe-Anhalt ce mardi 8 décembre 2026, devenant ainsi le premier chef d'un Land allemand issu de l'extrême droite depuis 1945. Trois ingrédients ont fait le succès du parti : la promotion d’un passé idéalisé, présenté comme un futur souhaitable, la frustration vis-à-vis des partis traditionnels et l’aspiration à davantage de radicalité. La Saxe-Anhalt peut-elle devenir le laboratoire dans lequel se prépare la prise du…",
+  "published_at": "2026-12-10T10:46:05+00:00",
+  "collected_at": "2026-12-14T22:32:59+00:00",
+  "source_id": "institut-montaigne",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-montaigne"
+  ]
+ },
+ {
   "id": "f88b1e46dafc29f0",
   "url": "https://www.hautconseilclimat.fr/actualites/le-haut-conseil-pour-le-climat-annonce-le-renouvellement-de-trois-de-ses-membres/",
   "title": "Le Haut conseil pour le climat annonce le renouvellement de trois de ses membres",
@@ -771,6 +993,23 @@
   ],
   "feed_ids": [
    "senat-rapports"
+  ]
+ },
+ {
+  "id": "ae770b156282c69d",
+  "url": "https://www.institutmontaigne.org/expressions/le-monde-vu-dailleurs-quelle-reponse-europeenne-la-strategie-descalade-de-la-russie",
+  "title": "[Le monde vu d’ailleurs] - Quelle réponse européenne à la stratégie d’escalade de la Russie ?",
+  "summary": "Cet hiver, la Russie espère briser la résistance de sa population civile, et, pour l’emporter, Moscou mise sur l’intimidation, la lassitude et la désunion des Européens. En réponse, les capitales doivent se montrer à la hauteur de leur responsabilité historique dans le soutien à l’Ukraine. Bernard Chappedelaine propose un tour d’horizon des réactions sur le continent.",
+  "published_at": "2026-12-09T16:48:21+00:00",
+  "collected_at": "2026-12-14T22:32:59+00:00",
+  "source_id": "institut-montaigne",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-montaigne"
   ]
  },
  {
@@ -6139,6 +6378,23 @@
   "summary": "Conseil de la simplification pour les entreprises Le Conseil de la simplification pour les entreprises (COSPE) examine l’impact des nouvelles normes sur les entreprises et peut s’appuyer sur leur expérience du terrain dans le cadre du « test entreprises ». Vous êtes une entreprise ? Participez dès maintenant à ses consultations. virginie.bodin jeu 03/12/2026 - 17:03 Présentation du Conseil Le Conseil de la simplification pour les entreprises, institué par la loi du 26 mai 2026 de simplification …",
   "published_at": "2026-12-01T11:21:33+00:00",
   "collected_at": "2026-12-07T10:32:51+00:00",
+  "source_id": "ditp",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "ditp-actualites"
+  ]
+ },
+ {
+  "id": "5f4484976c67138f",
+  "url": "https://www.modernisation.gouv.fr/actualites/prix-de-la-transformation-publique-valoriser-et-capitaliser-sur-les-projets-innovants-issus-des",
+  "title": "Prix de la transformation publique : valoriser et capitaliser sur les projets innovants issus des territoires",
+  "summary": "Les futures Ariane et DITSP s’associent à Inria pour accélérer le déploiement d’une IA sûre et souveraine dans les services publics Communiqué de presse virginie.bodin mar 08/12/2026 - 14:17 À l’occasion du salon Adopt AI, Walter Arnaud, directeur interministériel du numérique (DINUM, future autorité de référence de l’IA et du numérique de l’État, ARIANE), Pierre Bouillon, délégué interministériel à la transformation publique (DITP, future direction interministérielle de la transformation et …",
+  "published_at": "2026-12-01T11:21:33+00:00",
+  "collected_at": "2026-12-14T22:32:59+00:00",
   "source_id": "ditp",
   "kind": "actualite",
   "origin": "feed",
