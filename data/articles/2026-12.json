@@ -1,5 +1,229 @@
 [
  {
+  "id": "b2cdb3f561c4d65e",
+  "url": "https://www.institutmontaigne.org/expressions/g20-de-miami-le-monde-selon-donald-trump",
+  "title": "G20 de Miami : le monde selon Donald Trump",
+  "summary": "Pour Donald Trump, le G20 a été une nouvelle occasion de montrer aux puissances du monde son ambition de marquer l’agenda international. Au programme des échanges qui se sont tenus en Floride : guerre en Ukraine, intelligence artificielle et commerce international, entre autres. Michel Duclos revient sur les conclusions de cette rencontre.",
+  "published_at": "2026-12-16T14:23:05+00:00",
+  "collected_at": "2026-12-16T15:57:16+00:00",
+  "source_id": "institut-montaigne",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-montaigne"
+  ]
+ },
+ {
+  "id": "31c57dc072b38371",
+  "url": "https://www.cnil.fr/fr/fantomapp-un-an-pour-accompagner-les-jeunes",
+  "title": "FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux",
+  "summary": "Lancée par la CNIL il y a un an, l’application FantomApp s’impose comme un outil pédagogique innovant pour sensibiliser les jeunes aux enjeux de la protection des données sur les réseaux sociaux. Avec 81 000 téléchargements et un déploiement qui se poursuit en Europe, le premier bilan est encourageant.",
+  "published_at": "2026-12-16T12:00:00+00:00",
+  "collected_at": "2026-12-16T15:57:16+00:00",
+  "source_id": "cnil",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "cnil"
+  ]
+ },
+ {
+  "id": "54d958b18a848ca9",
+  "url": "https://www.iris-france.org/eisenkot-rendre-acceptable-lanormal/",
+  "title": "Eisenkot : rendre acceptable l’anormal",
+  "summary": "L’arrivée au pouvoir de Gadi Eisenkot, ancien chef d’état-major et figure de l’opposition à Benyamin Nétanyahou, marque un tournant dans la politique israélienne. Après des années de gouvernement sous Nétanyahou, son arrivée suscite un certain espoir : son gouvernement promet de renouer les relations avec les autres États critiques de la guerre menée à Gaza, décrite comme une « tragédie humaine » par le nouveau ministre des Affaires étrangères. Eisenkot a également promis une commission …",
+  "published_at": "2026-12-16T10:56:15+00:00",
+  "collected_at": "2026-12-16T15:57:16+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
+  "id": "744cd4a11b24750e",
+  "url": "https://www.ccomptes.fr/fr/publications/les-sous-prefectures",
+  "title": "Les sous-préfectures",
+  "summary": "Alors que la dernière grande réforme de la carte des arrondissements est intervenue il y a cent ans, par le décret-loi du 10 septembre 1926, la Cour des comptes publie un rapport consacré aux 232 sous-préfectures d’arrondissement. Échelon de proximité de l’État, ces administrations ont connu de profondes transformations de leurs missions, notamment sous l’effet de la dématérialisation des démarches administratives, mais leur organisation et leur maillage territorial ont été insuffisamment …",
+  "published_at": "2026-12-16T09:51:39+00:00",
+  "collected_at": "2026-12-16T15:57:16+00:00",
+  "source_id": "cour-des-comptes",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "cour-des-comptes-cour"
+  ]
+ },
+ {
+  "id": "7b75317726c2ad3f",
+  "url": "https://www.modernisation.gouv.fr/presse/4-projets-innovants-recompenses-par-le-prix-de-la-transformation-publique-au-service-de-lefficacite",
+  "title": "4 projets innovants récompensés par le Prix de la transformation publique au service de l’efficacité de l’action publique",
+  "summary": "4 projets innovants récompensés par le Prix de la transformation publique au service de l’efficacité de l’action publique Communiqué de presse virginie.bodin mer 16/12/2026 - 10:05 Ce 15 décembre, Pierre Bouillon, délégué interministériel à la transformation publique, a remis le Prix de la transformation publique aux 4 projets lauréats portés par les agents publics de PACA, d’Occitanie, de La Réunion et de Guyane. Réduction des dépenses publiques, simplification des démarches administratives …",
+  "published_at": "2026-12-16T09:05:56+00:00",
+  "collected_at": "2026-12-16T15:57:16+00:00",
+  "source_id": "ditp",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "finances-publiques",
+   "fonction-publique"
+  ],
+  "feed_ids": [
+   "ditp-actualites"
+  ]
+ },
+ {
+  "id": "db1112b6b6ee9b3b",
+  "url": "http://www.maire-info.com/article.php?param=31400",
+  "title": "Élection présidentielle 2027 : les électeurs face aux risques de manipulation en ligne",
+  "summary": "Alors que les citoyens seront appelés aux urnes dans quatre mois pour l’élection présidentielle en 2027, les préoccupations autour des risques de manipulations numériques en période électorale sont plus que jamais d’actualité. La Commission nationale de l'informatique et des libertés (Cnil) se mobilise pour sensibiliser ... ...",
+  "published_at": "2026-12-16T00:00:00+00:00",
+  "collected_at": "2026-12-16T15:57:16+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "aeffd0da7db9c53e",
+  "url": "http://www.maire-info.com/article.php?param=31403",
+  "title": "Budget pour 2027 : la colère des élus",
+  "summary": "« Du jamais vu. » David Lisnard, qui présidait hier son dernier Bureau de l’AMF avant l’élection présidentielle, puisqu’il a décidé de se mettre en réserve de la présidence de l’association du fait de sa candidature, n’a pas caché sa colère face à l’attitude du gouvernement. Alors que ... ...",
+  "published_at": "2026-12-16T00:00:00+00:00",
+  "collected_at": "2026-12-16T15:57:16+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "70bda2f5575af0d7",
+  "url": "http://www.maire-info.com/article.php?param=31401",
+  "title": "Dates de l'élection présidentielle : l'AMF demande au gouvernement une réponse rapide",
+  "summary": "La nouvelle réunion qui a eu lieu, hier soir, au ministère de l’Intérieur, n’a pas permis de faire émerger une prise de position unanime. Néanmoins, la très grande majorité des partis représentés se disent favorables à un changement des dates envisagées pour les deux tours de l’élection présidentielle ... ...",
+  "published_at": "2026-12-16T00:00:00+00:00",
+  "collected_at": "2026-12-16T15:57:16+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "641df83a9d567e44",
+  "url": "http://www.maire-info.com/article.php?param=31402",
+  "title": "Logement : de retour devant les députés, le projet de loi du gouvernement va-t-il « retirer des pouvoirs aux maires » ?",
+  "summary": "« Le texte n’est évidemment pas mort. » C’est ce qu’espérait encore le ministre du Logement, Vincent Jeanbrun, après l’échec des parlementaires, il y a deux semaines, à s’accorder sur le projet de loi de relance du logement dont l’avenir reste très indécis. Bien qu’il soit revenu hier, en ... ...",
+  "published_at": "2026-12-16T00:00:00+00:00",
+  "collected_at": "2026-12-16T15:57:16+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "24de68abea9906c9",
+  "url": "http://www.maire-info.com/article.php?param=31399",
+  "title": "La Cour des comptes préconise une diminution du nombre de sous-préfectures",
+  "summary": "Bien que « profondément enracinées dans le territoire national », les 232 sous-préfectures sont-elles trop nombreuses au regard de leurs missions ? C’est la question que posent les magistrats de la Cour des comptes, qui estiment que le modèle actuel doit être « renouvelé ». « Administrations hétérogènes ... ...",
+  "published_at": "2026-12-16T00:00:00+00:00",
+  "collected_at": "2026-12-16T15:57:16+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "a26570df63af2f90",
+  "url": "https://www.vie-publique.fr/en-bref/305771-cop-2027-sur-la-haute-mer-les-17-preconisations-du-cese?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "COP 2027 sur la haute mer : les 17 préconisations du CESE sur les océans",
+  "summary": "La première Conférence des parties (COP) sur la haute mer aura lieu du 11 au 22 janvier 2027 à New-York. Les participants devront établir les conditions de mise en œuvre de l'Accord international sur la haute mer. Le Conseil économique, social et environnemental (CESE) a publié un avis pour contribuer à une gouvernance durable des océans.",
+  "published_at": "2026-12-15T23:00:00+00:00",
+  "collected_at": "2026-12-16T15:57:16+00:00",
+  "source_id": "cese",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "cese-vie-publique-actualites",
+   "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "665d1db70d283f78",
+  "url": "https://www.vie-publique.fr/en-bref/305799-pres-de-343-000-personnes-sans-domicile-en-france-en-2025?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Près de 343 000 personnes sans domicile en France en 2025",
+  "summary": "Au printemps 2025, près de 343 000 individus sont sans domicile dans l'Hexagone selon les chiffres publiés par l'Insee le 10 décembre 2026. Parmi eux, environ 110 000 mineurs vivent dans les agglomérations de 5 000 habitants ou plus. Le point sur leur profil, leurs conditions de vie et leur parcours.",
+  "published_at": "2026-12-15T23:00:00+00:00",
+  "collected_at": "2026-12-16T15:57:16+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "12c4fd2971b8b291",
+  "url": "https://www.vie-publique.fr/questions-reponses/287893-matieres-premieres-critiques-une-question-strategique-pour-leurope?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Les matières premières critiques en cinq questions",
+  "summary": "Bauxite, lithium, tungstène, terres rares… Ces matières sont indispensables aux secteurs de la tech, de la défense, de l'énergie et à la transition écologique. L'Europe en a peu et sécuriser leur approvisionnement est une question stratégique. Tour d'horizon des enjeux autour de ces ressources en Europe et en France en cinq questions.",
+  "published_at": "2026-12-15T23:00:00+00:00",
+  "collected_at": "2026-12-16T15:57:16+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
   "id": "7c50b2f7bc962c14",
   "url": "https://institutdelors.eu/publications/moins-de-democratie-plus-de-gaz-la-nouvelle-approche-des-etats-unis-dans-les-balkans-occidentaux/",
   "title": "Moins de démocratie, plus de gaz. La nouvelle approche des États-Unis dans les Balkans occidentaux",
@@ -82,6 +306,25 @@
   ],
   "feed_ids": [
    "iris"
+  ]
+ },
+ {
+  "id": "5229fd8a2d857764",
+  "url": "https://www.modernisation.gouv.fr/simplifier-la-vie-des-usagers-et-des-agents/conseil-de-la-simplification-pour-les-entreprises/saisir-le-conseil-de-la-simplification-pour-les-entreprises",
+  "title": "Saisir le Conseil de la simplification pour les entreprises",
+  "summary": "4 projets innovants récompensés par le Prix de la transformation publique au service de l’efficacité de l’action publique Communiqué de presse virginie.bodin mer 16/12/2026 - 10:05 Ce 15 décembre, Pierre Bouillon, délégué interministériel à la transformation publique, a remis le Prix de la transformation publique aux 4 projets lauréats portés par les agents publics de PACA, d’Occitanie, de La Réunion et de Guyane. Réduction des dépenses publiques, simplification des démarches administratives …",
+  "published_at": "2026-12-15T12:45:53+00:00",
+  "collected_at": "2026-12-16T15:57:16+00:00",
+  "source_id": "ditp",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "finances-publiques",
+   "fonction-publique"
+  ],
+  "feed_ids": [
+   "ditp-actualites"
   ]
  },
  {
@@ -173,6 +416,23 @@
   ]
  },
  {
+  "id": "c93dbe54f12a2bbd",
+  "url": "https://drees.solidarites-sante.gouv.fr/sources-outils-et-enquetes/261215lesperance-de-vie-sans-incapacite",
+  "title": "L’espérance de vie sans incapacité",
+  "summary": "En France, l’espérance de vie s’allonge régulièrement. Ces années supplémentaires de vie ne sont cependant pas toutes nécessairement vécues « en bonne santé ». L’espérance de vie sans incapacité permet de mieux apprécier le bénéfice de ces années de vie additionnelles.",
+  "published_at": "2026-12-15T10:15:29+00:00",
+  "collected_at": "2026-12-16T15:57:16+00:00",
+  "source_id": "drees",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "drees"
+  ]
+ },
+ {
   "id": "c8f009444d5ed265",
   "url": "https://www.iris-france.org/le-multilateralisme/",
   "title": "Le multilatéralisme",
@@ -187,6 +447,24 @@
   ],
   "feed_ids": [
    "iris"
+  ]
+ },
+ {
+  "id": "e26264dc8d42d906",
+  "url": "https://drees.solidarites-sante.gouv.fr/communique-de-presse-jeux-de-donnees/jeux-de-donnees/261216-la-part-des-orientes-parmi-les-beneficiaires-rsa-stable-en-2025",
+  "title": "La part des orientés parmi les bénéficiaires du RSA est stable en 2025",
+  "summary": "Les données nationales et départementales, issues de l’enquête annuelle auprès des collectivités territoriales sur l’orientation et l’accompagnement des bénéficiaires du RSA (OARSA), sont actualisées avec l'ajout des données sur les bénéficiaires du RSA fin 2025.",
+  "published_at": "2026-12-15T09:10:11+00:00",
+  "collected_at": "2026-12-16T15:57:16+00:00",
+  "source_id": "drees",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "politiques-sociales",
+   "territoires"
+  ],
+  "feed_ids": [
+   "drees"
   ]
  },
  {
@@ -276,6 +554,23 @@
   ]
  },
  {
+  "id": "fdb984fb99cde3b7",
+  "url": "https://www.vie-publique.fr/discours/305797-presidence-de-la-republique-15122026-raoni-metuktire?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Communiqué de la Présidence de la République, en date du 15 décembre 2026, sur la disparition de Raoni Metuktire, un défenseur de l'Amazonie et une voix des peuples autochtones.",
+  "summary": null,
+  "published_at": "2026-12-14T23:00:00+00:00",
+  "collected_at": "2026-12-16T15:57:16+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
   "id": "cc97ed813b1aee88",
   "url": "https://www.vie-publique.fr/en-bref/305751-conference-des-nations-unies-sur-leau-quelles-avancees?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
   "title": "Conférence des Nations unies sur l'eau : des engagements sur le financement de l'accès à l'eau",
@@ -310,6 +605,23 @@
   ]
  },
  {
+  "id": "b47a911ac30353b6",
+  "url": "https://www.vie-publique.fr/discours/305792-david-amiel-15122026-tf1?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Interview de M. David Amiel, ministre de l'action et des comptes publics, à TF1 le 15 décembre 2026, sur le budget pour 2027.",
+  "summary": null,
+  "published_at": "2026-12-14T23:00:00+00:00",
+  "collected_at": "2026-12-16T15:57:16+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
   "id": "9386b4b8dcfe8848",
   "url": "https://www.vie-publique.fr/en-bref/305752-perspectives-economiques-mondiales-quelle-croissance-en-2026-2027?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
   "title": "Perspectives économiques mondiales : quelle croissance en 2026 et 2027 ?",
@@ -327,6 +639,40 @@
   ]
  },
  {
+  "id": "8ec6c233bf0fa94d",
+  "url": "https://www.vie-publique.fr/discours/305795-emmanuel-macron-15122026-politique-economique?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Conférence de presse de M. Emmanuel Macron, président de la République, sur la coopération internationale en faveur de la croissance et le conflit en Ukraine, à Miami le 15 décembre 2026.",
+  "summary": null,
+  "published_at": "2026-12-14T23:00:00+00:00",
+  "collected_at": "2026-12-16T15:57:16+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
+  "id": "8643644eae205163",
+  "url": "https://www.vie-publique.fr/discours/305784-jean-pierre-farandou-15122026-prime-noel-smic-arrets-maladie-budget-2027?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Interview de M. Jean-Pierre Farandou, ministre du travail et des solidarités, à France 2 le 15 décembre 2026, sur le versement de la prime de Noël aux bénéficiaires des minima sociaux, les arrêts maladie, le SMIC, le contrat de travail unique et la suppr",
+  "summary": null,
+  "published_at": "2026-12-14T23:00:00+00:00",
+  "collected_at": "2026-12-16T15:57:16+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
   "id": "6eded81679485b19",
   "url": "https://www.vie-publique.fr/eclairage/18661-ethique-et-neurosciences-ou-en-est?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
   "title": "Éthique et neurosciences : où en est-on ?",
@@ -341,6 +687,23 @@
   ],
   "feed_ids": [
    "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "3a38264b096eab4f",
+  "url": "https://www.vie-publique.fr/discours/305793-annie-genevard-15122026-france-info-politique-agricole?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Interview de Mme Annie Genevard, ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire, à France Info le 15 décembre 2026, sur le budget pour 2027, la politique agricole et l'élection présidentielle de 2027.",
+  "summary": null,
+  "published_at": "2026-12-14T23:00:00+00:00",
+  "collected_at": "2026-12-16T15:57:16+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
   ]
  },
  {
@@ -443,6 +806,23 @@
   ],
   "feed_ids": [
    "iris"
+  ]
+ },
+ {
+  "id": "a06f02a94a72eba1",
+  "url": "https://www.ccomptes.fr/fr/actualites/les-enseignements-des-rapports-2026-de-la-crc-grand-est-3/10-comment-investir-quand",
+  "title": "Les enseignements des rapports 2026 de la CRC Grand Est - 3/10 : Comment investir quand l'épargne se réduit ?",
+  "summary": null,
+  "published_at": "2026-12-14T08:40:29+00:00",
+  "collected_at": "2026-12-16T15:57:16+00:00",
+  "source_id": "cour-des-comptes",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "cour-des-comptes-actualites"
   ]
  },
  {
@@ -579,6 +959,40 @@
   ],
   "feed_ids": [
    "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "8e6cfa69d84e7f18",
+  "url": "https://www.vie-publique.fr/discours/305794-emmanuel-macron-14122026-politique-economique?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Déclaration de M. Emmanuel Macron, président de la République, sur la coopération internationale en faveur de la croissance, à Miami le 14 décembre 2026.",
+  "summary": null,
+  "published_at": "2026-12-13T23:00:00+00:00",
+  "collected_at": "2026-12-16T15:57:16+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
+  "id": "818bc2365b8c3d54",
+  "url": "https://www.vie-publique.fr/discours/305796-alice-rufo-14122026-justes?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Déclaration de Mme Alice Rufo, ministre déléguée auprès de la ministre des armées et des anciens combattants, en hommage aux Justes, des non-Juifs ayant risqué leur vie pour sauver des Juifs pendant la Shoah, à Paris le 14 décembre 2026.",
+  "summary": null,
+  "published_at": "2026-12-13T23:00:00+00:00",
+  "collected_at": "2026-12-16T15:57:16+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
   ]
  },
  {
@@ -994,6 +1408,23 @@
   ],
   "feed_ids": [
    "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "84398c43cf99ae03",
+  "url": "https://www.vie-publique.fr/discours/305763-jean-noel-barrot-1112202-film-la-bataille-de-gaulle?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Déclaration de M. Jean-Noël Barrot, ministre de l'Europe et des affaires étrangères, sur les relations franco-chinoises et le film \"La bataille de Gaulle\", à Pékin le 11 décembre 2026.",
+  "summary": null,
+  "published_at": "2026-12-10T23:00:00+00:00",
+  "collected_at": "2026-12-16T15:57:16+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
   ]
  },
  {
@@ -1953,6 +2384,40 @@
   ]
  },
  {
+  "id": "e20dbb17d6f140f9",
+  "url": "https://www.vie-publique.fr/rapport/305750-les-enjeux-economiques-de-l-adaptation-au-changement-climatique-dgt?egn-publisher=dila_vp&egn-name=informer_rss_rapports",
+  "title": "Les enjeux économiques de l'adaptation au changement climatique",
+  "summary": "Ce rapport de la direction générale du Trésor, croise les dimensions macroéconomiques et sectorielles, à partir d'analyses plus spécifiques sur les impacts liés à certains risques climatiques ou pour certains secteurs particulièrement exposés. Il présente les coûts de la non-adaptation et propose une analyse comparée des bénéfices individuels et collectifs des principales stratégies d'adaptation. Des évaluations transversales sur l'emploi, les inégalités ou la résilience des chaînes de valeur …",
+  "published_at": "2026-12-08T23:00:00+00:00",
+  "collected_at": "2026-12-16T15:57:16+00:00",
+  "source_id": "vie-publique",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-rapports"
+  ]
+ },
+ {
+  "id": "ca0e78dd8e644f06",
+  "url": "https://www.vie-publique.fr/rapport/305781-les-enquetes-de-tracfin-bilan-2025-tome-2?egn-publisher=dila_vp&egn-name=informer_rss_rapports",
+  "title": "Les enquêtes Tracfin : du soupçon à la transmission - Bilan 2025, tome 2",
+  "summary": "Consacré à la chronologie de l'enquête, de la déclaration de soupçon envoyée par le professionnel déclarant jusqu'à la transmission aux autorités compétentes, en passant par les différentes techniques d'enquête mises en œuvre par le Service, ce deuxième tome du rapport d'activité 2025 du Traitement du Renseignement et Action contre les Circuits FINanciers clandestins (Tracfin), propose 16 cas-types résultant d'une analyse des typologies de blanchiment de capitaux et financement du terrorisme …",
+  "published_at": "2026-12-08T23:00:00+00:00",
+  "collected_at": "2026-12-16T15:57:16+00:00",
+  "source_id": "vie-publique",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-rapports"
+  ]
+ },
+ {
   "id": "c7f401ea950daf20",
   "url": "https://www.vie-publique.fr/discours/305725-emmanuel-macron-09122026-police?egn-publisher=dila_vp&egn-name=informer_rss_discours",
   "title": "Déclaration de M. Emmanuel Macron, président de la République, sur la police, à Paris le 9 décembre 2026.",
@@ -2236,7 +2701,9 @@
   "kind": "actualite",
   "origin": "feed",
   "themes": [
-   "action-publique"
+   "action-publique",
+   "finances-publiques",
+   "fonction-publique"
   ],
   "feed_ids": [
    "ditp-actualites"
@@ -2534,6 +3001,24 @@
   ],
   "feed_ids": [
    "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "ad49d67148354685",
+  "url": "https://www.vie-publique.fr/rapport/305715-evaluation-du-centre-national-de-gestion-cng-bilan-orientations-cop?egn-publisher=dila_vp&egn-name=informer_rss_rapports",
+  "title": "Évaluation du Centre national de gestion (CNG) : bilan et orientations pour le prochain COP",
+  "summary": "À la demande de la ministre chargée de la santé, l'Inspection générale des affaires sociales (IGAS) a évalué la mise en œuvre de son contrat d'objectifs et de performance (COP) 2021-2025, apprécié les résultats obtenus et proposé des orientations pour le prochain contrat. Le rapport souligne la nécessité de mieux mettre en cohérence les ambitions assignées à l'établissement avec ses capacités réelles d'intervention et de prioriser l'amélioration de la qualité du service rendu aux usagers et aux …",
+  "published_at": "2026-12-07T23:00:00+00:00",
+  "collected_at": "2026-12-16T15:57:16+00:00",
+  "source_id": "inspections",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "inspections-vie-publique-rapports",
+   "vie-publique-rapports"
   ]
  },
  {
@@ -5356,7 +5841,9 @@
   "kind": "actualite",
   "origin": "feed",
   "themes": [
-   "action-publique"
+   "action-publique",
+   "finances-publiques",
+   "fonction-publique"
   ],
   "feed_ids": [
    "ditp-actualites"
@@ -5441,7 +5928,9 @@
   "kind": "actualite",
   "origin": "feed",
   "themes": [
-   "action-publique"
+   "action-publique",
+   "finances-publiques",
+   "fonction-publique"
   ],
   "feed_ids": [
    "ditp-actualites"
@@ -5475,7 +5964,9 @@
   "kind": "actualite",
   "origin": "feed",
   "themes": [
-   "action-publique"
+   "action-publique",
+   "finances-publiques",
+   "fonction-publique"
   ],
   "feed_ids": [
    "ditp-actualites"
@@ -6646,6 +7137,24 @@
   ]
  },
  {
+  "id": "0c4f55b4ae57594f",
+  "url": "https://www.vie-publique.fr/rapport/305717-controle-du-gie-imagerie-medicale-de-lihu-strasbourg-igas-igesr?egn-publisher=dila_vp&egn-name=informer_rss_rapports",
+  "title": "Contrôle du GIE Imagerie médicale de l'IHU Strasbourg",
+  "summary": "L'Inspection générale des affaires sociales (IGAS) et l'Inspection générale de l'éducation, du sport et de la recherche (IGÉSR) publient leur rapport de contrôle du GIE d'imagerie médicale de l'Institut hospitalo-universitaire (IHU) de Strasbourg. Cette publication est accompagnée de l'avis de la commission des suites, qui présente l'état de mise en œuvre des recommandations et des mesures de mise en conformité.La mission de contrôle a été diligentée après la déprogrammation d'examens …",
+  "published_at": "2026-12-01T23:00:00+00:00",
+  "collected_at": "2026-12-16T15:57:16+00:00",
+  "source_id": "inspections",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "inspections-vie-publique-rapports",
+   "vie-publique-rapports"
+  ]
+ },
+ {
   "id": "60aa637103da9128",
   "url": "https://institutdelors.eu/medias/politique-etrangere-le-pari-de-lanti-imperialisme/",
   "title": "Politique étrangère, le pari de l’anti-impérialisme",
@@ -7049,7 +7558,9 @@
   "kind": "actualite",
   "origin": "feed",
   "themes": [
-   "action-publique"
+   "action-publique",
+   "finances-publiques",
+   "fonction-publique"
   ],
   "feed_ids": [
    "ditp-actualites"

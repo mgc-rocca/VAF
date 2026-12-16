@@ -129,7 +129,9 @@
   "kind": "actualite",
   "origin": "feed",
   "themes": [
-   "action-publique"
+   "action-publique",
+   "finances-publiques",
+   "fonction-publique"
   ],
   "feed_ids": [
    "ditp-actualites"
@@ -386,7 +388,9 @@
   "kind": "actualite",
   "origin": "feed",
   "themes": [
-   "action-publique"
+   "action-publique",
+   "finances-publiques",
+   "fonction-publique"
   ],
   "feed_ids": [
    "ditp-actualites"
@@ -693,7 +697,9 @@
   "kind": "actualite",
   "origin": "feed",
   "themes": [
-   "action-publique"
+   "action-publique",
+   "finances-publiques",
+   "fonction-publique"
   ],
   "feed_ids": [
    "ditp-actualites"
@@ -2791,6 +2797,23 @@
   ],
   "feed_ids": [
    "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "ac04a0a31139f075",
+  "url": "https://www.ipp.eu/lipp-aux-journees-de-leconomie-2026-les-replays/",
+  "title": "L’IPP aux Journées de l’économie 2026 : les replays",
+  "summary": "L’IPP était présent à l’édition 2026 des Journées de l’économie (Jéco), organisées à Lyon du 3 au 5 novembre, avec (...) L’article L’IPP aux Journées de l’économie 2026 : les replays est apparu en premier sur Institut des politiques publiques .",
+  "published_at": "2026-11-05T14:49:27+00:00",
+  "collected_at": "2026-12-16T15:57:16+00:00",
+  "source_id": "ipp",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "ipp"
   ]
  },
  {
