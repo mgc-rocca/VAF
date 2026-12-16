@@ -1,5 +1,159 @@
 [
  {
+  "id": "c22270f65a4c254b",
+  "url": "http://www.senat.fr/rap/r26-284/r26-284.html",
+  "title": "Budget 2027 - rapport n° 284",
+  "summary": "Rapport n° 284 de Mme Christine LAVARDE, rapporteur général, fait au nom de la commission des finances, sur le projet de loi de finances pour 2027 (16 décembre 2026)",
+  "published_at": "2026-12-16T23:26:26+00:00",
+  "collected_at": "2026-12-16T23:26:26+00:00",
+  "source_id": "senat",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "senat-rapports"
+  ]
+ },
+ {
+  "id": "5e4854d031869ebf",
+  "url": "http://www.senat.fr/notice-rapport/2026/r26-278-notice.html",
+  "title": "L'accès aux soins en Guadeloupe - rapport d'information n° 278",
+  "summary": "Rapport d'information n° 278 de M. Jean SOL, Mmes Marie-Do AESCHLIMANN, Anne-Marie NÉDÉLEC, M. Olivier HENNO, Mme Marion CANALÈS et M. Dominique THÉOPHILE, fait au nom de la commission des affaires sociales : L'accès aux soins en Guadeloupe (16 décembre 2026)",
+  "published_at": "2026-12-16T23:26:26+00:00",
+  "collected_at": "2026-12-16T23:26:26+00:00",
+  "source_id": "senat",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "senat-rapports"
+  ]
+ },
+ {
+  "id": "38f390eacdf6d72f",
+  "url": "https://institutdelors.eu/publications/93889/",
+  "title": "[EN] Assessing Romania’s Competitiveness: A 2027–2035 Strategic Outlook",
+  "summary": null,
+  "published_at": "2026-12-16T19:10:47+00:00",
+  "collected_at": "2026-12-16T23:26:26+00:00",
+  "source_id": "institut-delors",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "institut-delors"
+  ]
+ },
+ {
+  "id": "fcc3ea6339df0105",
+  "url": "https://institutdelors.eu/publications/en-concluding-montenegros-eu-accession-a-race-against-time/",
+  "title": "[EN] Concluding Montenegro’s EU Accession: A Race Against Time",
+  "summary": "As Montenegro is ready to conclude membership negotiations by the end of 2026, it faces two big political problems at the finish line: a bilateral dispute with Croatia and a last-minute push by some key EU member states on limiting the veto rights of new members. Due to the EU’s internal unpredictability in 2027, this…",
+  "published_at": "2026-12-16T18:52:01+00:00",
+  "collected_at": "2026-12-16T23:26:26+00:00",
+  "source_id": "institut-delors",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "institut-delors"
+  ]
+ },
+ {
+  "id": "72eac9337666279d",
+  "url": "https://institutdelors.eu/publications/relation-ue-serbie-la-fin-de-la-stabilocratie/",
+  "title": "Relation UE-Serbie : la fin de la stabilocratie",
+  "summary": "Le 25 octobre, la liste étudiante a battu la coalition au pouvoir du président sortant Aleksandar Vučić, avec 53% des voix contre 39%. Après deux années de blocus universitaires, de mobilisations citoyennes massives à travers le pays et une participation record de près de 70% – la plus élevée depuis trente ans – cette victoire…",
+  "published_at": "2026-12-16T18:11:50+00:00",
+  "collected_at": "2026-12-16T23:26:26+00:00",
+  "source_id": "institut-delors",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "institut-delors"
+  ]
+ },
+ {
+  "id": "9ccf54e20fe46d48",
+  "url": "https://www.iris-france.org/un-monde-sans-loi-avec-gallagher-fenwick/",
+  "title": "Un monde sans loi. Avec Gallagher Fenwick",
+  "summary": "Face à l’affaiblissement des principaux organes multilatéraux, ciblés frontalement par les États-Unis de Donald Trump, la scène internationale est marquée par un recul du droit international au profit du rapport de force entre grandes puissances et d’une multiplication des conflits armés. La responsabilité des membres du Conseil de sécurité des Nations unies dans cette déliquescence est déterminante. La Russie, en envahissant son voisin ukrainien, ou les États-Unis, en enlevant le président …",
+  "published_at": "2026-12-16T16:52:18+00:00",
+  "collected_at": "2026-12-16T23:26:26+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
+  "id": "4b8e8078ca373433",
+  "url": "https://www.iris-france.org/la-convention-sur-certaines-armes-classiques-un-instrument-efficace-pour-encadrer-les-nouvelles-technologies-militaires/",
+  "title": "La Convention sur certaines armes classiques : un instrument efficace pour encadrer les nouvelles technologies militaires ?",
+  "summary": "La septième Conférence d’examen de la Convention sur certaines armes classiques (CCAC) s’est tenue à Genève du 16 au 20 novembre 2026. Elle intervient à un moment charnière de l’histoire, alors que l’intelligence artificielle et l’autonomie prennent une place croissante dans les technologies militaires et que le droit international cherche à encadrer l’utilisation de ces innovations ainsi que leurs conséquences. Mais qu’est-ce que la Convention sur certaines armes classiques ? Pourquoi …",
+  "published_at": "2026-12-16T16:48:00+00:00",
+  "collected_at": "2026-12-16T23:26:26+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
+  "id": "a1c31958d1367928",
+  "url": "https://www.iris-france.org/les-antilles-francaises-dans-la-tourmente-des-trafics-de-cocaine/",
+  "title": "Les Antilles françaises dans la tourmente des trafics de cocaïne",
+  "summary": "Le déplacement du président de la République, Emmanuel Macron, dans les Antilles françaises (Martinique, Guadeloupe, Saint-Martin) du 11 au 13 décembre 2026 est venu témoigner de l’importance accordée par le pouvoir politique à des territoires frappés par une crise sociale majeure à laquelle s’ajoute une dimension sécuritaire préoccupante. Celle-ci est liée notamment à la place centrale qu’occupent les Caraïbes dans la géopolitique du crime organisé. Ainsi, le lancement de la visite …",
+  "published_at": "2026-12-16T16:27:51+00:00",
+  "collected_at": "2026-12-16T23:26:26+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
+  "id": "bc149397bfca402b",
+  "url": "https://www.institutmontaigne.org/expressions/que-lire-cet-hiver-les-recommandations-de-linstitut-montaigne",
+  "title": "Que lire cet hiver ? Les recommandations de l'Institut Montaigne",
+  "summary": "Fin d’année oblige, l’Institut Montaigne renoue avec sa traditionnelle liste de lecture. Pour offrir, lire au coin du feu, ou pour stimuler vos discussions lors des repas de fêtes, vous trouverez ici les recommandations de nos fellows et de nos équipes. Au programme : essais politiques, décryptages économiques, récits romanesques et livre photo. De quoi comprendre le monde, ou vous en évader un peu, selon vos goûts !",
+  "published_at": "2026-12-16T15:18:13+00:00",
+  "collected_at": "2026-12-16T23:26:26+00:00",
+  "source_id": "institut-montaigne",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-montaigne"
+  ]
+ },
+ {
   "id": "b2cdb3f561c4d65e",
   "url": "https://www.institutmontaigne.org/expressions/g20-de-miami-le-monde-selon-donald-trump",
   "title": "G20 de Miami : le monde selon Donald Trump",
@@ -31,6 +185,40 @@
   ],
   "feed_ids": [
    "cnil"
+  ]
+ },
+ {
+  "id": "e13ab154fcfff97b",
+  "url": "https://www.insee.fr/fr/statistiques/9192882",
+  "title": "L’agriculture en 2026",
+  "summary": null,
+  "published_at": "2026-12-16T11:00:00+00:00",
+  "collected_at": "2026-12-16T23:26:26+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "42969dc54174ff3f",
+  "url": "https://www.insee.fr/fr/statistiques/9200790",
+  "title": "Le compte prévisionnel de l’agriculture en 2026",
+  "summary": "En 2026, d’après les estimations du compte prévisionnel de l’agriculture, la production agricole diminuerait de 0,4 % en euros courants : les volumes se retourneraient très fortement (-5,7 %), quand les prix accéléreraient nettement (+5,6 %).La production végétale diminuerait de 11,2 % en volume. Après un rebond en 2025, la majorité des productions végétales reculeraient nettement, sous l'effet des vagues de chaleur durant l’été. Les prix des végétaux augmenteraient de 13,3 %, permettant une …",
+  "published_at": "2026-12-16T11:00:00+00:00",
+  "collected_at": "2026-12-16T23:26:26+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
   ]
  },
  {
@@ -342,6 +530,23 @@
   ],
   "feed_ids": [
    "cnil"
+  ]
+ },
+ {
+  "id": "71013eaa78ce5120",
+  "url": "https://www.iris-france.org/un-g20-pour-trump-et-pour-rien/",
+  "title": "Un G20 pour Trump et pour rien | Les mardis de l’IRIS",
+  "summary": "Chaque mardi, Pascal Boniface reçoit un membre de l’équipe de recherche de l’IRIS pour décrypter un fait d’actualité internationale. Aujourd’hui, échange avec Hadjar Aouardji, directrice de la recherche à l’IRIS, autour du sommet du G20 organisé à Miami les 14 et 15 décembre 2026, sous la présidence de Donald Trump. Dans un contexte de fortes divisions internationales et de remise en cause du multilatéralisme, ce sommet illustre les difficultés croissantes à dégager des positions communes entre …",
+  "published_at": "2026-12-15T11:30:00+00:00",
+  "collected_at": "2026-12-16T23:26:26+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
   ]
  },
  {
