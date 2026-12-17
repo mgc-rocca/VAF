@@ -1,5 +1,192 @@
 [
  {
+  "id": "dbf9466fa0142af4",
+  "url": "https://www.fonction-publique.gouv.fr/toutes-les-actualites/autorisations-speciales-dabsence-un-guide-pour-mieux-comprendre-et-appliquer-les-regles",
+  "title": "Autorisations spéciales d’absence : un guide pour mieux comprendre et appliquer les règles",
+  "summary": "À l’approche de l’entrée en vigueur, le 1er janvier 2027, du nouveau cadre réglementaire relatif aux autorisations spéciales d’absence (ASA) et aux aménagements horaires liés à la parentalité et à certains événements familiaux, la DGAFP publie un guide à destination des agents publics et des employeurs des trois versants de la fonction publique. Il clarifie le régime général des ASA, quel qu’en soit le motif, et apporte des repères pour leur gestion quotidienne.",
+  "published_at": "2026-12-17T21:11:34+00:00",
+  "collected_at": "2026-12-17T21:11:34+00:00",
+  "source_id": "dgafp",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "fonction-publique"
+  ],
+  "feed_ids": [
+   "dgafp-actualites"
+  ]
+ },
+ {
+  "id": "b95883437c7aee5a",
+  "url": "https://www.assemblee-nationale.fr/17/rap-info/i3666.asp",
+  "title": "N° 3666 rapport d'information - Rapport d'information de Mme Natalia Pouzyreff sur l'activité de la délégation française au cours de l'année 2025 de l'Assemblée parlementaire de l'Organisation du Traité de l'Atlantique Nord",
+  "summary": null,
+  "published_at": "2026-12-17T17:45:00+00:00",
+  "collected_at": "2026-12-17T21:11:34+00:00",
+  "source_id": "assemblee-nationale",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "assemblee-nationale-documents"
+  ]
+ },
+ {
+  "id": "79fbac2b19ec6f06",
+  "url": "https://www.conseil-constitutionnel.fr/actualites/communique/decision-n-2026-916-dc-du-17-decembre-2026-communique-de-presse",
+  "title": "Décision n° 2026-916 DC du 17 décembre 2026 - Communiqué de presse",
+  "summary": "Statuant sur deux saisines émanant chacune d’au moins 60 députés et une saisine émanant d’au moins 60 sénateurs, le Conseil constitutionnel valide, sous deux réserves d’interprétation, certaines dispositions de l’article unique de la loi déférée qui visent à créer une présomption d’usage légal des armes par les agents de la police nationale et les militaires de la gendarmerie nationale.",
+  "published_at": "2026-12-17T16:56:12+00:00",
+  "collected_at": "2026-12-17T21:11:34+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "5f1fa2f49672e384",
+  "url": "https://www.iris-france.org/yemen-quand-les-houthis-bousculent-les-rapports-de-force-regionaux/",
+  "title": "Yémen : quand les Houthis bousculent les rapports de force régionaux",
+  "summary": "Depuis l’été 2026, la reprise des affrontements entre les Houthis et l’Arabie saoudite met fin à une période d’accalmie relative amorcée en 2022, sur fond de guerre israélo-américaine contre l’Iran et de rivalités entre Riyad et Abou Dhabi. Comment les rapports de force politiques et militaires ont-ils évolué au Yémen ? Que révèle cette escalade des capacités de défense de l’Arabie saoudite et de son autonomie stratégique ? Dans quelle mesure le renforcement des Houthis participe-t-il à la …",
+  "published_at": "2026-12-17T16:49:47+00:00",
+  "collected_at": "2026-12-17T21:11:34+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
+  "id": "d94c64565c76c738",
+  "url": "https://www.insee.fr/fr/statistiques/9193603",
+  "title": "Economie et Statistique / Economics and Statistics no 551 - 2026",
+  "summary": null,
+  "published_at": "2026-12-17T16:00:00+00:00",
+  "collected_at": "2026-12-17T21:11:34+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "eeb395a8440788ff",
+  "url": "https://institutdelors.eu/publications/en-from-candidate-to-participant-rethinking-eu-accession-by-2027/",
+  "title": "[EN] From candidate to participant: rethinking EU accession by 2027",
+  "summary": "The Jacques Delors Friends of Europe Foundation’s new report proposes a structured ‘Participant State’ status to restore credibility to EU enlargement, deliver tangible benefits before accession and prepare candidate countries and member states for full membership. With enlargement a geopolitical imperative, political blockages and prolonged uncertainty continue to undermine trust. In “From candidate to participant:…",
+  "published_at": "2026-12-17T14:49:49+00:00",
+  "collected_at": "2026-12-17T21:11:34+00:00",
+  "source_id": "institut-delors",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "institut-delors"
+  ]
+ },
+ {
+  "id": "be8f8c51b05d1786",
+  "url": "https://www.fonction-publique.gouv.fr/toutes-les-publications/guide-relatif-au-regime-des-autorisations-speciales-dabsence-dans-la-fonction-publique",
+  "title": "Guide relatif au régime des autorisations spéciales d'absence dans la fonction publique",
+  "summary": "Guide relatif au régime des autorisations spéciales d'absence dans la fonction publique brice.gonzales… jeu 17/12/2026 - 14:48 Les autorisations spéciales d'absence (ASA) permettent de prendre en compte certaines situations personnelles ou professionnelles des agents, tout en garantissant le bon fonctionnement des services. Il existe aujourd’hui une pluralité de motifs d’octroi d’ASA, prévus par des dispositions de nature juridique variée. La DGAFP publie un guide qui clarifie le régime de …",
+  "published_at": "2026-12-17T13:48:08+00:00",
+  "collected_at": "2026-12-17T21:11:34+00:00",
+  "source_id": "dgafp",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "fonction-publique"
+  ],
+  "feed_ids": [
+   "dgafp-publications"
+  ]
+ },
+ {
+  "id": "0f257fb23891d037",
+  "url": "https://www.conseil-constitutionnel.fr/actualites/la-decision-en-bref-decision-n-2026-916-dc-du-17-decembre-2026",
+  "title": "La décision en bref : décision n° 2026-916 DC du 17 décembre 2026",
+  "summary": null,
+  "published_at": "2026-12-17T13:21:26+00:00",
+  "collected_at": "2026-12-17T21:11:34+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "7c104ea957c45693",
+  "url": "https://www.conseil-constitutionnel.fr/decision/2026/2026916DC.htm",
+  "title": "Décision n° 2026-916 DC du 17 décembre 2026",
+  "summary": null,
+  "published_at": "2026-12-17T13:09:17+00:00",
+  "collected_at": "2026-12-17T21:11:34+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "34fcb7376ab16dc9",
+  "url": "https://www.iris-france.org/le-monde-au-dela-des-etats-cartographier-une-geopolitique-des-acteurs-non-etatiques/",
+  "title": "Le monde au delà des États : cartographier une géopolitique des acteurs non étatiques",
+  "summary": "L’article Le monde au delà des États : cartographier une géopolitique des acteurs non étatiques est apparu en premier sur IRIS .",
+  "published_at": "2026-12-17T12:40:18+00:00",
+  "collected_at": "2026-12-17T21:11:34+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
+  "id": "ca4f915074c45bbe",
+  "url": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-17-decembre-2026",
+  "title": "Ordre du jour de la séance plénière du 17 décembre 2026",
+  "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 17 décembre 2026 à 9&nbsp;h&nbsp;30 avec l’ordre du jour suivant&nbsp;:",
+  "published_at": "2026-12-17T12:00:00+00:00",
+  "collected_at": "2026-12-17T21:11:34+00:00",
+  "source_id": "cnil",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "cnil"
+  ]
+ },
+ {
   "id": "dbf43b171249d1e1",
   "url": "https://www.fonction-publique.gouv.fr/toutes-les-actualites/le-mecenat-de-competences-cest-une-bouffee-dair-frais-dans-la-semaine-et-un-retour-mes-fonctions-precedentes-qui-me-stimulent-beaucoup",
   "title": "« Le mécénat de compétences, c’est une bouffée d’air frais dans la semaine et un retour à mes fonctions précédentes qui me stimulent beaucoup »",
@@ -68,6 +255,23 @@
   ]
  },
  {
+  "id": "9d696ea5f6e935da",
+  "url": "https://drees.solidarites-sante.gouv.fr/sources-outils-et-enquetes/lenquete-urgences-snds-enrichissement-des-donnees-de-lenquete-urgences-2023-par-celles-du-systeme-national-des-donn%C3%A9es-de-sant%C3%A9-sdnds",
+  "title": "L’Enquête Urgences-SNDS : enrichissement des données de l’enquête Urgences 2023 par celles du système national des données de santé (SNDS)",
+  "summary": "L’enquête Urgences-SNDS (ENSU-SNDS) est un entrepôt de données de santé qui rassemble les données de l’enquête nationale Urgences (ENSU) 2023, complétées par celles du système national des données de santé (SNDS), pour étudier le parcours de soins des patients passés par les urgences.",
+  "published_at": "2026-12-17T09:22:54+00:00",
+  "collected_at": "2026-12-17T21:11:34+00:00",
+  "source_id": "drees",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "drees"
+  ]
+ },
+ {
   "id": "3b2bd725a7997820",
   "url": "https://www.modernisation.gouv.fr/actualites/le-label-services-publics-poursuit-sa-dynamique",
   "title": "Le label « Services Publics + » poursuit sa dynamique",
@@ -99,6 +303,92 @@
   ],
   "feed_ids": [
    "terra-nova"
+  ]
+ },
+ {
+  "id": "e8274f81d994714e",
+  "url": "http://www.maire-info.com/article.php?param=31408",
+  "title": "Logement : les députés adoptent le projet de loi en nouvelle lecture",
+  "summary": "L'Assemblée nationale a adopté, hier, en nouvelle lecture, le projet de loi sur le logement qui est très attendu alors que le secteur est en pleine crise. Ce texte était toutefois sur la sellette après l'échec surprise des négociations qui se sont tenues début décembre entre députés et sénateurs. Approuvé ... ...",
+  "published_at": "2026-12-17T00:00:00+00:00",
+  "collected_at": "2026-12-17T21:11:34+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "ca0e8dac69e7c01b",
+  "url": "http://www.maire-info.com/article.php?param=31406",
+  "title": "Lutte contre la corruption : des pratiques à faire évoluer dans les collectivités",
+  "summary": "[Article initialement publié sur le site Maires de France] La corruption, ce sont finalement les enfants qui en parlent le mieux ! Ils comprennent très vite quand «c’est pas juste ! ». Pour ses dix ans, l’Agence française anticorruption (AFA) est allée rencontrer les élu·es du conseil municipal des jeunes de Margny-lès-Compiègne ... ...",
+  "published_at": "2026-12-17T00:00:00+00:00",
+  "collected_at": "2026-12-17T21:11:34+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "c1f45297f0d60356",
+  "url": "http://www.maire-info.com/article.php?param=31404",
+  "title": "Budget : les associations d'élus et le Sénat se disent « trahis » par le gouvernement",
+  "summary": "En rendant compte du débat entre le président de l’AMF, le Premier ministre et le président du Sénat, en clôture du congrès 2026, Maire info qualifiait ce débat de « parenthèse enchantée » pendant laquelle « le chef du gouvernement se trouvait d’accord avec toutes les positions de l’AMF ». Mais nous ... ...",
+  "published_at": "2026-12-17T00:00:00+00:00",
+  "collected_at": "2026-12-17T21:11:34+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "b1d06e73e169b76a",
+  "url": "http://www.maire-info.com/article.php?param=31407",
+  "title": "Contrats de location de matériel informatique ou bureautique : attention aux arnaques !",
+  "summary": "Les pratiques peuvent varier, mais le modèle reste le même : des sociétés démarchent les élus des petites communes pour leur proposer des contrats de location de matériel et des contrats de maintenance du matériel loué, en faisant miroiter de substantielles économies. Un piège pour les élus La presse locale ... ...",
+  "published_at": "2026-12-17T00:00:00+00:00",
+  "collected_at": "2026-12-17T21:11:34+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "5e777f0fbc9621cf",
+  "url": "http://www.maire-info.com/article.php?param=31405",
+  "title": "Présence postale : entre contraintes budgétaires et inquiétudes des élus, un avenir encore en suspens",
+  "summary": "La Poste assure quatre missions de service public : le service universel postal, c'est-à-dire la distribution du courrier et des colis sur tout le territoire ; l’aménagement du territoire, à travers ses 17 000 points de contact ; le transport et la distribution de la presse et l’accessibilité bancaire. Marie-Ange Debon, présidente-directrice générale ... ...",
+  "published_at": "2026-12-17T00:00:00+00:00",
+  "collected_at": "2026-12-17T21:11:34+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
   ]
  },
  {
@@ -218,6 +508,23 @@
   ],
   "feed_ids": [
    "institut-delors"
+  ]
+ },
+ {
+  "id": "e735e9fd8c5202eb",
+  "url": "https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse/panoramas-de-la-drees/261217-la-protection-sociale-en-France-et-en-Europe-en-2025-edition-2026",
+  "title": "La protection sociale en France et en Europe en 2025 - Résultats des comptes de la protection sociale - Édition 2026",
+  "summary": "L’édition 2026 du Panorama sur la protection sociale en France et en Europe retrace les principaux résultats des comptes de la protection sociale (CPS) en France pour l’année 2025, avec une mise en perspective internationale. Il est complété par la diffusion, en open data, de l’ensemble des données disponibles sur les comptes de la protection sociale jusqu’en 2025.",
+  "published_at": "2026-12-16T17:03:46+00:00",
+  "collected_at": "2026-12-17T21:11:34+00:00",
+  "source_id": "drees",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "drees"
   ]
  },
  {
