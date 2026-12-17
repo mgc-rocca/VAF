@@ -1,5 +1,107 @@
 [
  {
+  "id": "dbf43b171249d1e1",
+  "url": "https://www.fonction-publique.gouv.fr/toutes-les-actualites/le-mecenat-de-competences-cest-une-bouffee-dair-frais-dans-la-semaine-et-un-retour-mes-fonctions-precedentes-qui-me-stimulent-beaucoup",
+  "title": "« Le mécénat de compétences, c’est une bouffée d’air frais dans la semaine et un retour à mes fonctions précédentes qui me stimulent beaucoup »",
+  "summary": "Fatia Ziane est instructrice en charge de l’allocation personnalisée d’autonomie (APA) à la Collectivité européenne d’Alsace. Après une carrière dévouée à l’accompagnement social, elle a décidé de renouer avec des valeurs qui l’animent en rejoignant le dispositif de mécénat de compétences. Retour dans ce témoignage sur cette expérience qui a changé son quotidien.",
+  "published_at": "2026-12-17T11:39:16+00:00",
+  "collected_at": "2026-12-17T11:39:16+00:00",
+  "source_id": "dgafp",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "fonction-publique"
+  ],
+  "feed_ids": [
+   "dgafp-actualites"
+  ]
+ },
+ {
+  "id": "082fff4335143fb8",
+  "url": "http://www.senat.fr/notice-rapport/2026/r26-275-notice.html",
+  "title": "Pilotage de la politique pénale et prévention de ses dysfonctionnements - rapport d'information n° 275",
+  "summary": "Rapport d'information n° 275 de Mme Muriel JOURDA, fait au nom de la commission des lois constitutionnelles, de législation, du suffrage universel, du Règlement et d'administration générale : Pilotage de la politique pénale et prévention de ses dysfonctionnements (16 décembre 2026)",
+  "published_at": "2026-12-17T11:39:16+00:00",
+  "collected_at": "2026-12-17T11:39:16+00:00",
+  "source_id": "senat",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "senat-rapports"
+  ]
+ },
+ {
+  "id": "2e74f6fbd963c043",
+  "url": "https://www.insee.fr/fr/statistiques/9195882",
+  "title": "Les populations de référence des communes au 1er janvier 2025",
+  "summary": "Au 1er janvier 2025, la population de la France hors Mayotte s’établit officiellement à 68 664 292 habitants. Elle augmente en moyenne de +0,41 % par an entre 2019 et 2025, un rythme proche de celui connu entre 2013 et 2019. D’une période à l’autre, la contribution du solde naturel passe de +0,29 % à +0,08 % par an. Il n’est donc plus le moteur de la croissance de la population française. Dans la continuité de sa croissance de long terme, Toulouse devient la troisième commune la plus peuplée de …",
+  "published_at": "2026-12-17T11:00:00+00:00",
+  "collected_at": "2026-12-17T11:39:16+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "8dbff6d71759df70",
+  "url": "https://www.ccomptes.fr/fr/publications/institut-hospitalo-universitaire-ihu-de-strasbourg",
+  "title": "Institut hospitalo-universitaire (IHU) de Strasbourg",
+  "summary": "La procureure générale près la Cour des comptes avait renvoyé devant la chambre du contentieux des dirigeants de l’IHU de Strasbourg, pour qu’il soit statué sur leur responsabilité au regard des infractions d’engagement de dépenses sans habilitation, d’octroi d’un avantage injustiﬁé et de fautes graves de gestion ayant causé un préjudice signiﬁcatif, respectivement réprimées par le 3° de l’article L. 131-13 et les articles L. 131-12 et L. 131-9 du code des juridictions ﬁnancières.",
+  "published_at": "2026-12-17T09:55:09+00:00",
+  "collected_at": "2026-12-17T11:39:16+00:00",
+  "source_id": "cour-des-comptes",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "cour-des-comptes-cour"
+  ]
+ },
+ {
+  "id": "3b2bd725a7997820",
+  "url": "https://www.modernisation.gouv.fr/actualites/le-label-services-publics-poursuit-sa-dynamique",
+  "title": "Le label « Services Publics + » poursuit sa dynamique",
+  "summary": "Le label « Services Publics + » poursuit sa dynamique sonia.duarte jeu 17/12/2026 - 09:36 Lancé en 2024, le label distingue les services les plus avancés dans la démarche d’amélioration continue de leur qualité de service. Deux ans après son lancement, le label « Services Publics + » mobilise des administrations volontaires et offre une reconnaissance concrète et visible de l’engagement des agents dans la qualité de service. Fondé sur une évaluation externe et indépendante, et l’écoute des …",
+  "published_at": "2026-12-17T08:36:01+00:00",
+  "collected_at": "2026-12-17T11:39:16+00:00",
+  "source_id": "ditp",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "ditp-actualites"
+  ]
+ },
+ {
+  "id": "fb1fcc5a81ab8674",
+  "url": "https://tnova.fr/ecologie/climat/entre-convaincus-ambivalents-et-sceptiques-une-nouvelle-geographie-de-lopinion-climatique/",
+  "title": "Entre convaincus, ambivalents et sceptiques : une nouvelle géographie de l’opinion climatique",
+  "summary": "Près de deux Français sur trois estiment que la transition écologique avance trop lentement. Comment expliquer, dès lors, les résistances que suscitent les politiques climatiques ? Une enquête inédite de Cluster17 pour Terra Nova distingue six profils de Français selon leur rapport à la transition écologique.",
+  "published_at": "2026-12-17T04:00:00+00:00",
+  "collected_at": "2026-12-17T11:39:16+00:00",
+  "source_id": "terra-nova",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "terra-nova"
+  ]
+ },
+ {
   "id": "c22270f65a4c254b",
   "url": "http://www.senat.fr/rap/r26-284/r26-284.html",
   "title": "Budget 2027 - rapport n° 284",
@@ -31,6 +133,40 @@
   ],
   "feed_ids": [
    "senat-rapports"
+  ]
+ },
+ {
+  "id": "bb12adf222cfb136",
+  "url": "https://www.vie-publique.fr/loi/301655-moyens-daction-de-lagrasc-et-expert-judiciaire-loi-du-16-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Loi du 16 décembre 2026 visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire",
+  "summary": "Destruction ou revente anticipée des biens saisis (dont les véhicules et les crypto-actifs), renforcement des mécanismes de confiscation des avoirs criminels, meilleure restitution des sommes saisies aux victimes d'escroquerie... La loi entend simplifier et renforcer les saisies et confiscations pénales.",
+  "published_at": "2026-12-16T23:00:00+00:00",
+  "collected_at": "2026-12-17T11:39:16+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "17ff337666482fa3",
+  "url": "https://www.vie-publique.fr/en-bref/305800-emploi-des-15-29-ans-quelle-situation-en-france-et-en-europe?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Insertion dans l'emploi des jeunes : quelle situation en France et en Europe ?",
+  "summary": "Si le taux d'emploi des jeunes en France a sensiblement progressé au cours de la dernière décennie avec le développement de l'apprentissage, il reste inférieur à la moyenne des pays européens. Un rapport du Haut Commissariat à la stratégie et au plan a observé les caractéristiques des différents dispositifs d'insertion des jeunes en Europe.",
+  "published_at": "2026-12-16T23:00:00+00:00",
+  "collected_at": "2026-12-17T11:39:16+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
   ]
  },
  {
@@ -160,6 +296,23 @@
   "summary": "Pour Donald Trump, le G20 a été une nouvelle occasion de montrer aux puissances du monde son ambition de marquer l’agenda international. Au programme des échanges qui se sont tenus en Floride : guerre en Ukraine, intelligence artificielle et commerce international, entre autres. Michel Duclos revient sur les conclusions de cette rencontre.",
   "published_at": "2026-12-16T14:23:05+00:00",
   "collected_at": "2026-12-16T15:57:16+00:00",
+  "source_id": "institut-montaigne",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-montaigne"
+  ]
+ },
+ {
+  "id": "e396fca65119e258",
+  "url": "https://www.institutmontaigne.org/expressions/la-russie-sinvite-lelysee-la-campagne-de-2022-la-fin-des-illusions",
+  "title": "[La Russie s’invite à l’Elysée] - La campagne de 2022 : la fin des illusions ?",
+  "summary": "La campagne présidentielle française de 2022 est bouleversée par l’invasion de l’Ukraine par la Russie le 24 février. Le retour de la guerre sur le continent européen vient alors s’imposer dans le débat public : si les principaux candidats condamnent l’acte de guerre de Moscou, tous ne tirent pas les conséquences du comportement révisionniste de Vladimir Poutine. Pour le Président Macron, alors en campagne, il s’agit de l’\" atteinte la plus grave à la paix, à la stabilité dans notre…",
+  "published_at": "2026-12-16T13:33:57+00:00",
+  "collected_at": "2026-12-17T11:39:16+00:00",
   "source_id": "institut-montaigne",
   "kind": "etude",
   "origin": "feed",
