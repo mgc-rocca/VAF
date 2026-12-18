@@ -66,5 +66,22 @@
   "feed_ids": [
    "institut-rousseau"
   ]
+ },
+ {
+  "id": "d585b99f289930d4",
+  "url": "http://www.conseil-etat.fr/avis-consultatifs/derniers-avis-rendus/a-l-assemblee-nationale-et-au-senat/avis-sur-une-proposition-de-loi-visant-a-reconnaitre-les-victimes-de-l-exposition-aux-essais-nucleaires-francais-et-ameliorer-leur-indemnisation",
+  "title": "Avis sur une proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et améliorer leur indemnisation",
+  "summary": null,
+  "published_at": "2026-01-08T00:00:00+00:00",
+  "collected_at": "2026-12-18T21:08:33+00:00",
+  "source_id": "conseil-etat",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-avis"
+  ]
  }
 ]

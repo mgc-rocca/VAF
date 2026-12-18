@@ -1,5 +1,39 @@
 [
  {
+  "id": "dba1a0e45b7d434d",
+  "url": "http://www.senat.fr/notice-rapport/2026/r26-265-notice.html",
+  "title": "Révision post-2030 du marché carbone européen : Les propositions de règlements et de directive relatives à la révision du marché carbone - rapport d'information n° 265",
+  "summary": "Rapport d'information n° 265 de Mme Brigitte DEVÉSA et M. Michaël WEBER, fait au nom de la commission des affaires européennes, sur la proposition de résolution sur la proposition de directive du Parlement européen et du Conseil modifiant les directives 2003/87/CE, 2003/87/CE, la décision (UE) 2015/1814 et les règlements (UE) 2015/757 et (UE) 2023/1805 : Les propositions de règlements et de directive relatives à la révision du marché carbone (10 décembre 2026)",
+  "published_at": "2026-12-18T21:08:33+00:00",
+  "collected_at": "2026-12-18T21:08:33+00:00",
+  "source_id": "senat",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "senat-rapports"
+  ]
+ },
+ {
+  "id": "3df37f248c60aae2",
+  "url": "https://www.iris-france.org/the-frozen-dragon-revisited-china-in-the-arctic-2022-2026/",
+  "title": "The Frozen Dragon Revisited: China in the Arctic, 2022-2026",
+  "summary": "On May 22, 2026, seven Arctic states, Canada, Denmark (including Greenland and the Faroe Islands), Finland, Iceland, Norway, Sweden, and the United States (US), signed a Joint Statement on Arctic Security at Helsingborg that names Russia and China explicitly as security challenges. One month prior, Washington had openly pressed for the acquisition of Greenland, in part to keep Chinese capital away from the island’s rare-earth deposits. Eight years after Beijing proclaimed itself a “near-Arctic …",
+  "published_at": "2026-12-18T17:19:10+00:00",
+  "collected_at": "2026-12-18T21:08:33+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
   "id": "1037e761865d9dc6",
   "url": "https://www.iris-france.org/les-candidats-a-la-presidentielle-et-le-conflit-au-proche-orient/",
   "title": "Les candidats à la présidentielle et le conflit au Proche-Orient",
@@ -102,6 +136,24 @@
   ]
  },
  {
+  "id": "98195f4c8969d549",
+  "url": "https://www.ccomptes.fr/fr/actualites/prix-de-these-de-la-cour-des-comptes-2027",
+  "title": "Prix de thèse de la Cour des comptes 2027",
+  "summary": null,
+  "published_at": "2026-12-18T12:56:17+00:00",
+  "collected_at": "2026-12-18T21:08:33+00:00",
+  "source_id": "cour-des-comptes",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "cour-des-comptes-actualites",
+   "cour-des-comptes-cour"
+  ]
+ },
+ {
   "id": "9de8ff2611777296",
   "url": "https://www.cnil.fr/fr/webinaire-sanction-simplifiee",
   "title": "Revoir le webinaire - La procédure de sanction simplifiée",
@@ -184,6 +236,23 @@
   ],
   "feed_ids": [
    "iris"
+  ]
+ },
+ {
+  "id": "f1292eb66ad85627",
+  "url": "https://www.ccomptes.fr/fr/actualites/rapports-dobservations-publies-par-la-chambre-regionale-des-comptes-nouvelle-aquitaine",
+  "title": "Rapports d’observations publiés par la chambre régionale des comptes Nouvelle-Aquitaine depuis septembre 2026",
+  "summary": null,
+  "published_at": "2026-12-18T10:31:47+00:00",
+  "collected_at": "2026-12-18T21:08:33+00:00",
+  "source_id": "cour-des-comptes",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "cour-des-comptes-actualites"
   ]
  },
  {
@@ -391,6 +460,91 @@
   ],
   "feed_ids": [
    "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "da4a981b41bfb5aa",
+  "url": "https://www.vie-publique.fr/loi/305805-projet-de-loi-encadrant-lacces-des-mineurs-aux-reseaux-sociaux?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Projet de loi encadrant l'accès des mineurs aux réseaux sociaux",
+  "summary": "Le texte prévoit d'interdire l'accès aux réseaux sociaux considérés \"à risque\" en raison de leurs fonctionnalités aux mineurs de moins de 15 ans. L'accès sera permis aux enfants âgés de 13 à 15 ans sur autorisation parentale. Ce texte s'appliquera jusqu'à l'entrée en application du \"EU Kids act\", récemment adopté par la Commission européenne.",
+  "published_at": "2026-12-17T23:00:00+00:00",
+  "collected_at": "2026-12-18T21:08:33+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "b53a676810407d34",
+  "url": "https://www.vie-publique.fr/en-bref/305804-ia-en-sante-un-assistant-public-prevu-en-2027?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Une IA publique de conseil en santé prévue au printemps 2027",
+  "summary": "Un rapport d'octobre 2026 pose les conditions à la mise en place d'un assistant public d'intelligence artificielle (IA) en santé dès 2027. Porté par l'assurance maladie et le ministère de la santé, l'outil permettrait d'apporter des réponses fiables aux questions de santé du grand public.",
+  "published_at": "2026-12-17T23:00:00+00:00",
+  "collected_at": "2026-12-18T21:08:33+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "8192beb32e6ac485",
+  "url": "https://www.vie-publique.fr/en-bref/305806-sous-prefectures-un-recentrage-vers-une-administration-de-missions?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Sous-préfectures : d'une administration de guichet à une administration de missions",
+  "summary": "Selon la Cour des comptes, les sous-préfectures incarnent auprès des élus locaux et des citoyens la proximité de l'État. Toutefois, face aux transformations de ses activités (dématérialisation de la délivrance des titres administratifs), la Cour recommande de passer de passer d'une administration de guichet à une administration de missions.",
+  "published_at": "2026-12-17T23:00:00+00:00",
+  "collected_at": "2026-12-18T21:08:33+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "739dfa54a8a8f4d3",
+  "url": "https://www.vie-publique.fr/loi/301915-gratuite-des-parkings-des-hopitaux-publics-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Proposition de loi visant à renforcer les garanties de gratuité et à encadrer les tarifs du stationnement dans les parkings des hôpitaux publics",
+  "summary": "La proposition de loi propose d'imposer la gratuité des parkings des établissements publics de santé pour certains patients et proches aidants ainsi que le personnel hospitalier.",
+  "published_at": "2026-12-17T23:00:00+00:00",
+  "collected_at": "2026-12-18T21:08:33+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "07672ef4453fb1ae",
+  "url": "https://www.vie-publique.fr/en-bref/305823-esperance-de-vie-sans-incapacite-65-ans-ou-en-est-en-2025?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Espérance de vie sans incapacité à 65 ans : 12,3 ans pour les femmes et 10,6 ans pour les hommes",
+  "summary": "Alors qu'en 2024, l'espérance de vie sans incapacité à 65 ans stagnait, voire était en léger recul pour les femmes, elle repart à la hausse en 2025. Selon les chiffres publiés en décembre 2026 par les services statistiques des ministères sociaux, cette espérance de vie est estimée en 2025 à 12,3 ans pour les femmes et à 10,6 ans pour les hommes.",
+  "published_at": "2026-12-17T23:00:00+00:00",
+  "collected_at": "2026-12-18T21:08:33+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
   ]
  },
  {
@@ -820,6 +974,74 @@
   ]
  },
  {
+  "id": "e8feb364d517ed0b",
+  "url": "https://www.vie-publique.fr/discours/305827-accord-france-oianm-siege-de-lorganisation-conseil-17-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Conseil des ministres du 17 décembre 2026. Accord entre la France et l'Organisation internationale pour les aides à la navigation maritime relatif au siège de l'organisation.",
+  "summary": null,
+  "published_at": "2026-12-16T23:00:00+00:00",
+  "collected_at": "2026-12-18T21:08:33+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
+  "id": "e4e37d5105686890",
+  "url": "https://www.vie-publique.fr/discours/305829-mesures-relatives-la-lutte-contre-le-dopage-conseil-17-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Conseil des ministres du 17 décembre 2026. Mesures relatives à la lutte contre le dopage.",
+  "summary": null,
+  "published_at": "2026-12-16T23:00:00+00:00",
+  "collected_at": "2026-12-18T21:08:33+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
+  "id": "e44508b22efb9e03",
+  "url": "https://www.vie-publique.fr/discours/305828-sante-protection-des-vegetaux-et-des-animaux-conseil-17-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Conseil des ministres du 17 décembre 2026. Renforcement de la protection des végétaux et lutte contre les maladies animales.",
+  "summary": null,
+  "published_at": "2026-12-16T23:00:00+00:00",
+  "collected_at": "2026-12-18T21:08:33+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
+  "id": "d892a60a62a10235",
+  "url": "https://www.vie-publique.fr/discours/305830-relevement-du-salaire-minimum-de-croissance-mayotte-conseil-17122026?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Conseil des ministres du 17 décembre 2026. Relèvement du salaire minimum de croissance à Mayotte.",
+  "summary": null,
+  "published_at": "2026-12-16T23:00:00+00:00",
+  "collected_at": "2026-12-18T21:08:33+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
   "id": "bb12adf222cfb136",
   "url": "https://www.vie-publique.fr/loi/301655-moyens-daction-de-lagrasc-et-expert-judiciaire-loi-du-16-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
   "title": "Loi du 16 décembre 2026 visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire",
@@ -837,6 +1059,91 @@
   ]
  },
  {
+  "id": "79513ee96772bcec",
+  "url": "https://www.vie-publique.fr/en-bref/305807-zone-euro-hausse-du-principal-taux-dun-quart-de-point-275?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Zone euro : la BCE relève son principal taux d'un quart de point, à 2,75%",
+  "summary": "La Banque centrale européenne (BCE) a relevé ses taux directeurs de 25 points de base à partir du 23 décembre 2026. C'est la troisième hausse des taux après juin et septembre 2026 car l'inflation se maintient toujours nettement au-dessus de la cible de 2% fixée par la BCE. Les perspectives pour l'épargne continuent cependant de s'améliorer.",
+  "published_at": "2026-12-16T23:00:00+00:00",
+  "collected_at": "2026-12-18T21:08:33+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "49eca776fac07ba2",
+  "url": "https://www.vie-publique.fr/discours/305824-acces-des-mineurs-aux-reseaux-sociaux-conseil-17-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Conseil des ministres du 17 décembre 2026. Encadrement de l'accès des mineurs aux réseaux sociaux.",
+  "summary": null,
+  "published_at": "2026-12-16T23:00:00+00:00",
+  "collected_at": "2026-12-18T21:08:33+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
+  "id": "43d6db49f237583d",
+  "url": "https://www.vie-publique.fr/discours/305831-mesures-dordre-individuel-conseil-des-ministres-17-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Conseil des ministres du 17 décembre 2026. Mesures d'ordre individuel.",
+  "summary": null,
+  "published_at": "2026-12-16T23:00:00+00:00",
+  "collected_at": "2026-12-18T21:08:33+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
+  "id": "3a8f0b2f2a90fc67",
+  "url": "https://www.vie-publique.fr/discours/305838-emmanuel-macron-17122026-ginette-kolinka?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Déclaration de M. Emmanuel Macron, président de la République, en hommage à Ginette Kolinka, une survivante de la Shoah, à Paris le 17 décembre 2026.",
+  "summary": null,
+  "published_at": "2026-12-16T23:00:00+00:00",
+  "collected_at": "2026-12-18T21:08:33+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
+  "id": "186a1fd7edb3944e",
+  "url": "https://www.vie-publique.fr/en-bref/305785-sommet-2026-du-g20-de-miami-quel-bilan?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Sommet 2026 du G20 de Miami : quel bilan ?",
+  "summary": "Du 14 au 15 décembre 2026, le sommet du G20 s'est déroulé à Miami, aux États-Unis. Bien qu'initialement axé sur la coopération économique mondiale, le sommet s'est recentré sur les questions géopolitiques.",
+  "published_at": "2026-12-16T23:00:00+00:00",
+  "collected_at": "2026-12-18T21:08:33+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
   "id": "17ff337666482fa3",
   "url": "https://www.vie-publique.fr/en-bref/305800-emploi-des-15-29-ans-quelle-situation-en-france-et-en-europe?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
   "title": "Insertion dans l'emploi des jeunes : quelle situation en France et en Europe ?",
@@ -851,6 +1158,23 @@
   ],
   "feed_ids": [
    "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "09240fbd3bf23816",
+  "url": "https://www.vie-publique.fr/discours/305825-activite-professionnelle-remuneree-famille-diplomates-conseil-17122026?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Conseil des ministres du 17 décembre 2026. Autorisation d'exercer une activité professionnelle rémunérée au profit des membres de la famille des agents diplomatiques et consulaires.",
+  "summary": null,
+  "published_at": "2026-12-16T23:00:00+00:00",
+  "collected_at": "2026-12-18T21:08:33+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
   ]
  },
  {
@@ -1211,6 +1535,41 @@
   ],
   "feed_ids": [
    "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "bfbac64f380413dd",
+  "url": "https://www.vie-publique.fr/discours/305810-laurent-panifous-16122026-budget-2027-motions-de-censure-deficit-public?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Interview de M. Laurent Panifous, ministre chargé des relations avec le Parlement, à FranceInfo le 16 décembre 2026, sur le budget 2027, les motions de censure et le maintien du déficit public à 5%.",
+  "summary": null,
+  "published_at": "2026-12-15T23:00:00+00:00",
+  "collected_at": "2026-12-18T21:08:33+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques",
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
+  "id": "befcd8be7a9e09db",
+  "url": "https://www.vie-publique.fr/discours/305809-aurore-berge-16122026-hommage-national-ginette-kolinka-antisemitisme?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Interview de Mme Aurore Bergé, chargée de l'égalité entre les femmes et les hommes et de la lutte contre les discriminations, à LCI le 16 décembre 2026, sur l'hommage national à Ginette Kolinka, la lutte contre le racisme et l'antisémitisme, les exclusio",
+  "summary": null,
+  "published_at": "2026-12-15T23:00:00+00:00",
+  "collected_at": "2026-12-18T21:08:33+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
   ]
  },
  {
