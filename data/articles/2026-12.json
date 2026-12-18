@@ -1,5 +1,142 @@
 [
  {
+  "id": "f10e6681366de55b",
+  "url": "https://www.conseil-constitutionnel.fr/actualites/ouverture-de-la-17e-edition-du-concours-georges-vedel-de-la-meilleure-plaidoirie-de-qpc",
+  "title": "Ouverture de la 17e édition du Concours Georges Vedel de la meilleure plaidoirie de QPC",
+  "summary": "Organisé sous le haut patronage du Conseil constitutionnel par le Professeur Dominique Rousseau, en partenariat avec l’Association française de droit constitutionnel, le Concours Vedel vise à récompenser les deux meilleures plaidoiries, l'une en défense, l'autre en demande, sur une question prioritaire de constitutionnalité.",
+  "published_at": "2026-12-18T11:16:45+00:00",
+  "collected_at": "2026-12-18T11:16:42+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
+  "id": "cef720c6c84446ab",
+  "url": "https://www.insee.fr/fr/statistiques/9195859",
+  "title": "La situation du commerce en 2026 (éd. décembre)",
+  "summary": null,
+  "published_at": "2026-12-18T11:15:00+00:00",
+  "collected_at": "2026-12-18T11:16:42+00:00",
+  "source_id": "insee",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "6f2217ccd1ce30ba",
+  "url": "https://www.iris-france.org/la-russie-puissance-opportuniste-face-aux-changements-climatiques-avec-florian-vidal/",
+  "title": "La Russie, puissance opportuniste face aux changements climatiques. Avec Florian Vidal",
+  "summary": "Quels sont les effets des changements climatiques sur le territoire russe ? Sont-ils porteurs d’opportunités, comme le prétend le régime russe ? Quelles postures la Russie adopte-t-elle face aux changements climatiques ? Quelle place pour l’armée dans la reconfiguration stratégique du territoire Arctique russe ? Dans ce nouvel épisode, Mathilde Jourde, responsable du programme « Climat, environnement et sécurité » à l’IRIS et co-directrice de l’Observatoire Défense et Climat, s’entretient avec …",
+  "published_at": "2026-12-18T11:07:22+00:00",
+  "collected_at": "2026-12-18T11:16:42+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
+  "id": "d64838ac9181f280",
+  "url": "https://www.institutmontaigne.org/expressions/paroles-de-candidats-pour-dominique-de-villepin-une-certaine-idee-de-la-france",
+  "title": "[Paroles de candidats] - Pour Dominique de Villepin, une certaine idée de la France",
+  "summary": "Près de 40 minutes de discours pour 4309 mots, avec la grandeur de la France comme mot d’ordre : le 20 novembre, à la Maison de l’Amérique latine, Dominique de Villepin s’est officiellement lancé dans la course à l’Élysée. À travers une mise en scène solennelle, empreinte de gravité et de références à l’Histoire, l’ancien premier ministre a tracé les grandes lignes de sa campagne. Avec la série [Paroles de candidats], Bruno Cautrès analyse les discours, les imaginaires politiques et les…",
+  "published_at": "2026-12-18T10:27:30+00:00",
+  "collected_at": "2026-12-18T11:16:42+00:00",
+  "source_id": "institut-montaigne",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "institut-montaigne"
+  ]
+ },
+ {
+  "id": "c512858c79236701",
+  "url": "https://www.i4ce.org/logement-mobilite-menages-investir-crise-energetique-climat/",
+  "title": "Logement, mobilité : Les ménages peuvent-ils investir pour faire face à la crise énergétique ?",
+  "summary": "Certains ménages sont particulièrement vulnérables face à la hausse des prix des énergies fossiles L’article Logement, mobilité : Les ménages peuvent-ils investir pour faire face à la crise énergétique ? est apparu en premier sur I4CE .",
+  "published_at": "2026-12-18T09:45:39+00:00",
+  "collected_at": "2026-12-18T11:16:42+00:00",
+  "source_id": "i4ce",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "i4ce"
+  ]
+ },
+ {
+  "id": "56045dfc482ad38a",
+  "url": "https://www.ccomptes.fr/fr/publications/lindemnisation-des-intermittents-du-spectacle",
+  "title": "L'indemnisation des intermittents du spectacle",
+  "summary": "Dix ans après la réforme qui a stabilisé les règles d’indemnisation des intermittents du spectacle, la Cour des comptes publie un rapport qui place la question du déséquilibre financier du régime dans une analyse globale de l’économie de la création et des spécificités de l’emploi culturel. Financé par l’assurance chômage selon le principe de solidarité interprofessionnelle, ce régime présente un déficit structurel qui atteint 1,35 Md€ en 2024, en hausse de 50 % depuis 2016. Ce déficit …",
+  "published_at": "2026-12-18T09:41:14+00:00",
+  "collected_at": "2026-12-18T11:16:42+00:00",
+  "source_id": "cour-des-comptes",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques",
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "cour-des-comptes-cour"
+  ]
+ },
+ {
+  "id": "00410a86fec5204a",
+  "url": "https://www.modernisation.gouv.fr/presse/accessibilite-numerique-letat-publie-la-version-beta-du-rgaa-5",
+  "title": "Accessibilité numérique : l’État publie la version bêta du RGAA 5",
+  "summary": "Le label « Services Publics + » poursuit sa dynamique sonia.duarte jeu 17/12/2026 - 09:36 Lancé en 2024, le label distingue les services les plus avancés dans la démarche d’amélioration continue de leur qualité de service. Deux ans après son lancement, le label « Services Publics + » mobilise des administrations volontaires et offre une reconnaissance concrète et visible de l’engagement des agents dans la qualité de service. Fondé sur une évaluation externe et indépendante, et l’écoute des …",
+  "published_at": "2026-12-18T09:02:05+00:00",
+  "collected_at": "2026-12-18T11:16:42+00:00",
+  "source_id": "ditp",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "ditp-actualites"
+  ]
+ },
+ {
+  "id": "0fe2334219549350",
+  "url": "https://www.iris-france.org/iran-afghanistan-tadjikistan-pourquoi-ny-a-t-il-pas-d-organisation-des-etats-persanophones/",
+  "title": "Iran, Afghanistan, Tadjikistan : pourquoi n’y a-t-il pas d’« Organisation des États persanophones » ?",
+  "summary": "Réunis à Téhéran à l’occasion du sommet de l’Organisation de coopération économique (OCE)[1], qui regroupait plusieurs dirigeants du Moyen-Orient et d’Asie centrale les 3 et 4 décembre, le président iranien Massoud Pezeshkian, son homologue tadjik Emomali Rahmon et le ministre des Affaires étrangères afghan de facto[2], Amir Khan Muttaqi, ont été filmés devisant ensemble, sans interprète, en persan. Cette image, dont le caractère public semble n’avoir rien de fortuit, a de quoi surprendre …",
+  "published_at": "2026-12-18T08:30:00+00:00",
+  "collected_at": "2026-12-18T11:16:42+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
   "id": "dbf9466fa0142af4",
   "url": "https://www.fonction-publique.gouv.fr/toutes-les-actualites/autorisations-speciales-dabsence-un-guide-pour-mieux-comprendre-et-appliquer-les-regles",
   "title": "Autorisations spéciales d’absence : un guide pour mieux comprendre et appliquer les règles",
@@ -1078,6 +1215,23 @@
   ],
   "feed_ids": [
    "assemblee-nationale-finances"
+  ]
+ },
+ {
+  "id": "191d5884f3f41c05",
+  "url": "https://www.ccomptes.fr/fr/actualites/les-enseignements-des-rapports-2026-de-la-crc-grand-est-4/10-comment-apprecier-les",
+  "title": "Les enseignements des rapports 2026 de la CRC Grand Est - 4/10 : Comment apprécier les résultats d'une association subventionnée ?",
+  "summary": null,
+  "published_at": "2026-12-15T10:24:27+00:00",
+  "collected_at": "2026-12-18T11:16:42+00:00",
+  "source_id": "cour-des-comptes",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "cour-des-comptes-actualites"
   ]
  },
  {
