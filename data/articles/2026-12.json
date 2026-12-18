@@ -1,5 +1,141 @@
 [
  {
+  "id": "1037e761865d9dc6",
+  "url": "https://www.iris-france.org/les-candidats-a-la-presidentielle-et-le-conflit-au-proche-orient/",
+  "title": "Les candidats à la présidentielle et le conflit au Proche-Orient",
+  "summary": "À l’occasion des auditions présidentielles organisées par l’Association de la presse diplomatique française et rapportées par Le Figaro le 17 décembre 2026, les candidats à l’élection présidentielle ont été interrogés sur leurs positions concernant le conflit israélo-palestinien. Marine Le Pen, Jean-Luc Mélenchon, Raphaël Glucksmann, Bruno Retailleau, Édouard Philippe et David Lisnard affichent des positions différentes sur la reconnaissance de l’État palestinien, les relations avec Israël et …",
+  "published_at": "2026-12-18T16:31:45+00:00",
+  "collected_at": "2026-12-18T16:49:03+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
+  "id": "8f897f1adbe42159",
+  "url": "https://www.iris-france.org/desordre-mondial-rupture-ou-transition/",
+  "title": "(Dés)ordre mondial : rupture ou transition ?",
+  "summary": "Conçu en 1945 pour prévenir les conflits et juger les crimes, le système multilatéral incarné par l’Organisation des Nations unies (ONU) traverse une crise profonde. Paralysie du Conseil de sécurité, violations répétées du droit international et essor de cénacles concurrents en ont progressivement sapé l’efficacité comme la légitimité. Sous le second mandat de Donald Trump, l’offensive états-unienne menée contre le multilatéralisme onusien, que Washington avait pourtant contribué à édifier, est …",
+  "published_at": "2026-12-18T15:30:54+00:00",
+  "collected_at": "2026-12-18T16:49:03+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
+  "id": "6b68bdcd281355de",
+  "url": "https://drees.solidarites-sante.gouv.fr/communique-de-presse-jeux-de-donnees/jeux-de-donnees/261218leffectif-total-de-personnel-departemental-de-l%27action-sociale-et-m%C3%A9dico-sociale-se-stabilise-en-2025",
+  "title": "L’effectif total de personnel départemental de l’action sociale et médico-sociale se stabilise en 2025, tandis que l’effectif des personnels médicaux poursuit sa baisse",
+  "summary": "Les données relatives aux effectifs du personnel départemental de l’action sociale et médico-sociale en 2025 et en séries longues sont disponibles aux niveaux national et départemental. Elles sont issues de l’enquête Aide sociale menée auprès des départements.",
+  "published_at": "2026-12-18T15:13:42+00:00",
+  "collected_at": "2026-12-18T16:49:03+00:00",
+  "source_id": "drees",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "drees"
+  ]
+ },
+ {
+  "id": "dcd6c654c5ee0e6d",
+  "url": "https://drees.solidarites-sante.gouv.fr/communique-de-presse-jeux-de-donnees/jeux-de-donnees/261218_activite-de-PMI",
+  "title": "Activité de PMI : recul des consultations infantiles et maternelles dans un contexte de diminution de la natalité",
+  "summary": "Ces données nationales et départementales sont issus du volet protection maternelle et infantile (PMI) de l’enquête annuelle Aide sociale. Elles concernent l’activité et les personnels des services départementaux, ainsi que l’offre d’accueil du jeune enfant en 2025.",
+  "published_at": "2026-12-18T14:35:51+00:00",
+  "collected_at": "2026-12-18T16:49:03+00:00",
+  "source_id": "drees",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "drees"
+  ]
+ },
+ {
+  "id": "f24b9c568894b2f2",
+  "url": "https://drees.solidarites-sante.gouv.fr/communique-de-presse-jeux-de-donnees/jeux-de-donnees/une-augmentation-des-depenses-brutes-daide-sociale-de-2%2C9%25-en-2025-hors-APA-en-etablissement",
+  "title": "Une augmentation des dépenses brutes d’aide sociale de 2,9 % en 2025, hors APA en établissement",
+  "summary": "Les données provisoires sur les dépenses d’aide sociale des départements en 2025, ainsi que des séries longues, au niveau national, sont disponibles. Elles sont issues de l’enquête Aide sociale menée auprès des départements. Les données définitives pour 2025, aux niveaux national et départemental, seront diffusées au printemps 2027.",
+  "published_at": "2026-12-18T14:21:58+00:00",
+  "collected_at": "2026-12-18T16:49:03+00:00",
+  "source_id": "drees",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "drees"
+  ]
+ },
+ {
+  "id": "d17af76ba13429fb",
+  "url": "https://drees.solidarites-sante.gouv.fr/communique-de-presse-jeux-de-donnees/jeux-de-donnees/261218_mineurs-et-jeunes-majeurs-confies-ASE",
+  "title": "3 % des mineurs et jeunes majeurs confiés à l’aide sociale à l’enfance sont en attente d’un lieu d’accueil fin 2025",
+  "summary": "Ces données définitives portent sur les bénéficiaires de l’aide sociale à l’enfance (ASE) fin 2025, accompagnées de séries longues. Ces données sont issues de l’enquête Aide sociale menée auprès des départements. Elles complètent les résultats provisoires publiés en septembre dernier et comportent de nouveaux indicateurs nationaux sur les bénéficiaires en attente de la mise en œuvre de leur mesure d’accueil (par tranche d’âge), l’accueil durable et bénévole, le placement éducatif à domicile …",
+  "published_at": "2026-12-18T14:20:49+00:00",
+  "collected_at": "2026-12-18T16:49:03+00:00",
+  "source_id": "drees",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "drees"
+  ]
+ },
+ {
+  "id": "9de8ff2611777296",
+  "url": "https://www.cnil.fr/fr/webinaire-sanction-simplifiee",
+  "title": "Revoir le webinaire - La procédure de sanction simplifiée",
+  "summary": "La CNIL vous propose de décrypter un sujet ou une actualité en lien avec la protection des données à travers&nbsp;une série de webinaires. Retrouvez ce nouvel épisode consacré à la procédure de sanction simplifiée.",
+  "published_at": "2026-12-18T12:00:00+00:00",
+  "collected_at": "2026-12-18T16:49:03+00:00",
+  "source_id": "cnil",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "cnil"
+  ]
+ },
+ {
+  "id": "06b66d76e2448413",
+  "url": "https://www.cnil.fr/fr/cepd-avis-donnees-infractions-penales",
+  "title": "Actualité du CEPD : avis sur les données d’infractions pénales et approbation des critères de certification « sous-traitant » de la CNIL",
+  "summary": "Les 15 et 16 décembre 2026, le Comité européen de la protection des données (CEPD) a adopté un avis sur l’article&nbsp;10 du RGPD à la suite d’une demande adressée au CEPD par l’autorité suédoise et a approuvé les critères de certification «&nbsp;sous-traitant&nbsp;» élaborés par la CNIL en tant que label européen de protection des données.",
+  "published_at": "2026-12-18T12:00:00+00:00",
+  "collected_at": "2026-12-18T16:49:03+00:00",
+  "source_id": "cnil",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "cnil"
+  ]
+ },
+ {
   "id": "f10e6681366de55b",
   "url": "https://www.conseil-constitutionnel.fr/actualites/ouverture-de-la-17e-edition-du-concours-georges-vedel-de-la-meilleure-plaidoirie-de-qpc",
   "title": "Ouverture de la 17e édition du Concours Georges Vedel de la meilleure plaidoirie de QPC",
@@ -65,6 +201,23 @@
   ],
   "feed_ids": [
    "institut-montaigne"
+  ]
+ },
+ {
+  "id": "491c7854d382b30c",
+  "url": "https://drees.solidarites-sante.gouv.fr/communique-de-presse-jeux-de-donnees/jeux-de-donnees/261218-aide-sociale-departementale-mise-disposition-donnees-2025",
+  "title": "L’aide sociale départementale : mise à disposition des données 2025",
+  "summary": "Les données sur l’aide sociale des départements en 2025 et en séries longues sont mises à disposition. Ces résultats, départementaux et nationaux, sont issus de l’enquête Aide sociale de la Drees réalisée chaque année auprès des départements. Ils portent sur les aides sociales accordées aux personnes âgées ou handicapées, les mesures d’aide sociale à l’enfance (ASE) ainsi que l’activité dans les services de protection maternelle et infantile (PMI). Ils comprennent aussi les effectifs du …",
+  "published_at": "2026-12-18T10:02:09+00:00",
+  "collected_at": "2026-12-18T16:49:03+00:00",
+  "source_id": "drees",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "drees"
   ]
  },
  {
@@ -134,6 +287,110 @@
   ],
   "feed_ids": [
    "iris"
+  ]
+ },
+ {
+  "id": "dcb8ebe86ea437d0",
+  "url": "http://www.maire-info.com/article.php?param=31414",
+  "title": "Maire info prend des vacances",
+  "summary": "La parution quotidienne de Maire info sera interrompue pendant les congés de fin d'année. La rédaction donne rendez-vous à ses lecteurs le lundi 4 janvier et souhaite à tous d'excellentes fêtes de fin d'année ! ...",
+  "published_at": "2026-12-18T00:00:00+00:00",
+  "collected_at": "2026-12-18T16:49:03+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "dad224826b4ec746",
+  "url": "http://www.maire-info.com/article.php?param=31410",
+  "title": "Accès aux soins en Guadeloupe : de graves difficultés mais des atouts à exploiter",
+  "summary": "Les difficultés d'accès aux soins en Guadeloupe ne se résument pas uniquement à « un enjeu de démographie médicale ». D’autres problématiques structurelles « qui tendent à se renforcer mutuellement » aggravent la situation dans l’archipel. C’est ce que constate la commission des affaires sociales ... ...",
+  "published_at": "2026-12-18T00:00:00+00:00",
+  "collected_at": "2026-12-18T16:49:03+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "746fd5805bb0200b",
+  "url": "http://www.maire-info.com/article.php?param=31412",
+  "title": "Le projet de loi « police municipale » sera débattu à l'Assemblée nationale le 11 janvier",
+  "summary": "Depuis le début des années 2020, les communes allouent un budget toujours plus important aux polices municipales. Les quelque 3 700 communes qui ont choisi d’en avoir une consacrent désormais presque 4 % de leur budget de fonctionnement à ce poste. Des dépenses en hausse constante D’après les données compilées par l’Observatoire ... ...",
+  "published_at": "2026-12-18T00:00:00+00:00",
+  "collected_at": "2026-12-18T16:49:03+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "709bb87d3c73b942",
+  "url": "http://www.maire-info.com/article.php?param=31409",
+  "title": "Cybersécurité : la vigilance est de mise pour les communes à l'approche des fêtes de fin d'année",
+  "summary": "Ce n’est plus un secret : les collectivités sont des cibles de plus en plus privilégiées par les cybercriminels. Et la période des fêtes de fin d’année s’avère être une véritable fenêtre de tir pour les cybercriminels. Malheureusement, les exemples ne manquent pas : la municipalité de Lens a été ... ...",
+  "published_at": "2026-12-18T00:00:00+00:00",
+  "collected_at": "2026-12-18T16:49:03+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "261a8ad255bc2074",
+  "url": "http://www.maire-info.com/article.php?param=31411",
+  "title": "Ce que contient finalement le budget 2027 : du FCTVA à la CPEB, en passant par la DGF et l'Anru 3",
+  "summary": "La France devrait avoir un budget pour l’année 2027 d’ici ce soir. À quatre mois de l'élection présidentielle, l'adoption définitive des projets de loi de finances (PLF) et de financement de la Sécurité sociale (PLFSS) devrait donc être actée par les députés après l’examen, en fin d’après-midi, ... ...",
+  "published_at": "2026-12-18T00:00:00+00:00",
+  "collected_at": "2026-12-18T16:49:03+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques",
+   "politiques-sociales",
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "25d00baa37c45282",
+  "url": "http://www.maire-info.com/article.php?param=31413",
+  "title": "Le texte permettant la création de nouvelles licences IV dans les communes rurales proche de son adoption définitive",
+  "summary": "La proposition de loi permettant de créer de nouvelles licences IV dans les petites communes est quasiment en fin de parcours : après le compromis trouvé, mardi 15 décembre, par la commission mixte paritaire, il ne reste plus qu’à adopter formellement ce texte à l’Assemblée nationale et au Sénat. Destinée à lutte contre ... ...",
+  "published_at": "2026-12-18T00:00:00+00:00",
+  "collected_at": "2026-12-18T16:49:03+00:00",
+  "source_id": "maire-info",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "territoires"
+  ],
+  "feed_ids": [
+   "maire-info-quotidien"
   ]
  },
  {
@@ -2654,6 +2911,23 @@
   ],
   "feed_ids": [
    "maire-info-quotidien"
+  ]
+ },
+ {
+  "id": "1ad9314696f05dde",
+  "url": "http://www.conseil-etat.fr/avis-consultatifs/derniers-avis-rendus/au-gouvernement/avis-sur-un-projet-de-loi-encadrant-l-acces-des-mineurs-aux-reseaux-sociaux",
+  "title": "Avis sur un projet de loi encadrant l’accès des mineurs aux réseaux sociaux",
+  "summary": null,
+  "published_at": "2026-12-10T00:00:00+00:00",
+  "collected_at": "2026-12-18T16:49:03+00:00",
+  "source_id": "conseil-etat",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-avis"
   ]
  },
  {
