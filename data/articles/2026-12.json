@@ -1,5 +1,73 @@
 [
  {
+  "id": "8248c8a68a2e035c",
+  "url": "https://www.ccomptes.fr/fr/publications/note-thematique-la-politique-de-lenseignement-superieur",
+  "title": "Note thématique - La politique de l’enseignement supérieur",
+  "summary": "Activer de nouveaux leviers pour former les talents de demain Alors que l’orientation des étudiants, les conditions d’accès à l’enseignement supérieur et le financement des universités sont au cœur du débat public, la Cour des comptes, dans le cadre de sa série de notes sur les enjeux structurels pour la France, en consacre une nouvelle à la politique de l’enseignement supérieur. La massification des effectifs, l’essor de l’apprentissage et le développement du secteur privé ont profondément …",
+  "published_at": "2026-12-21T12:56:15+00:00",
+  "collected_at": "2026-12-21T12:56:13+00:00",
+  "source_id": "cour-des-comptes",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "cour-des-comptes-cour"
+  ]
+ },
+ {
+  "id": "a74e7e00209f6adb",
+  "url": "https://www.iris-france.org/defense-japonaise-le-tournant-strategique-du-gouvernement-takaichi/",
+  "title": "Défense japonaise : le tournant stratégique du gouvernement Takaichi",
+  "summary": "Dans un Indo-Pacifique sous tension, Tokyo engage une nouvelle phase de renforcement de ses capacités de défense. La révision de ses documents stratégiques confirme la priorité accordée aux frappes à distance, aux technologies autonomes et à la consolidation de l’industrie de défense, tout en ouvrant la réflexion sur l’acquisition de sous-marins à propulsion nucléaire. Le 18 décembre 2026, le gouvernement de Sanae Takaichi a adopté une révision anticipée des trois principaux documents encadrant …",
+  "published_at": "2026-12-21T09:26:53+00:00",
+  "collected_at": "2026-12-21T12:56:13+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
+  "id": "6d3deb323fa70926",
+  "url": "https://www.iris-france.org/jai-lu-oceans-le-nouveau-partage-du-monde-de-guillaume-pitron/",
+  "title": "J’ai lu…« Océans, Le nouveau partage du monde » de Guillaume Pitron",
+  "summary": "À l’occasion de la parution de Océans : Le nouveau partage du monde (Les Liens qui libèrent), Pascal Boniface reçoit Guillaume Pitron, journaliste, auteur et chercheur associé à l’IRIS, pour un échange consacré à l’industrialisation des océans. Il analyse la compétition pour l’exploitation des ressources des fonds marins, rendue possible par les progrès technologiques, et l’émergence d’entreprises privées dont le pouvoir et les capacités d’action concurrencent désormais ceux des États …",
+  "published_at": "2026-12-21T09:03:38+00:00",
+  "collected_at": "2026-12-21T12:56:13+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
+  "id": "2710c3aef5778211",
+  "url": "https://www.vie-publique.fr/en-bref/305822-lue-adopte-un-22e-paquet-de-sanctions-lencontre-de-la-russie?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "L'UE adopte une 22e série de sanctions à l'encontre de la Russie",
+  "summary": "Le Conseil de l'Union européenne (UE) a adopté le 17 décembre 2026 une 22e série de mesures restrictives afin de maintenir la pression sur la Russie. L'objectif poursuivi est d'inciter la Russie à s'engager dans des discussions de paix et à mettre fin à la guerre en Ukraine.",
+  "published_at": "2026-12-20T23:00:00+00:00",
+  "collected_at": "2026-12-21T12:56:13+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
   "id": "dba1a0e45b7d434d",
   "url": "http://www.senat.fr/notice-rapport/2026/r26-265-notice.html",
   "title": "Révision post-2030 du marché carbone européen : Les propositions de règlements et de directive relatives à la révision du marché carbone - rapport d'information n° 265",
@@ -630,6 +698,24 @@
   ],
   "feed_ids": [
    "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "23042699e0a17767",
+  "url": "https://www.ccomptes.fr/fr/actualites/participez-au-premier-rendez-vous-citoyen-de-la-cour-des-comptes-le-23-janvier",
+  "title": "Participez au premier rendez-vous citoyen de la Cour des comptes, le 23 janvier",
+  "summary": null,
+  "published_at": "2026-12-17T15:22:16+00:00",
+  "collected_at": "2026-12-21T12:56:13+00:00",
+  "source_id": "cour-des-comptes",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "cour-des-comptes-actualites",
+   "cour-des-comptes-cour"
   ]
  },
  {
@@ -1831,6 +1917,23 @@
   ],
   "feed_ids": [
    "assemblee-nationale-finances"
+  ]
+ },
+ {
+  "id": "8b4aafcad0ba9d59",
+  "url": "https://www.ccomptes.fr/fr/actualites/les-enseignements-des-rapports-2026-de-la-crc-grand-est-5/10-comment-mieux-anticiper",
+  "title": "Les enseignements des rapports 2026 de la CRC Grand Est - 5/10 : Comment mieux anticiper l'entretien du patrimoine ?",
+  "summary": null,
+  "published_at": "2026-12-15T10:37:48+00:00",
+  "collected_at": "2026-12-21T12:56:13+00:00",
+  "source_id": "cour-des-comptes",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "cour-des-comptes-actualites"
   ]
  },
  {
