@@ -1,5 +1,22 @@
 [
  {
+  "id": "e20b39bac86cab04",
+  "url": "https://www.iris-france.org/quitus-diplomatique-pour-eisenkot/",
+  "title": "Quitus diplomatique pour Eisenkot",
+  "summary": "Samedi 19 décembre, de violents heurts ont opposé manifestants et policiers à Tel-Aviv lors d’un rassemblement contre le gouvernement de Gadi Eisenkot, organisé à l’initiative de Benyamin Nétanyahou. Des slogans racistes visant les Palestiniens ont notamment été scandés par certains des partisans de l’ancien Premier ministre, qui cherche depuis l’arrivée au pouvoir d’Eisenkot, le 27 octobre 2026, à déstabiliser sa nouvelle coalition. Pourtant, ces tentatives semblent jusqu’ici avoir l’effet …",
+  "published_at": "2026-12-21T16:10:22+00:00",
+  "collected_at": "2026-12-21T23:34:08+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
   "id": "8248c8a68a2e035c",
   "url": "https://www.ccomptes.fr/fr/publications/note-thematique-la-politique-de-lenseignement-superieur",
   "title": "Note thématique - La politique de l’enseignement supérieur",
@@ -14,6 +31,40 @@
   ],
   "feed_ids": [
    "cour-des-comptes-cour"
+  ]
+ },
+ {
+  "id": "f7e4f9e03e2cc2e6",
+  "url": "https://www.cnil.fr/fr/approbation-certification-sous-traitant-rgpd",
+  "title": "Approbation de la certification européenne « Sous-traitant RGPD », le futur label de confiance fondé sur un référentiel commun",
+  "summary": "Le Comité européen de la protection des données (CEPD) vient d’approuver une certification destinée aux sous-traitants établis en Europe. Cette certification, initiée par la CNIL, a vocation à devenir une marque de confiance européenne, gage de conformité au RGPD.",
+  "published_at": "2026-12-21T12:00:00+00:00",
+  "collected_at": "2026-12-21T23:34:08+00:00",
+  "source_id": "cnil",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "cnil"
+  ]
+ },
+ {
+  "id": "5330946362429675",
+  "url": "https://www.conseil-constitutionnel.fr/actualites/attribution-du-prix-de-these-2026-du-conseil-constitutionnel",
+  "title": "Attribution du Prix de thèse 2026 du Conseil constitutionnel",
+  "summary": "Le trentième jury d'attribution du prix de thèse du Conseil constitutionnel s'est réuni le 17 décembre 2026. Présidé par M. Richard Ferrand, Président du Conseil constitutionnel, le jury a décerné le prix de thèse du Conseil constitutionnel 2026 à M. Merwane Benrahou pour sa thèse intitulée « Le secret dans les procédures de contrôle de la constitutionnalité des lois. Étude sur le Conseil constitutionnel », soutenue devant l’Université Paris 1 Panthéon Sorbonne sous la direction de la …",
+  "published_at": "2026-12-21T10:49:54+00:00",
+  "collected_at": "2026-12-21T23:34:08+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
   ]
  },
  {
@@ -51,6 +102,23 @@
   ]
  },
  {
+  "id": "7a2e87ca2399ad89",
+  "url": "https://www.conseil-constitutionnel.fr/actualites/appel-a-candidature-pour-le-prix-de-these-2027-du-conseil-constitutionnel",
+  "title": "Appel à candidature pour le Prix de thèse 2027 du Conseil constitutionnel",
+  "summary": "Créé en 1997, le prix de thèse du Conseil constitutionnel, qui fête cette année son 30ᵉ anniversaire, est l’un des plus anciens prix décernés par une institution publique.",
+  "published_at": "2026-12-21T08:22:55+00:00",
+  "collected_at": "2026-12-21T23:34:08+00:00",
+  "source_id": "conseil-constitutionnel",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-constitutionnel-actualites"
+  ]
+ },
+ {
   "id": "2710c3aef5778211",
   "url": "https://www.vie-publique.fr/en-bref/305822-lue-adopte-un-22e-paquet-de-sanctions-lencontre-de-la-russie?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
   "title": "L'UE adopte une 22e série de sanctions à l'encontre de la Russie",
@@ -65,6 +133,40 @@
   ],
   "feed_ids": [
    "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "23eaa3309c7e60a4",
+  "url": "https://www.vie-publique.fr/en-bref/305840-populations-de-reference-les-chiffres-pour-2027?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Populations de référence : les chiffres pour 2027",
+  "summary": "Chaque année, l'Institut national de la statistique et des études économiques (Insee) publie les chiffres de la population française, commune par commune. Les chiffres des populations de référence 2025, publiés le 17 décembre 2026, servent notamment pour le calcul des dotations de l'État aux communes ou du nombre de conseillers municipaux.",
+  "published_at": "2026-12-20T23:00:00+00:00",
+  "collected_at": "2026-12-21T23:34:08+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "14282345a91e20a8",
+  "url": "https://www.vie-publique.fr/discours/305851-jean-noel-barrot-20122026-relations-france-israel-et-proche-orient?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Déclaration de M. Jean Noël-Barrot, ministre de l'Europe et des affaires étrangères, sur les relations entre la France et Israël et la situation au Proche-Orient, Jérusalem le 20 décembre 2026.",
+  "summary": null,
+  "published_at": "2026-12-19T23:00:00+00:00",
+  "collected_at": "2026-12-21T23:34:08+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
   ]
  },
  {
@@ -599,6 +701,23 @@
   ]
  },
  {
+  "id": "69fb5e558e2aa4d9",
+  "url": "https://www.vie-publique.fr/discours/305849-sebastien-lecornu-18122026-adoption-definitive-des-budgets-2027?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Déclaration de M. Sébastien Lecornu, Premier ministre, en réponse aux quatre motions de censure, sur l'adoption définitive des budgets 2027 de l'État et de la sécurité sociale, Paris le 18 décembre 2026.",
+  "summary": null,
+  "published_at": "2026-12-17T23:00:00+00:00",
+  "collected_at": "2026-12-21T23:34:08+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "politiques-sociales"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
   "id": "07672ef4453fb1ae",
   "url": "https://www.vie-publique.fr/en-bref/305823-esperance-de-vie-sans-incapacite-65-ans-ou-en-est-en-2025?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
   "title": "Espérance de vie sans incapacité à 65 ans : 12,3 ans pour les femmes et 10,6 ans pour les hommes",
@@ -1077,6 +1196,23 @@
   ]
  },
  {
+  "id": "e569648cc28726fe",
+  "url": "https://www.vie-publique.fr/discours/305845-catherine-pegard-17122026-bilan-de-la-politique-culturelle-sur-10-ans?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Déclaration de Mme Catherine Pégard, ministre de la culture, sur le bilan de la politique culturelle menée au cours des dix dernières années notamment en ce qui concerne l'indemnisation des intermittents du spectacle, Paris le 17 décembre 2026.",
+  "summary": null,
+  "published_at": "2026-12-16T23:00:00+00:00",
+  "collected_at": "2026-12-21T23:34:08+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
   "id": "e4e37d5105686890",
   "url": "https://www.vie-publique.fr/discours/305829-mesures-relatives-la-lutte-contre-le-dopage-conseil-17-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_discours",
   "title": "Conseil des ministres du 17 décembre 2026. Mesures relatives à la lutte contre le dopage.",
@@ -1244,6 +1380,23 @@
   ],
   "feed_ids": [
    "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "16307215485306bc",
+  "url": "https://www.vie-publique.fr/discours/305835-mathieu-lefevre-17122026-projet-de-loi-acces-des-mineurs-reseaux-sociaux?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Conférence de presse de M. Mathieu Lefèvre, ministre délégué, chargé de la transition écologique, porte-parole du Gouvernement par intérim et de Mme Anne Le Hénanff, ministre déléguée, chargée de l'intelligence artificielle et du numérique, sur les proje",
+  "summary": null,
+  "published_at": "2026-12-16T23:00:00+00:00",
+  "collected_at": "2026-12-21T23:34:08+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
   ]
  },
  {
@@ -4089,6 +4242,23 @@
   ],
   "feed_ids": [
    "vie-publique-discours"
+  ]
+ },
+ {
+  "id": "257120d19fe99d34",
+  "url": "https://www.vie-publique.fr/rapport/305842-rapport-d-activite-de-vigirep-2024-2026?egn-publisher=dila_vp&egn-name=informer_rss_rapports",
+  "title": "Rapport d'activité de la Délégation à la prévention de la délinquance, de la radicalisation, de vigilance et de lutte contre les dérives sectaires (VigiRep) 2024-2026",
+  "summary": "En octobre 2026 la réorganisation du Secrétariat général du Comité interministériel de prévention de la délinquance et de la radicalisation (SG-CIPDR) créée en 2006, a franchi une étape illustrée par la création d'une nouvelle structure ministérielle et de son nouveau nom, rattachée au ministère de l'intérieur. Le présent rapport d'activité revient sur les trois années qui ont abouti à la transformation du SG-CIPDR en VigiRep (Délégation à la prévention de la délinquance, de la radicalisation …",
+  "published_at": "2026-12-08T23:00:00+00:00",
+  "collected_at": "2026-12-21T23:34:08+00:00",
+  "source_id": "vie-publique",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-rapports"
   ]
  },
  {
