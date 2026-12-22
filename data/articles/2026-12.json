@@ -1,5 +1,39 @@
 [
  {
+  "id": "cab15ba8f0b8b37d",
+  "url": "https://www.vie-publique.fr/en-bref/305847-centrales-nucleaires-en-bord-de-riviere-auront-elles-assez-deau?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Centrales nucléaires en bord de rivière : la ressource en eau suffira-t-elle ?",
+  "summary": "La première phase du programme EPR2 prévoit la construction de six réacteurs à eau pressurisée (EPR) de forte puissance. Le Conseil de politique nucléaire du 8 décembre 2026 engage une deuxième phase, portant sur huit EPR2 supplémentaires. Les cours d’eau pourront-ils assurer le refroidissement des réacteurs implantés sur leurs rives ?",
+  "published_at": "2026-12-21T23:00:00+00:00",
+  "collected_at": "2026-12-22T12:40:21+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "4fac1ff8ac4a7ae9",
+  "url": "https://www.vie-publique.fr/en-bref/305801-petite-enfance-des-inegalites-dacces-et-de-recours-aux-modes-de-garde?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Petite enfance : la baisse des naissances ne facilite pas l'accès aux modes de garde",
+  "summary": "Crèche, assistante maternelle, garde à domicile... En 2024, 1 039 200 enfants de moins de 3 ans ont été confiés à un mode d'accueil formel, soit 51% de cette classe d'âge.",
+  "published_at": "2026-12-21T23:00:00+00:00",
+  "collected_at": "2026-12-22T12:40:21+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
   "id": "e20b39bac86cab04",
   "url": "https://www.iris-france.org/quitus-diplomatique-pour-eisenkot/",
   "title": "Quitus diplomatique pour Eisenkot",
@@ -6900,6 +6934,23 @@
   ],
   "feed_ids": [
    "insee-publications-nationales"
+  ]
+ },
+ {
+  "id": "90682c6353068f4a",
+  "url": "https://www.modernisation.gouv.fr/presse/notre-ia-bilan-6-mois-et-nouveautes",
+  "title": "Notre IA : bilan à 6 mois et nouveautés",
+  "summary": "Accessibilité numérique : l’État publie la version bêta du RGAA 5 Communiqué de presse virginie.bodin ven 18/12/2026 - 10:02 Le Gouvernement annonce la publication, en version bêta, de la cinquième version du référentiel général d’amélioration de l’accessibilité (RGAA). Élaborée en concertation avec le Conseil national consultatif des personnes handicapées (CNCPH), les associations représentatives des personnes en situation de handicap, les entreprises du secteur et les administrations, cette …",
+  "published_at": "2026-12-04T13:13:09+00:00",
+  "collected_at": "2026-12-22T12:40:21+00:00",
+  "source_id": "ditp",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "ditp-actualites"
   ]
  },
  {
