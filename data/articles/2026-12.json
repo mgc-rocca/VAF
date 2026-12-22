@@ -1,5 +1,90 @@
 [
  {
+  "id": "3c09be2bd6e0dded",
+  "url": "https://institutdelors.eu/evenements/midis-europa-experience-9-budget-europeen-gagnants-ou-perdants/",
+  "title": "Midis Europa Experience #9 Budget européen : gagnants ou perdants ?",
+  "summary": "Les Midis d’Europa Expérience #9 – Budget européen : gagnants ou perdants ? Date : le 12 janvier 2026, de 12:30 à 13:30 (sur inscription) Lieu : à Europa Expérience, 28, Place de la Madeleine, 75008, Paris Contexte : L’année 2027 s’ouvre sur la phase décisive de la négociation du prochain cadre financier pluriannuel (CFP) 2028-2034. Depuis la présentation du paquet de propositions de la Commission européenne le 16 juillet 2025, avec un budget proche de 2 000 milliards d’euros, les discussions …",
+  "published_at": "2026-12-22T21:56:19+00:00",
+  "collected_at": "2026-12-22T21:56:09+00:00",
+  "source_id": "institut-delors",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "institut-delors"
+  ]
+ },
+ {
+  "id": "b22eb01b5a7a7e69",
+  "url": "https://www.iris-france.org/bilan-geopolitique-2026/",
+  "title": "Bilan géopolitique 2026",
+  "summary": "L’année 2026 aura été marquée par une remise en cause toujours plus profonde du droit international et des règles qui régissent l’ordre mondial. De l’Iran à l’Ukraine, la force s’impose comme un instrument central des relations internationales, sans qu’elles garantissent pour autant la victoire. L’intervention américaine contre l’Iran illustre les limites de la puissance militaire des États-Unis : malgré leur supériorité de moyens, Washington ne parvient pas à imposer une victoire décisive …",
+  "published_at": "2026-12-22T16:10:24+00:00",
+  "collected_at": "2026-12-22T21:56:09+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
+  "id": "6e330057a07aded6",
+  "url": "https://www.ccomptes.fr/fr/publications/note-thematique-les-interventions-economiques-et-sociales-de-letat-specifiques-aux",
+  "title": "Note thématique - Les interventions économiques et sociales de l’État spécifiques aux outre-mer",
+  "summary": "Dans un contexte de redressement nécessaire des finances publiques, les notes structurelles de la Cour des comptes actualisent et mettent en perspective les principaux constats de ses travaux antérieurs. Elles visent à nourrir le débat public et à éclairer les voies de réforme possibles, tout en préservant les grands équilibres nationaux et les politiques publiques essentielles.",
+  "published_at": "2026-12-22T15:06:43+00:00",
+  "collected_at": "2026-12-22T21:56:09+00:00",
+  "source_id": "cour-des-comptes",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "cour-des-comptes-cour"
+  ]
+ },
+ {
+  "id": "bef174cdb7af5bfb",
+  "url": "https://www.iris-france.org/lannee-2026-en-amerique-latine-nouveau-cycle-economique-et-persistances-des-confrontations-politiques/",
+  "title": "L’année 2026 en Amérique latine : nouveau cycle économique et persistance des confrontations politiques",
+  "summary": "L’année politique 2026 s’est achevée en Amérique latine par la réélection, le 25 octobre, de M. Luiz Inácio Lula da Silva (dit « Lula ») à la présidence du Brésil. À 81 ans, le fondateur du Parti des travailleurs (PT) sera investi, le 5 janvier 2027, pour un quatrième mandat (2027-2031) à la tête de la première puissance régionale. Cette élection, remportée par l’ancien syndicaliste au terme d’un retournement de dynamique électorale entre les deux tours (4 et 25 octobre), est venue mettre un …",
+  "published_at": "2026-12-22T15:00:48+00:00",
+  "collected_at": "2026-12-22T21:56:09+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
+  "id": "c2490a390d4377cc",
+  "url": "http://www.conseil-etat.fr/decisions-de-justice/jurisprudence/analyses-de-jurisprudence/fiches-mensuelles-d-analyse-de-jurisprudence/analyses-du-conseil-d-etat-du-1er-au-15-decembre-2026",
+  "title": "Analyses du Conseil d’État du 1er au 15 décembre 2026",
+  "summary": null,
+  "published_at": "2026-12-22T00:00:00+00:00",
+  "collected_at": "2026-12-22T21:56:09+00:00",
+  "source_id": "conseil-etat",
+  "kind": "jurisprudence",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-jurisprudence"
+  ]
+ },
+ {
   "id": "cab15ba8f0b8b37d",
   "url": "https://www.vie-publique.fr/en-bref/305847-centrales-nucleaires-en-bord-de-riviere-auront-elles-assez-deau?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
   "title": "Centrales nucléaires en bord de rivière : la ressource en eau suffira-t-elle ?",
@@ -28,6 +113,23 @@
   "origin": "feed",
   "themes": [
    "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "2a284f63beb0fecf",
+  "url": "https://www.vie-publique.fr/en-bref/301831-accord-commercial-ue-inde-une-ambition-dautonomie-strategique?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Accord commercial UE-Inde : une volonté partagée d'autonomie stratégique ?",
+  "summary": "Voitures, chimie, vins, confiseries... L'Union européenne (UE) et l'Inde ont signé le 16 décembre 2026 un accord de libre-échange. Les droits de douane sur plus de 95% des exportations de biens européens seront supprimés ou réduits. L'accord doit encore être validé par le Parlement européen avant d'entrer en vigueur.",
+  "published_at": "2026-12-21T23:00:00+00:00",
+  "collected_at": "2026-12-22T21:56:09+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
   ],
   "feed_ids": [
    "vie-publique-actualites"
@@ -153,6 +255,40 @@
   ]
  },
  {
+  "id": "a1b7d8525c91ca62",
+  "url": "https://www.vie-publique.fr/loi/305852-code-mondial-antidopage-code-du-sport-ordonnance-du-17-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Ordonnance du 17 décembre 2026 relative aux mesures relevant du domaine de la loi nécessaires pour la mise en œuvre dans le droit interne des principes du code mondial antidopage et portant diverses modifications du code du sport relatives à la lutte con",
+  "summary": "L'ordonnance transpose en droit français le nouveau code mondial antidopage, qui prévoit des contrôles élargis, des compétences renforcées pour l'Agence française de lutte contre le dopage (AFLD), des sanctions adaptées et une coopération internationale accrue. Le code, adopté fin 2025, est applicable à compter du 1er janvier 2027.",
+  "published_at": "2026-12-20T23:00:00+00:00",
+  "collected_at": "2026-12-22T21:56:09+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "61dd9d1d95580999",
+  "url": "https://www.vie-publique.fr/discours/305865-emmanuel-macron-21122026-france-liban?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Déclaration de M. Emmanuel Macron, président de la République, sur la présence militaire française au Liban et la situation au Proche-Orient, au Liban le 21 décembre 2026.",
+  "summary": null,
+  "published_at": "2026-12-20T23:00:00+00:00",
+  "collected_at": "2026-12-22T21:56:09+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
   "id": "2710c3aef5778211",
   "url": "https://www.vie-publique.fr/en-bref/305822-lue-adopte-un-22e-paquet-de-sanctions-lencontre-de-la-russie?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
   "title": "L'UE adopte une 22e série de sanctions à l'encontre de la Russie",
@@ -184,6 +320,74 @@
   ],
   "feed_ids": [
    "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "20c223824a0d6d5c",
+  "url": "https://www.vie-publique.fr/discours/305863-jean-noel-barrot-21122026-gaza?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Déclarations à la presse de M. Jean-Noël Barrot, ministre de l'Europe et des affaires étrangères, sur la situation à Gaza, à Kerem Shalom le 21 décembre 2026.",
+  "summary": null,
+  "published_at": "2026-12-20T23:00:00+00:00",
+  "collected_at": "2026-12-22T21:56:09+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
+  "id": "1d595204ba90edef",
+  "url": "https://www.vie-publique.fr/loi/305848-controle-sante-et-protection-des-vegetaux-ordonnance-du-17-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Ordonnance du 17 décembre 2026 relative au renforcement et à l'amélioration des contrôles en matière de santé et de protection des végétaux",
+  "summary": "L'ordonnance vise à améliorer l'efficacité des inspections et contrôles en matière de santé et de protection des végétaux. Elle renforce également les mesures de police administrative, simplifie les procédures de lutte contre les organismes nuisibles aux végétaux et renforce le régime des sanctions pénales.",
+  "published_at": "2026-12-20T23:00:00+00:00",
+  "collected_at": "2026-12-22T21:56:09+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "d4736e8450e7a59b",
+  "url": "https://www.vie-publique.fr/discours/305864-entretien-benjamin-haddad-20122026-france-info-tv-international?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Entretien de M. Benjamin Haddad, ministre délégué, chargé de l'Europe, à France Info TV le 20 décembre 2026, sur les relations franco-israéliennes, la situation au Liban, les tensions avec la Russie, l'explosion d'une usine en Serbie, le conflit en Ukrai",
+  "summary": null,
+  "published_at": "2026-12-19T23:00:00+00:00",
+  "collected_at": "2026-12-22T21:56:09+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
+  ]
+ },
+ {
+  "id": "7039428de17d0919",
+  "url": "https://www.vie-publique.fr/discours/305862-jean-noel-barrot-20122026-france-israel?egn-publisher=dila_vp&egn-name=informer_rss_discours",
+  "title": "Déclarations à la presse de M. Jean-Noël Barrot, ministre de l'Europe et des affaires étrangères, sur les relations franco-israéliennes et la situation au Proche-Orient, à Jérusalem le 20 décembre 2026.",
+  "summary": null,
+  "published_at": "2026-12-19T23:00:00+00:00",
+  "collected_at": "2026-12-22T21:56:09+00:00",
+  "source_id": "vie-publique",
+  "kind": "discours",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-discours"
   ]
  },
  {
@@ -886,6 +1090,23 @@
   ],
   "feed_ids": [
    "institut-delors"
+  ]
+ },
+ {
+  "id": "c4c5362c9fc3fa25",
+  "url": "https://www.modernisation.gouv.fr/publications/2-ans-de-france-simplification-quels-leviers-pour-les-projets-de-votre-territoire",
+  "title": "2 ans de France Simplification : quels leviers pour les projets de votre territoire ?",
+  "summary": "Accessibilité numérique : l’État publie la version bêta du RGAA 5 Communiqué de presse virginie.bodin ven 18/12/2026 - 10:02 Le Gouvernement annonce la publication, en version bêta, de la cinquième version du référentiel général d’amélioration de l’accessibilité (RGAA). Élaborée en concertation avec le Conseil national consultatif des personnes handicapées (CNCPH), les associations représentatives des personnes en situation de handicap, les entreprises du secteur et les administrations, cette …",
+  "published_at": "2026-12-17T14:39:00+00:00",
+  "collected_at": "2026-12-22T21:56:09+00:00",
+  "source_id": "ditp",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "ditp-actualites"
   ]
  },
  {
