@@ -1,5 +1,57 @@
 [
  {
+  "id": "3d7a450b61eba0e3",
+  "url": "https://www.iris-france.org/el-nino-un-catalyseur-de-la-polycrise-mondiale/",
+  "title": "El Niño : un catalyseur de la polycrise mondiale",
+  "summary": "El Niño est un événement climatique naturel qui se produit tous les deux à sept ans et qui se caractérise par un réchauffement de l’eau de surface de la partie équatoriale de l’océan Pacifique. Ce phénomène a pour effet un réchauffement temporaire global de l’atmosphère et une augmentation de la fréquence et de l’intensité des événements climatiques, notamment des sécheresses et des inondations, dans certaines parties du globe. Une situation qui affecte de nombreux systèmes à travers le monde …",
+  "published_at": "2026-12-23T10:00:36+00:00",
+  "collected_at": "2026-12-23T12:16:31+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
+  "id": "717faaaa0ed5a0bb",
+  "url": "https://www.vie-publique.fr/en-bref/305855-plf-et-plfss-avis-du-hcfp-du-17-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Version définitive du budget 2027 : l'avis du Haut Conseil des finances publiques",
+  "summary": "Dans son avis du 17 décembre 2026, le Haut Conseil des finances publiques juge plus réaliste le scénario macroéconomique révisé pour 2027, avec une croissance abaissée à 0,5% du PIB et une inflation relevée à 2,4%. Le déficit public, ramené à 5% du PIB dans la version définitive du budget, demeure entouré d'incertitudes.",
+  "published_at": "2026-12-22T23:00:00+00:00",
+  "collected_at": "2026-12-23T12:16:31+00:00",
+  "source_id": "hcfp",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "hcfp-vie-publique-actualites",
+   "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "0ce393344209a5ee",
+  "url": "https://www.vie-publique.fr/en-bref/305850-pesticides-comment-ameliorer-linformation-des-populations?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Pesticides : quelle mise en oeuvre de l'obligation d'information des riverains ?",
+  "summary": "Le CGAAER dresse le bilan des dispositifs d'information des personnes présentes à proximité des parcelles faisant l’objet d’un épandage de pesticides. Il recommande de mieux concilier la protection des riverains et la viabilité des exploitations agricoles.",
+  "published_at": "2026-12-22T23:00:00+00:00",
+  "collected_at": "2026-12-23T12:16:31+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
   "id": "3c09be2bd6e0dded",
   "url": "https://institutdelors.eu/evenements/midis-europa-experience-9-budget-europeen-gagnants-ou-perdants/",
   "title": "Midis Europa Experience #9 Budget européen : gagnants ou perdants ?",
@@ -65,6 +117,23 @@
   ],
   "feed_ids": [
    "iris"
+  ]
+ },
+ {
+  "id": "7dcaf1a9bcab8f8d",
+  "url": "https://www.fonction-publique.gouv.fr/toutes-les-publications/rapport-relatif-la-lutte-contre-les-discriminations-et-la-prise-en-compte-de-la-diversite-de-la-societe-francaise-dans-la-fonction-publique",
+  "title": "Rapport relatif à la lutte contre les discriminations et à la prise en compte de la diversité de la société française dans la fonction publique",
+  "summary": "Rapport relatif à la lutte contre les discriminations et à la prise en compte de la diversité de la société française dans la fonction publique brice.gonzales… mar 22/12/2026 - 15:05 La 4e édition du rapport sur la lutte contre les discriminations et la prise en compte de la diversité de la société française dans la fonction publique présente l’actualité de la fonction publique en matière d’égalité des chances, de prévention et de lutte contre les discriminations. Elle permet de découvrir la …",
+  "published_at": "2026-12-22T14:05:24+00:00",
+  "collected_at": "2026-12-23T12:16:31+00:00",
+  "source_id": "dgafp",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "fonction-publique"
+  ],
+  "feed_ids": [
+   "dgafp-publications"
   ]
  },
  {
