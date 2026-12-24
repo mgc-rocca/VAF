@@ -1,5 +1,124 @@
 [
  {
+  "id": "e42874408ef48ce4",
+  "url": "https://www.vie-publique.fr/en-bref/305866-onu-nomination-de-la-secretaire-generale-par-interim?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "ONU : nomination de Catherine Pollard comme Secrétaire générale par intérim",
+  "summary": "En l'absence d'accord sur le successeur d'Antonio Guterres au poste de Secrétaire général de l'Organisation des Nations Unies (ONU), l'Assemblée générale de l'ONU a nommé, sur recommandation du Conseil de sécurité, Catherine Pollard comme Sécrétaire générale par intérim. Elle occupera ce poste du 1er janvier au 28 février 2027.",
+  "published_at": "2026-12-23T23:00:00+00:00",
+  "collected_at": "2026-12-24T12:25:05+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "e1a99d1e62354844",
+  "url": "https://www.vie-publique.fr/loi/295752-loi-resilience-infrastructures-critiques-cybersecurite-23-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Loi du 23 décembre 2026 relative à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
+  "summary": "L'objet de la loi est de transposer trois directives européennes. Ces directives viennent renforcer les dispositifs nationaux de sécurité des activités d'importance vitale (SAIV) et de lutte contre les menaces cyber.",
+  "published_at": "2026-12-23T23:00:00+00:00",
+  "collected_at": "2026-12-24T12:25:05+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "9ae8467caffa6da1",
+  "url": "https://www.vie-publique.fr/loi/301841-loi-fin-du-devoir-conjugal-loi-23-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Loi du 23 décembre 2026 visant à mettre fin au devoir conjugal",
+  "summary": "La loi modifie le code civil en précisant que la communauté de vie entre époux n'impose pas d'avoir des relations sexuelles.",
+  "published_at": "2026-12-23T23:00:00+00:00",
+  "collected_at": "2026-12-24T12:25:05+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "7e428bcb8deaed7a",
+  "url": "https://www.vie-publique.fr/loi/303206-loi-violences-sexuelles-information-victimes-liberation-23-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Loi du 23 décembre 2026 visant à garantir l'information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
+  "summary": "La loi impose à la justice d'informer les victimes de violences sexuelles et sexistes de la libération de l'auteur condamné ou mis en cause. Le dispositif du téléphone grave danger (TGD) est élargi afin de mieux protéger les victimes au moment de la libération. L'auteur libéré sera interdit d'entrer en relation avec la victime.",
+  "published_at": "2026-12-23T23:00:00+00:00",
+  "collected_at": "2026-12-24T12:25:05+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "6fb219197b4da21f",
+  "url": "https://www.vie-publique.fr/loi/304942-moderniser-et-reequilibrer-le-titre-restaurant-loi-23-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Loi du 23 décembre 2026 visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant",
+  "summary": "Le texte pérennise l'utilisation des titres-restaurant pour l'achat de produits alimentaires, même non directement consommables. À partir de 2028, ils pourront être utilisés tous les jours de la semaine, y compris le dimanche et les jours fériés. Leur utilisation sera plafonnée, avec des montants différents pour les supermarchés et les restaurants.",
+  "published_at": "2026-12-23T23:00:00+00:00",
+  "collected_at": "2026-12-24T12:25:05+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "5ad79d6b15d131f0",
+  "url": "https://www.vie-publique.fr/loi/303979-loi-presomption-legitime-defense-police-forces-de-lordre?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Loi du 23 décembre 2026 visant à reconnaître une présomption de légitime défense pour les forces de l'ordre, dans l'exercice de leurs fonctions",
+  "summary": "La loi précise les conditions d'usage de leurs armes à feu par les policiers et les gendarmes. Elle instaure une \"présomption d’usage légitime\" de leurs armes dans les 5 cas autorisés par le droit actuel (par exemple si leur vie est menacée ou en cas de périple meurtrier). Cette présomption simple sera renversable à tout moment.",
+  "published_at": "2026-12-23T23:00:00+00:00",
+  "collected_at": "2026-12-24T12:25:05+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "4f1643a5480e239d",
+  "url": "https://www.vie-publique.fr/loi/292986-filiere-du-cinema-loi-du-23-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+  "title": "Loi du 23 décembre 2026 visant à conforter la filière cinématographique en France",
+  "summary": "La loi modifie le code du cinéma et de l'image animée (CCIA) pour permettre au cinéma de s'adapter aux nouveaux modes de consommation des produits culturels tout en conservant un ancrage territorial. Elle prévoit également le retrait des subventions du CNC aux producteurs en cas de violences sexuelles lors d'un tournage.",
+  "published_at": "2026-12-23T23:00:00+00:00",
+  "collected_at": "2026-12-24T12:25:05+00:00",
+  "source_id": "vie-publique",
+  "kind": "loi",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "vie-publique-lois"
+  ]
+ },
+ {
   "id": "94366d31f9aa3dbb",
   "url": "https://www.iris-france.org/la-recomposition-dun-monde-imprevisible-avec-maurice-gourdault-montagne/",
   "title": "La recomposition d’un monde imprévisible. Avec Maurice Gourdault-Montagne",
