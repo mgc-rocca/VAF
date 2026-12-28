@@ -1,5 +1,22 @@
 [
  {
+  "id": "47ce77b57582030d",
+  "url": "https://www.vie-publique.fr/en-bref/305843-la-commission-presente-son-projet-de-texte-sur-leconomie-circulaire?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "La Commission européenne présente son projet de texte sur l'économie circulaire",
+  "summary": "Afin d'améliorer la compétitivité de l'Union européenne (UE), la Commission européenne a présenté son projet de texte relatif à l'économie circulaire. Il vise à renforcer l'attractivité du recyclage, l'indépendance de l'UE et la réutilisation des matériaux.",
+  "published_at": "2026-12-27T23:00:00+00:00",
+  "collected_at": "2026-12-28T14:12:55+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
   "id": "e42874408ef48ce4",
   "url": "https://www.vie-publique.fr/en-bref/305866-onu-nomination-de-la-secretaire-generale-par-interim?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
   "title": "ONU : nomination de Catherine Pollard comme Secrétaire générale par intérim",
@@ -440,6 +457,23 @@
   ],
   "feed_ids": [
    "iris"
+  ]
+ },
+ {
+  "id": "3c1dda60c87c8d11",
+  "url": "https://www.ccomptes.fr/fr/actualites/les-enseignements-des-rapports-2026-de-la-crc-grand-est-8/10-comment-adapter-les",
+  "title": "Les enseignements des rapports 2026 de la CRC Grand Est - 8/10 : Comment adapter les équipements publics à l'évolution de la population ?",
+  "summary": null,
+  "published_at": "2026-12-21T09:05:04+00:00",
+  "collected_at": "2026-12-28T14:12:55+00:00",
+  "source_id": "cour-des-comptes",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "cour-des-comptes-actualites"
   ]
  },
  {
@@ -1179,6 +1213,24 @@
   ]
  },
  {
+  "id": "7e6e23eb0628b0d0",
+  "url": "https://www.vie-publique.fr/rapport/305861-etudes-de-sante-jeunes-bacheliers-de-mayotte-et-installation-sur-lile?egn-publisher=dila_vp&egn-name=informer_rss_rapports",
+  "title": "Accès aux études de santé des jeunes bacheliers de Mayotte et installation sur l'île des professionnels de santé : diagnostic et plan d'action",
+  "summary": "À Mayotte, les besoins de santé augmentent plus vite que les capacités de formation et de recrutement des professionnels. Face à une démographie exceptionnelle, à une situation sanitaire préoccupante et à une forte rotation des personnels, l'Inspection générale des affaires sociales (IGAS) et l'Inspection générale de l'éducation, du sport et de la recherche (IGÉSR) proposent une stratégie globale visant à former davantage de professionnels de santé originaires de l'île et à renforcer …",
+  "published_at": "2026-12-17T23:00:00+00:00",
+  "collected_at": "2026-12-28T14:12:55+00:00",
+  "source_id": "inspections",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "inspections-vie-publique-rapports",
+   "vie-publique-rapports"
+  ]
+ },
+ {
   "id": "739dfa54a8a8f4d3",
   "url": "https://www.vie-publique.fr/loi/301915-gratuite-des-parkings-des-hopitaux-publics-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
   "title": "Proposition de loi visant à renforcer les garanties de gratuité et à encadrer les tarifs du stationnement dans les parkings des hôpitaux publics",
@@ -1193,6 +1245,23 @@
   ],
   "feed_ids": [
    "vie-publique-lois"
+  ]
+ },
+ {
+  "id": "7308fe1624f3b2c8",
+  "url": "https://www.vie-publique.fr/rapport/305872-lindemnisation-des-intermittents-du-spectacle-cour-des-comptes?egn-publisher=dila_vp&egn-name=informer_rss_rapports",
+  "title": "L'indemnisation des intermittents du spectacle - Un régime spécifique à mieux encadrer",
+  "summary": "L'intermittence du spectacle repose sur un recours dérogatoire au contrat à durée déterminée (CDD) pour l'adapter aux caractéristiques de l'emploi du secteur, marqué par une activité discontinue et une organisation par projets. Chaque année, plus de 300 000 salariés, artistes et techniciens, sont engagés sous ce statut. Le présent rapport de la Cour des comptes place la question du déséquilibre financier du régime dans une analyse globale de l'économie de la création et des spécificités de …",
+  "published_at": "2026-12-17T23:00:00+00:00",
+  "collected_at": "2026-12-28T14:12:55+00:00",
+  "source_id": "vie-publique",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-rapports"
   ]
  },
  {
@@ -2356,6 +2425,23 @@
   ],
   "feed_ids": [
    "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "3d48d4ca9a7f4bfe",
+  "url": "https://www.vie-publique.fr/rapport/305789-limplantation-de-centrales-nucleaires-en-bord-de-riviere-hcsp?egn-publisher=dila_vp&egn-name=informer_rss_rapports",
+  "title": "L'implantation de centrales nucléaires en bord de rivière - Étude prospective hydrique",
+  "summary": "Dans le cadre de la deuxième phase du programme EPR2 portant sur huit réacteurs nucléaires supplémentaires, ce rapport du Haut-Commissariat à la stratégie et au plan étudie la disponibilité à long terme de la ressource en eau. À partir de plusieurs projections climatiques et modèles hydrologiques, l'étude confronte, aux horizons du milieu et de la fin du siècle, la demande en eau, tous usages confondus, à la ressource en eau de surface. Elle porte sur sept bassins versants (Loire, Rhône amont …",
+  "published_at": "2026-12-15T23:00:00+00:00",
+  "collected_at": "2026-12-28T14:12:55+00:00",
+  "source_id": "vie-publique",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-rapports"
   ]
  },
  {
