@@ -1427,6 +1427,23 @@
   ]
  },
  {
+  "id": "5d21c705fdf5b935",
+  "url": "https://www.vie-publique.fr/rapport/305495-gouvernement-dentreprise-remuneration-dirigeants-des-societes-cotees?egn-publisher=dila_vp&egn-name=informer_rss_rapports",
+  "title": "Rapport 2026 - Gouvernement d'entreprise et rémunération des dirigeants des sociétés cotées",
+  "summary": "Ce rapport de l'Autorité des marchés financiers (AMF) revient sur les principales actualités de l'année 2026 et le suivi du respect par les sociétés cotées des règles de parité au sein du conseil. Il comporte ensuite une étude thématique sur la prise en compte par les conseils des enjeux liés à l'intelligence artificielle, la cybersécurité et la géopolitique. Il aborde également d'autres constats sur l'information publiée par les sociétés cotées en matière de gouvernance et de rémunération des …",
+  "published_at": "2026-11-23T23:00:00+00:00",
+  "collected_at": "2026-12-29T13:29:38+00:00",
+  "source_id": "vie-publique",
+  "kind": "rapport",
+  "origin": "feed",
+  "themes": [
+   "action-publique"
+  ],
+  "feed_ids": [
+   "vie-publique-rapports"
+  ]
+ },
+ {
   "id": "15f02e0829c4f47a",
   "url": "https://www.institutmontaigne.org/expressions/climat-electrique-la-cop31-europe-chine-et-programme-daction",
   "title": "COP31 à Antalya : quels enjeux pour les négociations climatiques ?",
