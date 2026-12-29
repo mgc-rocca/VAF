@@ -1,5 +1,73 @@
 [
  {
+  "id": "e5e1e7c534067ba3",
+  "url": "https://institutdelors.eu/medias/dans-toute-leurope-une-grande-instabilite-politique/",
+  "title": "Dans toute l’Europe, une grande instabilité politique",
+  "summary": null,
+  "published_at": "2026-12-29T15:31:45+00:00",
+  "collected_at": "2026-12-29T22:42:28+00:00",
+  "source_id": "institut-delors",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "institut-delors"
+  ]
+ },
+ {
+  "id": "f9e1ea977cd34873",
+  "url": "https://institutdelors.eu/medias/serbie-radomir-saicic-candidat-de-la-liste-etudiante-elu-president/",
+  "title": "Serbie: Radomir Saicic, candidat de la liste étudiante, élu président",
+  "summary": null,
+  "published_at": "2026-12-29T15:00:26+00:00",
+  "collected_at": "2026-12-29T22:42:28+00:00",
+  "source_id": "institut-delors",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "institut-delors"
+  ]
+ },
+ {
+  "id": "136896563ecd9176",
+  "url": "https://institutdelors.eu/medias/le-23h-info-du-dimanche-27-decembre-2026/",
+  "title": "Le 23h info du Dimanche 27 décembre 2026",
+  "summary": null,
+  "published_at": "2026-12-29T14:49:26+00:00",
+  "collected_at": "2026-12-29T22:42:28+00:00",
+  "source_id": "institut-delors",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "institut-delors"
+  ]
+ },
+ {
+  "id": "4d4394c3b45ffa79",
+  "url": "https://institutdelors.eu/medias/en-serbie-une-election-presidentielle-percutee-par-les-accusations-de-sabotage-russe/",
+  "title": "En Serbie, une élection présidentielle percutée par les accusations de sabotage russe",
+  "summary": null,
+  "published_at": "2026-12-29T14:47:03+00:00",
+  "collected_at": "2026-12-29T22:42:28+00:00",
+  "source_id": "institut-delors",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "institut-delors"
+  ]
+ },
+ {
   "id": "f8605235ebe5a701",
   "url": "https://institutdelors.eu/medias/ue-le-processus-dadhesion-de-lukraine-vraie-negociation-ou-posture-diplomatique/",
   "title": "UE: le processus d’adhésion de l’Ukraine, vraie négociation ou posture diplomatique?",
@@ -221,12 +289,46 @@
   ]
  },
  {
+  "id": "f0a4abc82657d398",
+  "url": "https://www.vie-publique.fr/en-bref/305879-finlande-un-missile-russe-abattu-dans-son-espace-aerien?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Finlande : violation de son espace aérien par un missile russe",
+  "summary": "Le 23 décembre 2026, un engin volant en provenance de Russie a été abattu au dessus de la Finlande. L'enquête menée par les autorités finlandaises indique que cet engin était un missile de croisière chargé d'explosifs \"très probablement\" russe.",
+  "published_at": "2026-12-28T23:00:00+00:00",
+  "collected_at": "2026-12-29T22:42:28+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
   "id": "8d69dfc5d55177b1",
   "url": "https://www.vie-publique.fr/en-bref/305839-nitrates-dans-leau-la-cour-de-justice-de-lue-condamne-la-france?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
   "title": "Pollution de l'eau potable aux nitrates : la France condamnée par la Cour de justice de l'UE",
   "summary": "Dans un arrêt du 17 décembre 2026, la Cour de justice de l'Union européenne (CJUE) a condamné la France en raison de concentrations trop élevées en nitrates dans l'eau potable par rapport à une directive européenne de 2020 sur la qualité de l'eau.",
   "published_at": "2026-12-28T23:00:00+00:00",
   "collected_at": "2026-12-29T13:29:38+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "8a375658f5868245",
+  "url": "https://www.vie-publique.fr/discours-dans-lactualite/305874-retrospective-annee-2026-dans-les-discours-publics?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Rétrospective de l'année 2026 dans les discours publics",
+  "summary": "Institutions, économie, société ou encore international : la Collection des discours publics vous propose une rétrospective de l'année au travers de quelques événements marquants de l'année 2026.",
+  "published_at": "2026-12-28T23:00:00+00:00",
+  "collected_at": "2026-12-29T22:42:28+00:00",
   "source_id": "vie-publique",
   "kind": "actualite",
   "origin": "feed",
@@ -278,6 +380,23 @@
   "summary": "Qualité inférieure ou ne correspondant pas à la description, prix facturé supérieur au prix affiché... Les difficultés rencontrées par les consommateurs restent toutefois peu documentées. Le point sur les préjudices qu'ils subissent lors de l'achat de biens ou de services.",
   "published_at": "2026-12-27T23:00:00+00:00",
   "collected_at": "2026-12-29T01:04:46+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
+  "id": "494d88a7f47f6628",
+  "url": "https://www.vie-publique.fr/en-bref/305873-prejudices-la-consommation-un-cout-de-12-milliards-deuros-en-2025?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Préjudices perçus par les consommateurs : un coût de 12 milliards d'euros en 2025",
+  "summary": "Qualité inférieure ou ne correspondant pas à la description, prix facturé supérieur au prix affiché... Les difficultés rencontrées par les consommateurs restent toutefois peu documentées. Le point sur les préjudices qu'ils subissent lors de l'achat de biens ou de services.",
+  "published_at": "2026-12-27T23:00:00+00:00",
+  "collected_at": "2026-12-29T22:42:28+00:00",
   "source_id": "vie-publique",
   "kind": "actualite",
   "origin": "feed",
