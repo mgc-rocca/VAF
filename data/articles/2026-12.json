@@ -1,5 +1,39 @@
 [
  {
+  "id": "16078c437145038f",
+  "url": "https://www.iris-france.org/mon-bilan-personnel-de-2026/",
+  "title": "Mon bilan personnel de 2026",
+  "summary": "2026 aura été une année d’actualité intense. L’occasion de revenir avec vous sur les publications, les rencontres et les changements à l’IRIS. Commençons par les livres, avec deux nouveautés pour éclairer les grands bouleversements en cours : Vivons-nous le retour des empires ? Débat avec Pierre Lellouche (Desclée de Brouwer) Géostratégix : Chine-États-Unis, avec Tommy (Dunod), une BD accessible et pédagogique sur la lutte pour la suprématie mondiale 2026 a aussi été l’année de nombreuses …",
+  "published_at": "2026-12-28T14:59:42+00:00",
+  "collected_at": "2026-12-29T01:04:46+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
+  "id": "becfbcc07d0178e7",
+  "url": "https://www.vie-publique.fr/en-bref/305873-prejudices-la-consommation-un-cout-de-12-milliards-deuros-par?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Préjudices perçus par les consommateurs : un coût de 12 milliards d'euros par an",
+  "summary": "Qualité inférieure ou ne correspondant pas à la description, prix facturé supérieur au prix affiché... Les difficultés rencontrées par les consommateurs restent toutefois peu documentées. Le point sur les préjudices qu'ils subissent lors de l'achat de biens ou de services.",
+  "published_at": "2026-12-27T23:00:00+00:00",
+  "collected_at": "2026-12-29T01:04:46+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
   "id": "47ce77b57582030d",
   "url": "https://www.vie-publique.fr/en-bref/305843-la-commission-presente-son-projet-de-texte-sur-leconomie-circulaire?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
   "title": "La Commission européenne présente son projet de texte sur l'économie circulaire",
