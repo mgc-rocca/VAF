@@ -1,5 +1,39 @@
 [
  {
+  "id": "cfad935493432f43",
+  "url": "https://www.iris-france.org/perspectives-geopolitiques-pour-2027/",
+  "title": "Perspectives géopolitiques pour 2027",
+  "summary": "L’année 2026 s’achève sur un paysage géopolitique profondément bouleversé, qui augure une année 2027 marquée par les crises. Les conséquences de la guerre menée cette année par Donald Trump contre l’Iran, mais aussi son interventionnisme au Venezuela et ses menaces à l’égard de Cuba, au mépris du droit international, illustrent le désordre qui caractérise les relations internationales. L’ONU elle-même semble refléter cette fragmentation de l’ordre mondial : fragilisée par les divisions entre …",
+  "published_at": "2026-12-30T08:53:57+00:00",
+  "collected_at": "2026-12-30T12:48:31+00:00",
+  "source_id": "iris",
+  "kind": "etude",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "iris"
+  ]
+ },
+ {
+  "id": "caa6536aaca97f47",
+  "url": "https://www.vie-publique.fr/eclairage/286488-forets-francaises-quel-avenir-face-au-changement-climatique?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+  "title": "Forêts françaises : quel avenir face au changement climatique ?",
+  "summary": "À la suite de l'ampleur exceptionnelle des feux de forêts en 2026, la question de la sauvegarde des forêts se pose de plus en plus nettement. Face notamment aux effets du changement climatique, la forêt est confrontée à différents types de problèmes. Pourtant, les surfaces boisées tiennent une place centrale dans la sauvegarde de l'environnement.",
+  "published_at": "2026-12-29T23:00:00+00:00",
+  "collected_at": "2026-12-30T12:48:31+00:00",
+  "source_id": "vie-publique",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "general"
+  ],
+  "feed_ids": [
+   "vie-publique-actualites"
+  ]
+ },
+ {
   "id": "e5e1e7c534067ba3",
   "url": "https://institutdelors.eu/medias/dans-toute-leurope-une-grande-instabilite-politique/",
   "title": "Dans toute l’Europe, une grande instabilité politique",
@@ -286,6 +320,23 @@
   ],
   "feed_ids": [
    "institut-delors"
+  ]
+ },
+ {
+  "id": "d9bc9855dcef766b",
+  "url": "https://www.ccomptes.fr/fr/actualites/magali-perret-nouvelle-secretaire-generale-de-la-chambre-regionale-des-comptes-bretagne",
+  "title": "Magali Perret, nouvelle secrétaire générale de la chambre régionale des comptes Bretagne",
+  "summary": null,
+  "published_at": "2026-12-29T09:20:33+00:00",
+  "collected_at": "2026-12-30T12:48:31+00:00",
+  "source_id": "cour-des-comptes",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "cour-des-comptes-actualites"
   ]
  },
  {
@@ -865,6 +916,24 @@
   ],
   "feed_ids": [
    "iris"
+  ]
+ },
+ {
+  "id": "efe01fb701055221",
+  "url": "https://www.ccomptes.fr/fr/actualites/les-enseignements-des-rapports-2026-de-la-crc-grand-est-9/10-comment-mieux-connaitre-le",
+  "title": "Les enseignements des rapports 2026 de la CRC Grand Est - 9/10 : Comment mieux connaître le coût d'un service public local ?",
+  "summary": null,
+  "published_at": "2026-12-21T09:08:04+00:00",
+  "collected_at": "2026-12-30T12:48:31+00:00",
+  "source_id": "cour-des-comptes",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "action-publique",
+   "finances-publiques"
+  ],
+  "feed_ids": [
+   "cour-des-comptes-actualites"
   ]
  },
  {
