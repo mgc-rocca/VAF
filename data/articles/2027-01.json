@@ -1,0 +1,19 @@
+[
+ {
+  "id": "78197a57c2a10321",
+  "url": "http://www.conseil-etat.fr/actualites/meilleurs-vaeux-2027",
+  "title": "Meilleurs vœux 2027",
+  "summary": null,
+  "published_at": "2027-01-01T00:00:00+00:00",
+  "collected_at": "2027-01-01T22:44:01+00:00",
+  "source_id": "conseil-etat",
+  "kind": "actualite",
+  "origin": "feed",
+  "themes": [
+   "institutions"
+  ],
+  "feed_ids": [
+   "conseil-etat-actualites"
+  ]
+ }
+]
